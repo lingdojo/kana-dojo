@@ -26,6 +26,16 @@ describe('splitFurigana', () => {
     ]);
   });
 
+  it('picks the right split when the kana also appears in a later reading', () => {
+    // き also appears in 嫌 (きら), so 好(すき)き嫌(ら)い would match too.
+    expect(splitFurigana('好き嫌い', 'すききらい')).toEqual([
+      { text: '好', reading: 'す' },
+      { text: 'き' },
+      { text: '嫌', reading: 'きら' },
+      { text: 'い' },
+    ]);
+  });
+
   it('keeps a run of kanji together', () => {
     expect(splitFurigana('勉強する', 'べんきょうする')).toEqual([
       { text: '勉強', reading: 'べんきょう' },
