@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useMemo, memo } from 'react';
 import { CircleCheck, CircleX } from 'lucide-react';
 import { Random } from 'random-js';
 import { IVocabObj } from '@/features/Vocabulary/store/useVocabStore';
+import { getVocabularyDistractors } from '@/features/Vocabulary/lib/getVocabularyDistractors';
 import { useCorrect, useError } from '@/shared/hooks/generic/useAudio';
 import { buttonBorderStyles } from '@/shared/utils/styles';
 // import GameIntel from '@/shared/ui-composite/Game/GameIntel';
@@ -196,10 +197,13 @@ const VocabMCQ = ({ selectedWordObjs, isHidden }: VocabMCQProps) => {
     );
 
     if (quizType === 'meaning') {
-      return incorrectWordObjs
-        .map(obj => (isReverse ? obj.word : obj.meanings[0]))
-        .sort(() => random.real(0, 1) - 0.5)
-        .slice(0, 2);
+      if (!correctWordObj) return [];
+      const shuffledWordObjs = [...incorrectWordObjs].sort(
+        () => random.real(0, 1) - 0.5,
+      );
+      return getVocabularyDistractors(correctWordObj, shuffledWordObjs, 2).map(
+        obj => (isReverse ? obj.word : obj.meanings[0]),
+      );
     } else if (quizType === 'reading') {
       return incorrectWordObjs
         .map(obj => obj.reading)
@@ -489,4 +493,3 @@ const VocabMCQ = ({ selectedWordObjs, isHidden }: VocabMCQProps) => {
 };
 
 export default VocabMCQ;
-
