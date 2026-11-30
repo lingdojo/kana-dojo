@@ -516,9 +516,9 @@
     "secondaryColor": "oklch(55.0% 0.055 65.0 / 1)"
   },
   {
-    "id": "koi-pond",
-    "backgroundColor": "oklch(20.0% 0.048 240.0 / 1)",
-    "mainColor": "oklch(80.0% 0.175 55.0 / 1)",
-    "secondaryColor": "oklch(70.0% 0.130 220.0 / 1)"
+    "id": "fuji-sunrise",
+    "backgroundColor": "oklch(23.0% 0.048 40.0 / 1)",
+    "mainColor": "oklch(85.0% 0.155 55.0 / 1)",
+    "secondaryColor": "oklch(72.0% 0.175 25.0 / 1)"
   }
 ]
