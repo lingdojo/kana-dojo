@@ -111,13 +111,6 @@ export default function TranslationHistory({
     setFilters(getDefaultFilters());
   };
 
-  // Handle CSV export
-  const handleExport = () => {
-    const entriesToExport =
-      filteredEntries.length > 0 ? filteredEntries : entries;
-    exportHistoryToCSV(entriesToExport);
-  };
-
   if (entries.length === 0) {
     return (
       <div
@@ -128,10 +121,7 @@ export default function TranslationHistory({
         )}
       >
         <div
-          className={cn(
-            'mb-4 rounded-full p-4',
-            'bg-(--secondary-color)/10',
-          )}
+          className={cn('mb-4 rounded-full p-4', 'bg-(--secondary-color)/10')}
         >
           <History className='h-10 w-10 opacity-50' />
         </div>
@@ -167,9 +157,7 @@ export default function TranslationHistory({
             <h3 className='text-base font-semibold text-(--main-color) sm:text-lg'>
               Translation History
             </h3>
-            <p className='text-xs text-(--secondary-color)'>
-              {filterSummary}
-            </p>
+            <p className='text-xs text-(--secondary-color)'>{filterSummary}</p>
           </div>
         </div>
         <div className='flex flex-wrap items-center gap-2'>
@@ -178,9 +166,9 @@ export default function TranslationHistory({
             borderColorScheme='main'
             borderRadius='2xl'
             borderBottomThickness={6}
-            className='!w-auto px-4'
-            onClick={handleExport}
-            disabled={entries.length === 0}
+            className='!w-auto px-4 disabled:cursor-not-allowed disabled:opacity-50'
+            onClick={() => exportHistoryToCSV(filteredEntries)}
+            disabled={filteredEntries.length === 0}
           >
             <Download className='h-4 w-4' />
             Export
@@ -470,4 +458,3 @@ export default function TranslationHistory({
     </div>
   );
 }
-
