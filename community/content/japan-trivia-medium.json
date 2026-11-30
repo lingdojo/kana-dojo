@@ -319,6 +319,17 @@
     "correctIndex": 1
   },
   {
+    "question": "What is the Japanese term for \"new year\"?",
+    "difficulty": "medium",
+    "answers": [
+      "Shogatsu",
+      "Obon",
+      "Tanabata",
+      "Hinamatsuri"
+    ],
+    "correctIndex": 0
+  },
+  {
     "question": "Which Japanese festival features floating lanterns on water?",
     "difficulty": "medium",
     "answers": [
