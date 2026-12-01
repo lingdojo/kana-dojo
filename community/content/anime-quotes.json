@@ -447,11 +447,18 @@
   "anime": "Chainsaw Man",
   "character": "Denji"
 },
-  {
+{
   "japanese": "俺は趣味でヒーローをやっている者だ",
   "romaji": "Ore wa shumi de hiiroo o yatte iru mono da",
   "english": "I'm just a hero for fun. (alt wording 42)",
   "anime": "One Punch Man",
   "character": "Saitama"
+},
+{
+  "japanese": "駆逐してやる!この世から一匹残らず!",
+  "romaji": "Kuchiku shite yaru! Kono yo kara ippiki nokorazu!",
+  "english": "I'll exterminate them! Every last one from this world! (alt wording 36)",
+  "anime": "Attack on Titan",
+  "character": "Eren Yeager"
 }
 ]
