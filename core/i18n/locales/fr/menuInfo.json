@@ -1,5 +1,29 @@
 {
   "greeting": "Bienvenue sur KanaDojo !",
   "description": "KanaDojo est une plateforme esthétique et communautaire pour apprendre le japonais, inspirée de Duolingo et Monkeytype.",
-  "instructions": "Pour commencer, choisissez un dojo ci-dessous et lancez votre entraînement !"
+  "instructions": "Pour commencer, choisissez un dojo ci-dessous et lancez votre entraînement !",
+  "phraseHunt": {
+    "title": "Chasse aux expressions",
+    "instructions": "Cliquez sur les kanji flottants dans l'ordre pour découvrir un proverbe japonais.",
+    "progressLabel": "Progression de l'expression",
+    "progress": "{count}/{total}",
+    "discovered": "{count} sur 3 découvertes",
+    "phrases": {
+      "ichigoIchie": {
+        "reading": "ichigo ichie",
+        "meaning": "Chaque rencontre est unique et mérite d'être appréciée.",
+        "note": "Un rappel de profiter de chaque instant et des personnes présentes."
+      },
+      "juuninToiro": {
+        "reading": "juunin toiro",
+        "meaning": "À chacun ses goûts.",
+        "note": "Chacun a ses goûts, ses idées et sa vision du monde."
+      },
+      "nisshinGeppo": {
+        "reading": "nisshin geppo",
+        "meaning": "Des progrès rapides et constants.",
+        "note": "Une expression pour apprendre et progresser un peu chaque jour."
+      }
+    }
+  }
 }

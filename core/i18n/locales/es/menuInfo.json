@@ -1,5 +1,29 @@
 {
   "greeting": "¡Bienvenido a KanaDojo!",
   "description": "KanaDojo es una aplicación web gratuita y de código abierto diseñada para ayudarte a aprender hiragana, katakana, kanji y vocabulario japonés a través de práctica interactiva y gamificación.",
-  "instructions": "Para empezar, elige uno de los tres dojos en el menú superior, configura tu sesión de práctica, ¡y comienza a aprender!"
+  "instructions": "Para empezar, elige uno de los tres dojos en el menú superior, configura tu sesión de práctica, ¡y comienza a aprender!",
+  "phraseHunt": {
+    "title": "Búsqueda de frases",
+    "instructions": "Pulsa los kanji flotantes en orden para descubrir un dicho japonés.",
+    "progressLabel": "Progreso de la frase",
+    "progress": "{count}/{total}",
+    "discovered": "{count} de 3 descubiertas",
+    "phrases": {
+      "ichigoIchie": {
+        "reading": "ichigo ichie",
+        "meaning": "Aprecia cada encuentro; cada momento sucede una sola vez.",
+        "note": "Un recordatorio para valorar cada momento y a las personas que lo comparten."
+      },
+      "juuninToiro": {
+        "reading": "juunin toiro",
+        "meaning": "Para gustos, colores.",
+        "note": "Cada persona tiene gustos, ideas y formas de ver el mundo diferentes."
+      },
+      "nisshinGeppo": {
+        "reading": "nisshin geppo",
+        "meaning": "Progreso rápido y constante.",
+        "note": "Una expresión sobre aprender y mejorar un poco cada día."
+      }
+    }
+  }
 }
