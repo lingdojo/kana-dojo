@@ -178,5 +178,18 @@
   "romaji": "Mimi ga hayai",
   "english": "Fast ears",
   "meaning": "Quick to hear news/gossip. (Set 1)"
-}
+},
+    {
+    "japanese": "previous idiom",
+    "romaji": "previous",
+    "english": "previous meaning",
+    "meaning": "previous explanation"
+  },
+  {
+    "japanese": "立つ鳥跡を濁さず",
+    "romaji": "Tatsu tori ato o nigosazu",
+    "english": "A bird leaves no mess",
+    "meaning": "Leave cleanly without trouble. (Set 2)"
+  }
 ]
+
