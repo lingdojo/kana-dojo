@@ -432,5 +432,26 @@
   "english": "I'm going to stop being human, JoJo! (alt wording 12)",
   "anime": "JoJo's Bizarre Adventure: Phantom Blood",
   "character": "Dio Brando"
+},
+{
+  "japanese": "オレ様の美技にブギウギ",
+  "romaji": "Ore-sama no bigi ni bugiugi",
+  "english": "Dance to my beautiful technique! (alt wording 23)",
+  "anime": "The Prince of Tennis",
+  "character": "Keigo Atobe"
+},
+{
+  "japanese": "普通の生活がしたいだけなんだ",
+  "romaji": "Futsuu no seikatsu ga shitai dake nanda",
+  "english": "All I want is to live a normal life.",
+  "anime": "Chainsaw Man",
+  "character": "Denji"
+},
+  {
+  "japanese": "俺は趣味でヒーローをやっている者だ",
+  "romaji": "Ore wa shumi de hiiroo o yatte iru mono da",
+  "english": "I'm just a hero for fun. (alt wording 42)",
+  "anime": "One Punch Man",
+  "character": "Saitama"
 }
 ]

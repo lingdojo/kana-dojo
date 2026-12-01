@@ -399,4 +399,19 @@
     "correct": "毎日日本語を勉強しているので上手になります。",
     "explanation": "ので is smoother/neutral for reason. (Pattern set 5)"
   }
+  "wrong": "もし雨が降ります、行きません。",
+  "correct": "もし雨が降ったら、行きません。",
+  "explanation": "Conditional needs たら/なら etc. (Pattern set 2)"
+  },
+  {
+    "wrong": "先生は私を日本語を教えました。",
+    "correct": "先生は私に日本語を教えました。",
+    "explanation": "Recipient takes に with 教える. (Pattern set 6)"
+  },
+  {
+    "wrong": "静かい部屋",
+    "correct": "静かな部屋",
+    "explanation": "な-adjectives require な before nouns. (Pattern set 2)"
+  },
 ]
+
