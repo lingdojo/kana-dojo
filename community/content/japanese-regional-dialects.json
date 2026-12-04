@@ -404,5 +404,40 @@
     "english": "negative form",
     "region": "Kansai",
     "note": "Example: 食べへん = 食べない。 (Set 6)"
+  },
+  {
+    "dialect": "〜けん",
+    "standardJapanese": "〜から",
+    "english": "because",
+    "region": "Kyushu",
+    "note": "Reason marker in Kyushu. (Set 5)"
+  },
+  {
+    "dialect": "ぶち",
+    "standardJapanese": "とても",
+    "english": "very",
+    "region": "Yamaguchi/Hiroshima",
+    "note": "Regional intensifier. (Set 6)"
+  },
+  {
+    "dialect": "よか",
+    "standardJapanese": "いい",
+    "english": "good",
+    "region": "Kyushu",
+    "note": "Common Kyushu replacement. (Set 3)"
+  },
+  {
+    "dialect": "よか",
+    "standardJapanese": "いい",
+    "english": "good",
+    "region": "Kyushu",
+    "note": "Common Kyushu replacement. (Set 5)"
+  },
+  {
+    "dialect": "〜だがや",
+    "standardJapanese": "〜だよ",
+    "english": "sentence ending",
+    "region": "Nagoya",
+    "note": "Strong Nagoya marker. (Set 1)"
   }
 ]

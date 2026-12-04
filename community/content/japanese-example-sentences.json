@@ -166,5 +166,29 @@
     "romaji": "Nihon no nyuusu o mainichi yomu you ni shiteimasu.",
     "english": "I make a habit of reading Japanese news every day.",
     "jlpt": "N3"
+  },
+  {
+    "japanese": "雨が降りそうだから、傘を持って行こう。",
+    "romaji": "Ame ga furisou dakara, kasa o motte ikou.",
+    "english": "It looks like rain, so let's bring an umbrella.",
+    "jlpt": "N4"
+  },
+  {
+    "japanese": "来月から新しいプロジェクトに参加することになりました。",
+    "romaji": "Raigetsu kara atarashii purojekuto ni sanka suru koto ni narimashita.",
+    "english": "I'm going to join a new project from next month.",
+    "jlpt": "N3"
+  },
+  {
+    "japanese": "この問題は思ったより難しくなかった。",
+    "romaji": "Kono mondai wa omotta yori muzukashiku nakatta.",
+    "english": "This problem wasn't as hard as I expected.",
+    "jlpt": "N3"
+  },
+  {
+    "japanese": "分からない単語は辞書で調べてから質問してください。",
+    "romaji": "Wakaranai tango wa jisho de shirabete kara shitsumon shite kudasai.",
+    "english": "Please look up unknown words before asking.",
+    "jlpt": "N4"
   }
 ]
