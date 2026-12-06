@@ -528,6 +528,18 @@
     "secondaryColor": "oklch(70.0% 0.145 35.0 / 1)"
   },
   {
+    "id": "wind-god",
+    "backgroundColor": "oklch(19.0% 0.045 175.0 / 1)",
+    "mainColor": "oklch(82.0% 0.155 180.0 / 1)",
+    "secondaryColor": "oklch(72.0% 0.135 165.0 / 1)"
+  },
+  {
+    "id": "castle-gate",
+    "backgroundColor": "oklch(23.0% 0.018 75.0 / 1)",
+    "mainColor": "oklch(70.0% 0.055 80.0 / 1)",
+    "secondaryColor": "oklch(60.0% 0.145 25.0 / 1)"
+  },
+  {
     "id": "arcade-classic",
     "backgroundColor": "oklch(13.0% 0.035 290.0 / 1)",
     "mainColor": "oklch(88.0% 0.195 115.0 / 1)",
