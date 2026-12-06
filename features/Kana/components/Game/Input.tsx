@@ -14,6 +14,7 @@ import { getGlobalAdaptiveSelector } from '@/shared/utils/adaptiveSelection';
 import { GameBottomBar } from '@/shared/ui-composite/Game/GameBottomBar';
 import { isKanaInputAnswerCorrect } from '@/features/Kana/lib/isKanaInputAnswerCorrect';
 import { evaluateKanaAdaptivePositions } from '@/features/Kana/lib/evaluateKanaAdaptivePositions';
+import { getAcceptedAlternativeRomaji } from '@/features/Kana/lib/getAcceptedAlternativeRomaji';
 import useClassicSessionStore from '@/shared/store/useClassicSessionStore';
 import { useAdaptiveTargetLength } from '@/shared/hooks/game/useAdaptiveTargetLength';
 import { useThemePreferences } from '@/features/Preferences';
@@ -385,6 +386,11 @@ const InputGame = ({ isHidden, isReverse = false }: InputGameProps) => {
   const canCheck = inputValue.trim().length > 0 && bottomBarState !== 'correct';
   const showContinue = bottomBarState === 'correct';
   const _showFeedback = bottomBarState !== 'check';
+  // When an alternative spelling (e.g. Kunrei-shiki "si") was accepted, show
+  // it next to the standard Hepburn answer so the user learns the standard form.
+  const acceptedAlternative = showContinue
+    ? getAcceptedAlternativeRomaji(inputValue, targetChar, isReverse)
+    : null;
   const clearWrongFeedback = () => {
     if (bottomBarState === 'wrong') {
       setClearWrongFeedbackSignal(prev => prev + 1);
@@ -462,7 +468,11 @@ const InputGame = ({ isHidden, isReverse = false }: InputGameProps) => {
         state={bottomBarState}
         onAction={showContinue ? handleContinue : handleCheck}
         canCheck={canCheck}
-        feedbackContent={targetChar}
+        feedbackContent={
+          acceptedAlternative
+            ? `${targetChar} (${acceptedAlternative} also accepted)`
+            : targetChar
+        }
         buttonRef={buttonRef}
         hideRetry
         clearWrongFeedbackSignal={clearWrongFeedbackSignal}
