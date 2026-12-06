@@ -1,0 +1,29 @@
+{
+  "greeting": "Willkommen bei KanaDojo!",
+  "description": "KanaDojo ist eine ästhetische, gemeinschaftlich entwickelte Plattform zum Japanischlernen, inspiriert von Duolingo und Monkeytype.",
+  "instructions": "Wähle unten ein Dojo und starte dein Training!",
+  "phraseHunt": {
+    "title": "Redewendungen entdecken",
+    "instructions": "Klicke die schwebenden Kanji der Reihe nach an, um eine japanische Redewendung zu entdecken.",
+    "progressLabel": "Fortschritt der Redewendung",
+    "progress": "{count}/{total}",
+    "discovered": "{count} von 3 entdeckt",
+    "phrases": {
+      "ichigoIchie": {
+        "reading": "ichigo ichie",
+        "meaning": "Schätze jede Begegnung; jeder Moment geschieht nur einmal.",
+        "note": "Eine Erinnerung, jeden Augenblick und die Menschen darin wertzuschätzen."
+      },
+      "juuninToiro": {
+        "reading": "juunin toiro",
+        "meaning": "Jedem das Seine.",
+        "note": "Menschen haben unterschiedliche Vorlieben, Ideen und Sichtweisen."
+      },
+      "nisshinGeppo": {
+        "reading": "nisshin geppo",
+        "meaning": "Schneller, stetiger Fortschritt.",
+        "note": "Eine Redewendung für tägliches Lernen und kontinuierliche Verbesserung."
+      }
+    }
+  }
+}
