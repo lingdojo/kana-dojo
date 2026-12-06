@@ -162,9 +162,7 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
   const selectedPairs2 = useMemo<Record<string, string>>(
     () =>
       Object.fromEntries(
-        selectedRomaji
-          .map((key, i) => [key, selectedKana[i] ?? ''])
-          .reverse(),
+        selectedRomaji.map((key, i) => [key, selectedKana[i] ?? '']).reverse(),
       ),
     [selectedRomaji, selectedKana],
   );
@@ -201,9 +199,13 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
       return selected;
     },
   );
-  const correctKanaCharReverse = random.bool()
-    ? selectedPairs1[correctRomajiCharReverse]
-    : selectedPairs2[correctRomajiCharReverse];
+  const correctKanaCharReverse = useMemo(
+    () =>
+      random.bool()
+        ? selectedPairs1[correctRomajiCharReverse]
+        : selectedPairs2[correctRomajiCharReverse],
+    [correctRomajiCharReverse, selectedPairs1, selectedPairs2],
+  );
 
   // Get incorrect options based on mode and current option count
   const getIncorrectOptions = useCallback(
@@ -214,9 +216,7 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
         void _;
         return getUniqueIncorrectOptions(
           correctRomajiChar,
-          Object.values(incorrectPairs).sort(
-            () => random.real(0, 1) - 0.5,
-          ),
+          Object.values(incorrectPairs).sort(() => random.real(0, 1) - 0.5),
           incorrectCount,
         );
       } else {
@@ -225,9 +225,7 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
         void _;
         return getUniqueIncorrectOptions(
           correctKanaCharReverse,
-          Object.values(incorrectPairs).sort(
-            () => random.real(0, 1) - 0.5,
-          ),
+          Object.values(incorrectPairs).sort(() => random.real(0, 1) - 0.5),
           incorrectCount,
         );
       }
@@ -448,6 +446,7 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
       } else {
         // Reverse pick mode logic
         if (
+          selectedPairs[selectedChar] === correctRomajiCharReverse ||
           reversedPairs1[selectedChar] === correctRomajiCharReverse ||
           reversedPairs2[selectedChar] === correctRomajiCharReverse
         ) {
@@ -470,6 +469,7 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
       handleCorrectAnswer,
       correctKanaChar,
       selectedKana,
+      selectedPairs,
       handleWrongAnswer,
       reversedPairs1,
       reversedPairs2,
