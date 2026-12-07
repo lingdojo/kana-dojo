@@ -448,7 +448,11 @@
   "termB": "letter (English)",
   "explanation": "手紙 means physical mail, not alphabet letters. (Set 6)",
   "example": "祖母に手紙を書きました。"
-}
+},
+  {
+    "termA": "ペンション (penshon)",
+    "termB": "pension (English)",
+    "explanation": "ペンション usually means a small guesthouse or inn in Japan, not retirement income.",
+    "example": "夏休みに家族でペンションに泊まりました。"
+  }
 ]
-
-
