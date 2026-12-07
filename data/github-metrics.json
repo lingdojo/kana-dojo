@@ -5685,5 +5685,16 @@
       "forks": 8,
       "contributors": 0
     }
+  },
+  {
+    "collectedAt": "2026-12-07T00:01:08.965Z",
+    "stars": 3973,
+    "forks": 4087,
+    "contributors": 3854,
+    "diff": {
+      "stars": 2,
+      "forks": 0,
+      "contributors": 1
+    }
   }
 ]
