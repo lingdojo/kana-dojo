@@ -477,7 +477,7 @@
     "id": "sumi-coal",
     "backgroundColor": "oklch(13.0% 0.015 260.0 / 1)",
     "mainColor": "oklch(68.0% 0.035 220.0 / 1)",
-      "secondaryColor": "oklch(45.0% 0.025 260.0 / 1)"
+    "secondaryColor": "oklch(45.0% 0.025 260.0 / 1)"
   },
   {
     "id": "tangerine-fizz",
@@ -486,22 +486,10 @@
     "secondaryColor": "oklch(80.0% 0.125 95.0 / 1)"
   },
   {
-    "id": "thunder-god",
-    "backgroundColor": "oklch(14.0% 0.058 290.0 / 1)",
-    "mainColor": "oklch(88.0% 0.195 95.0 / 1)",
-    "secondaryColor": "oklch(75.0% 0.180 275.0 / 1)"
-  },
-  {
     "id": "robot-anime",
     "backgroundColor": "oklch(16.0% 0.055 270.0 / 1)",
     "mainColor": "oklch(72.0% 0.195 220.0 / 1)",
     "secondaryColor": "oklch(68.0% 0.205 30.0 / 1)"
-  },
-  {
-    "id": "matcha-drift",
-    "backgroundColor": "oklch(18.5% 0.035 140.0 / 1)",
-    "mainColor": "oklch(76.0% 0.140 135.0 / 1)",
-    "secondaryColor": "oklch(72.0% 0.070 80.0 / 1)"
   },
   {
     "id": "shoji-sunlight",
@@ -528,9 +516,45 @@
     "secondaryColor": "oklch(55.0% 0.055 65.0 / 1)"
   },
   {
-    "id": "wasanbon",
-    "backgroundColor": "oklch(96.0% 0.012 95.0 / 1)",
-    "mainColor": "oklch(62.0% 0.110 75.0 / 1)",
-    "secondaryColor": "oklch(70.0% 0.060 85.0 / 1)"
-  }
+    "id": "fuji-sunrise",
+    "backgroundColor": "oklch(23.0% 0.048 40.0 / 1)",
+    "mainColor": "oklch(85.0% 0.155 55.0 / 1)",
+    "secondaryColor": "oklch(72.0% 0.175 25.0 / 1)"
+  },
+  {
+    "id": "midnight-sushi",
+    "backgroundColor": "oklch(15.0% 0.028 255.0 / 1)",
+    "mainColor": "oklch(82.0% 0.155 210.0 / 1)",
+    "secondaryColor": "oklch(70.0% 0.145 35.0 / 1)"
+  },
+  {
+    "id": "wind-god",
+    "backgroundColor": "oklch(19.0% 0.045 175.0 / 1)",
+    "mainColor": "oklch(82.0% 0.155 180.0 / 1)",
+    "secondaryColor": "oklch(72.0% 0.135 165.0 / 1)"
+  },
+  {
+    "id": "castle-gate",
+    "backgroundColor": "oklch(23.0% 0.018 75.0 / 1)",
+    "mainColor": "oklch(70.0% 0.055 80.0 / 1)",
+    "secondaryColor": "oklch(60.0% 0.145 25.0 / 1)"
+  },
+  {
+    "id": "night-market",
+    "backgroundColor": "oklch(16.0% 0.035 35.0 / 1)",
+    "mainColor": "oklch(75.0% 0.165 55.0 / 1)",
+    "secondaryColor": "oklch(62.0% 0.185 20.0 / 1)"
+  },
+    {
+    "id": "kumo-sky",
+    "backgroundColor": "oklch(90.0% 0.020 220.0 / 1)",
+    "mainColor": "oklch(60.0% 0.090 215.0 / 1)",
+    "secondaryColor": "oklch(70.0% 0.060 200.0 / 1)"
+  },
+  {
+  "id": "hanabi-festival",
+  "backgroundColor": "oklch(14.0% 0.055 275.0 / 1)",
+  "mainColor": "oklch(85.0% 0.200 35.0 / 1)",
+  "secondaryColor": "oklch(78.0% 0.215 310.0 / 1)"
+}
 ]
