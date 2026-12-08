@@ -197,5 +197,11 @@
   "english": "I'll put it in my calendar so I won't forget homework.",
   "jlpt": "N4"
    },
-  {"japanese": "日本語を勉強し始めて三か月です。", "romaji": "Nihongo o benkyou shihajimete sankagetsu desu.", "english": "It has been three months since I started studying Japanese.", "jlpt": "N5"}
+  {"japanese": "日本語を勉強し始めて三か月です。", "romaji": "Nihongo o benkyou shihajimete sankagetsu desu.", "english": "It has been three months since I started studying Japanese.", "jlpt": "N5"},
+  {
+    "japanese": "週末は友達と映画を見に行くつもりです。",
+    "romaji": "Shuumatsu wa tomodachi to eiga o mi ni iku tsumori desu.",
+    "english": "I plan to go to a movie with friends this weekend.",
+    "jlpt": "N4"
+  }
 ]
