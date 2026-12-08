@@ -551,4 +551,17 @@
     "mainColor": "oklch(60.0% 0.090 215.0 / 1)",
     "secondaryColor": "oklch(70.0% 0.060 200.0 / 1)"
   }
+    {
+    "id": "night-market",
+    "backgroundColor": "oklch(16.0% 0.035 35.0 / 1)",
+    "mainColor": "oklch(75.0% 0.165 55.0 / 1)",
+    "secondaryColor": "oklch(62.0% 0.185 20.0 / 1)"
+  },
+  {
+    "id": "sumi-ink",
+    "backgroundColor": "oklch(14.0% 0.010 260.0 / 1)",
+    "mainColor": "oklch(90.0% 0.015 95.0 / 1)",
+    "secondaryColor": "oklch(58.0% 0.060 260.0 / 1)"
+  }
+]
 ]
