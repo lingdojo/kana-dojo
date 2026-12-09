@@ -263,6 +263,15 @@ describe('Text Extractor', () => {
         expect(decodeHtmlEntities('&#x41;')).toBe('A');
         expect(decodeHtmlEntities('&#x3042;')).toBe('あ');
       });
+
+      it('should leave out-of-range numeric entities unchanged', () => {
+        expect(decodeHtmlEntities('&#1114112;')).toBe('&#1114112;');
+        expect(decodeHtmlEntities('&#x110000;')).toBe('&#x110000;');
+      });
+
+      it('should decode the maximum valid code point', () => {
+        expect(decodeHtmlEntities('&#x10FFFF;')).toBe('\u{10FFFF}');
+      });
     });
 
     describe('stripHtmlTags', () => {
@@ -304,6 +313,10 @@ describe('Text Extractor', () => {
       it('should preserve Unicode characters', () => {
         const html = '<div>こんにちは 世界</div>';
         expect(extractText(html)).toBe('こんにちは 世界');
+      });
+
+      it('should not throw on out-of-range numeric entities', () => {
+        expect(extractText('&#1114112;')).toBe('&#1114112;');
       });
 
       it('should handle empty input', () => {
