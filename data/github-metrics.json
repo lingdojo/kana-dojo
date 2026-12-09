@@ -5707,5 +5707,38 @@
       "forks": 2,
       "contributors": 1
     }
+  },
+  {
+    "collectedAt": "2026-12-08T00:01:06.696Z",
+    "stars": 3977,
+    "forks": 4095,
+    "contributors": 3866,
+    "diff": {
+      "stars": 5,
+      "forks": 6,
+      "contributors": 11
+    }
+  },
+  {
+    "collectedAt": "2026-12-08T12:01:11.758Z",
+    "stars": 3980,
+    "forks": 4097,
+    "contributors": 3867,
+    "diff": {
+      "stars": 3,
+      "forks": 2,
+      "contributors": 1
+    }
+  },
+  {
+    "collectedAt": "2026-12-09T00:01:04.710Z",
+    "stars": 3980,
+    "forks": 4102,
+    "contributors": 3874,
+    "diff": {
+      "stars": 0,
+      "forks": 5,
+      "contributors": 7
+    }
   }
 ]
