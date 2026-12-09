@@ -442,5 +442,21 @@
   "termB": "smart (English)",
   "explanation": "Often means slim/stylish, not necessarily intelligent. (Set 3)",
   "example": "彼はスマートな着こなしをしている。"
+},
+  {
+  "termA": "手紙 (tegami)",
+  "termB": "letter (English)",
+  "explanation": "手紙 means physical mail, not alphabet letters. (Set 6)",
+  "example": "祖母に手紙を書きました。"
 }
+]
+
+
+,
+  {
+    "termA": " イメージ (imeeji) " ,
+    "termB": " image " ,
+    "explanation": " Often means impression/public image. (Set 6) " ,
+    "example": " 会社のイメージが良くなった。 "
+  }
 ]
