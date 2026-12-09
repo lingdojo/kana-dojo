@@ -37,4 +37,28 @@ describe('evaluateKanaAdaptivePositions', () => {
 
     expect(result).toEqual([true, false, false]);
   });
+
+  it('keeps reverse positions aligned when a kana takes several code units', () => {
+    // きゃ is two code units. The second prompt part must not be credited
+    // with the second half of the first kana.
+    const partial = evaluateKanaAdaptivePositions({
+      promptChars: ['kya', 'shi'],
+      answerParts: ['きゃ', 'し'],
+      inputValue: 'きゃ',
+      isReverse: true,
+      altRomanjiMap: new Map(),
+    });
+
+    expect(partial).toEqual([true, false]);
+
+    const full = evaluateKanaAdaptivePositions({
+      promptChars: ['kya', 'shi'],
+      answerParts: ['きゃ', 'し'],
+      inputValue: 'きゃし',
+      isReverse: true,
+      altRomanjiMap: new Map(),
+    });
+
+    expect(full).toEqual([true, true]);
+  });
 });
