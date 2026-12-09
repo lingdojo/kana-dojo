@@ -443,26 +443,22 @@
   "explanation": "Often means slim/stylish, not necessarily intelligent. (Set 3)",
   "example": "彼はスマートな着こなしをしている。"
 },
-  {
-  "termA": "手紙 (tegami)",
-  "termB": "letter (English)",
-  "explanation": "手紙 means physical mail, not alphabet letters. (Set 6)",
-  "example": "祖母に手紙を書きました。"
-},
+   {
+    "termA": "手紙 (tegami)",
+    "termB": "letter (English)",
+    "explanation": "手紙 means physical mail, not alphabet letters. (Set 6)",
+    "example": "祖母に手紙を書きました。"
+  },
   {
     "termA": "ペンション (penshon)",
     "termB": "pension (English)",
     "explanation": "ペンション usually means a small guesthouse or inn in Japan, not retirement income.",
     "example": "夏休みに家族でペンションに泊まりました。"
-  }
-]
-
-
-,
+  },
   {
-    "termA": " イメージ (imeeji) " ,
-    "termB": " image " ,
-    "explanation": " Often means impression/public image. (Set 6) " ,
-    "example": " 会社のイメージが良くなった。 "
+    "termA": "イメージ (imeeji)",
+    "termB": "image",
+    "explanation": "Often means impression/public image. (Set 6)",
+    "example": "会社のイメージが良くなった。"
   }
 ]
