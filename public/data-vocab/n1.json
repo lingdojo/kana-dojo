@@ -123,13 +123,13 @@
     "jmdict_seq": "1352190",
     "kana": "あがり",
     "kanji": "上がり",
-    "waller_definition": "1. slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish, after"
+    "waller_definition": "slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish"
   },
   {
     "jmdict_seq": "1352290",
     "kana": "あがる",
     "kanji": "上がる",
-    "waller_definition": "to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,"
+    "waller_definition": "to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on"
   },
   {
     "jmdict_seq": "1580270",
@@ -171,7 +171,7 @@
     "jmdict_seq": "1000260",
     "kana": "あくどい",
     "kanji": "悪どい",
-    "waller_definition": "1. gaudy, showy, excessive, 2. vicious"
+    "waller_definition": "gaudy, showy, excessive, vicious"
   },
   {
     "jmdict_seq": "1575770",
@@ -267,7 +267,7 @@
     "jmdict_seq": "1000320",
     "kana": "あそこ",
     "kanji": "彼処",
-    "waller_definition": "1. (uk) there, over there, that place, 2. (X) (col) genitals"
+    "waller_definition": "there, over there, that place"
   },
   {
     "jmdict_seq": "1581630",
@@ -315,7 +315,7 @@
     "jmdict_seq": "1483185",
     "kana": "あちら",
     "kanji": "彼方",
-    "waller_definition": "1. there, yonder, that"
+    "waller_definition": "there, yonder, that"
   },
   {
     "jmdict_seq": "1612620",
@@ -645,7 +645,7 @@
     "jmdict_seq": "1284460",
     "kana": "あわす",
     "kanji": "合わす",
-    "waller_definition": "to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to"
+    "waller_definition": "to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match"
   },
   {
     "jmdict_seq": "1284470",
@@ -705,7 +705,7 @@
     "jmdict_seq": "1584930",
     "kana": "あんまり",
     "kanji": "余り",
-    "waller_definition": "not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema"
+    "waller_definition": "not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess"
   },
   {
     "jmdict_seq": "",
@@ -795,7 +795,7 @@
     "jmdict_seq": "1585360",
     "kana": "いがむ",
     "kanji": "歪む",
-    "waller_definition": "to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv"
+    "waller_definition": "to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant"
   },
   {
     "jmdict_seq": "1372410",
@@ -819,7 +819,7 @@
     "jmdict_seq": "1251120",
     "kana": "いきさつ",
     "kanji": "経緯",
-    "waller_definition": "1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c"
+    "waller_definition": "details, whole story, sequence of events, particulars, how it started, how things got this way"
   },
   {
     "jmdict_seq": "1578800",
@@ -1041,7 +1041,7 @@
     "jmdict_seq": "1576260",
     "kana": "いちじつ",
     "kanji": "一日",
-    "waller_definition": "1. one day, 2. first of month"
+    "waller_definition": "one day, first of month"
   },
   {
     "jmdict_seq": "2859332",
@@ -1071,7 +1071,7 @@
     "jmdict_seq": "1166180",
     "kana": "いちぶ",
     "kanji": "一部",
-    "waller_definition": "1. one copy e.g. of a document, 2. a part, partly, some"
+    "waller_definition": "one copy e.g. of a document, a part, partly, some"
   },
   {
     "jmdict_seq": "1166200",
@@ -1509,7 +1509,7 @@
     "jmdict_seq": "1581440",
     "kana": "うちこむ",
     "kanji": "打ち込む",
-    "waller_definition": "to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int"
+    "waller_definition": "to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into"
   },
   {
     "jmdict_seq": "1419250",
@@ -1653,7 +1653,7 @@
     "jmdict_seq": "1341790",
     "kana": "うるおう",
     "kanji": "潤う",
-    "waller_definition": "to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t"
+    "waller_definition": "to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm"
   },
   {
     "jmdict_seq": "1481920",
@@ -1677,7 +1677,7 @@
     "jmdict_seq": "1580400",
     "kana": "うわて",
     "kanji": "上手",
-    "waller_definition": "1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on"
+    "waller_definition": "upper part, upper stream, left side (of a stage), skillful (only in comparisons), dexterity"
   },
   {
     "jmdict_seq": "1352770",
@@ -2277,7 +2277,7 @@
     "jmdict_seq": "1236680",
     "kana": "おそれいる",
     "kanji": "恐れ入る",
-    "waller_definition": "to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b"
+    "waller_definition": "to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry"
   },
   {
     "jmdict_seq": "1002390",
@@ -2331,7 +2331,7 @@
     "jmdict_seq": "1182940",
     "kana": "おつ",
     "kanji": "乙",
-    "waller_definition": "1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the"
+    "waller_definition": "strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2nd in rank"
   },
   {
     "jmdict_seq": "1001980",
@@ -2487,7 +2487,7 @@
     "jmdict_seq": "1694410",
     "kana": "おまけ",
     "kanji": "御負け",
-    "waller_definition": "1. a discount, a prize, 2. something additional, bonus, an extra, 3. an exaggeration"
+    "waller_definition": "a discount, a prize, something additional, bonus, an extra, an exaggeration"
   },
   {
     "jmdict_seq": "1002120",
@@ -2577,7 +2577,7 @@
     "jmdict_seq": "1589430",
     "kana": "おやつ",
     "kanji": "お八つ",
-    "waller_definition": "1. (uk) between meal snack, afternoon refreshment, afternoon tea, 2. mid-day snack"
+    "waller_definition": "between meal snack, afternoon refreshment, afternoon tea, mid-day snack"
   },
   {
     "jmdict_seq": "1523450",
@@ -2895,7 +2895,7 @@
     "jmdict_seq": "1250600",
     "kana": "かかげる",
     "kanji": "掲げる",
-    "waller_definition": "to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a"
+    "waller_definition": "to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail)"
   },
   {
     "jmdict_seq": "1573310",
@@ -2943,7 +2943,7 @@
     "jmdict_seq": "1206100",
     "kana": "かく",
     "kanji": "角",
-    "waller_definition": "1. angle, 2. bishop (shogi)"
+    "waller_definition": "angle, bishop (shogi)"
   },
   {
     "jmdict_seq": "1205510",
@@ -3117,7 +3117,7 @@
     "jmdict_seq": "1583710",
     "kana": "かざぐるま",
     "kanji": "風車",
-    "waller_definition": "1. windmill, 2. pinwheel"
+    "waller_definition": "windmill, pinwheel"
   },
   {
     "jmdict_seq": "1002790",
@@ -3255,13 +3255,13 @@
     "jmdict_seq": "1578210",
     "kana": "かたぶく",
     "kanji": "傾く",
-    "waller_definition": "to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to"
+    "waller_definition": "to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to"
   },
   {
     "jmdict_seq": "1249420",
     "kana": "かたむける",
     "kanji": "傾ける",
-    "waller_definition": "to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to"
+    "waller_definition": "to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country)"
   },
   {
     "jmdict_seq": "1266570",
@@ -3351,7 +3351,7 @@
     "jmdict_seq": "1779760",
     "kana": "かなづち",
     "kanji": "金槌",
-    "waller_definition": "1. (iron) hammer, 2. punishment"
+    "waller_definition": "(iron) hammer, punishment"
   },
   {
     "jmdict_seq": "1682400",
@@ -3519,7 +3519,7 @@
     "jmdict_seq": "1590710",
     "kana": "カルタ",
     "kanji": "加留多",
-    "waller_definition": "(pt:) (n) playing cards (pt: carta)"
+    "waller_definition": "playing cards"
   },
   {
     "jmdict_seq": "1568740",
@@ -3579,7 +3579,7 @@
     "jmdict_seq": "1590820",
     "kana": "かわる",
     "kanji": "代わる",
-    "waller_definition": "to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take"
+    "waller_definition": "to take the place of, to relieve, to be substituted for, to be exchanged, to change places with"
   },
   {
     "jmdict_seq": "1590830",
@@ -3609,7 +3609,7 @@
     "jmdict_seq": "1577620",
     "kana": "かん",
     "kanji": "冠",
-    "waller_definition": "crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra"
+    "waller_definition": "crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age"
   },
   {
     "jmdict_seq": "1214770",
@@ -4005,7 +4005,7 @@
     "jmdict_seq": "1578970",
     "kana": "がっぺい",
     "kanji": "合併",
-    "waller_definition": "combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor"
+    "waller_definition": "combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation"
   },
   {
     "jmdict_seq": "1631750",
@@ -4137,7 +4137,7 @@
     "jmdict_seq": "1222120",
     "kana": "きがね",
     "kanji": "気兼ね",
-    "waller_definition": "hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth"
+    "waller_definition": "hesitance, diffidence, feeling constraint, fear of troubling someone"
   },
   {
     "jmdict_seq": "1222110",
@@ -4347,7 +4347,7 @@
     "jmdict_seq": "1003430",
     "kana": "きっと",
     "kanji": "屹度",
-    "waller_definition": "1. (uk) surely, undoubtedly, certainly, without fail, 2. sternly, severely"
+    "waller_definition": "surely, undoubtedly, certainly, without fail, sternly, severely"
   },
   {
     "jmdict_seq": "1003440",
@@ -5109,7 +5109,7 @@
     "jmdict_seq": "1609710",
     "kana": "くぐる",
     "kanji": "潜る",
-    "waller_definition": "1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro"
+    "waller_definition": "to drive, to pass through, to evade, to hide, to dive (into or under water)"
   },
   {
     "jmdict_seq": "1594850",
@@ -5265,7 +5265,7 @@
     "jmdict_seq": "2831360",
     "kana": "くるむ",
     "kanji": "包む",
-    "waller_definition": "to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i"
+    "waller_definition": "to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with"
   },
   {
     "jmdict_seq": "1269140",
@@ -6495,7 +6495,7 @@
     "jmdict_seq": "2827352",
     "kana": "こたえる",
     "kanji": "堪える",
-    "waller_definition": "to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t"
+    "waller_definition": "to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for"
   },
   {
     "jmdict_seq": "1194360",
@@ -6669,7 +6669,7 @@
     "jmdict_seq": "2827352",
     "kana": "こらえる",
     "kanji": "堪える",
-    "waller_definition": "to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t"
+    "waller_definition": "to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for"
   },
   {
     "jmdict_seq": "1266860",
@@ -6993,7 +6993,7 @@
     "jmdict_seq": "1292960",
     "kana": "さいせい",
     "kanji": "再生",
-    "waller_definition": "playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r"
+    "waller_definition": "playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation"
   },
   {
     "jmdict_seq": "1294160",
@@ -7701,7 +7701,7 @@
     "jmdict_seq": "1579510",
     "kana": "しぎょう",
     "kanji": "施行",
-    "waller_definition": "1. execution, enforcing, carrying out"
+    "waller_definition": "execution, enforcing, carrying out"
   },
   {
     "jmdict_seq": "1005500",
@@ -7827,7 +7827,7 @@
     "jmdict_seq": "1185920",
     "kana": "したじ",
     "kanji": "下地",
-    "waller_definition": "groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade"
+    "waller_definition": "groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement"
   },
   {
     "jmdict_seq": "1467520",
@@ -7947,7 +7947,7 @@
     "jmdict_seq": "1554200",
     "kana": "しのぐ",
     "kanji": "凌ぐ",
-    "waller_definition": "to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t"
+    "waller_definition": "to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy"
   },
   {
     "jmdict_seq": "1307610",
@@ -7983,7 +7983,7 @@
     "jmdict_seq": "1335540",
     "kana": "しぶい",
     "kanji": "渋い",
-    "waller_definition": "1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3"
+    "waller_definition": "tasteful (clothing), cool, an aura of refined masculinity, astringent, sullen, bitter (taste)"
   },
   {
     "jmdict_seq": "1311380",
@@ -9381,7 +9381,7 @@
     "jmdict_seq": "1580485",
     "kana": "じょうふ",
     "kanji": "丈夫",
-    "waller_definition": "1. hero, gentleman, warrior, manly person, 2. good health, robustness, strong, solid, durable"
+    "waller_definition": "hero, gentleman, warrior, manly person, good health, robustness, strong, solid, durable"
   },
   {
     "jmdict_seq": "1357050",
@@ -9495,7 +9495,7 @@
     "jmdict_seq": "1371390",
     "kana": "すいき",
     "kanji": "水気",
-    "waller_definition": "1. moisture, dampness, vapor, 2. dropsy, edema"
+    "waller_definition": "moisture, dampness, vapor, dropsy, edema"
   },
   {
     "jmdict_seq": "1371460",
@@ -9771,7 +9771,7 @@
     "jmdict_seq": "1374620",
     "kana": "せい",
     "kanji": "制",
-    "waller_definition": "system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin"
+    "waller_definition": "system, organization, imperial command, laws, regulation, control, government, suppression, restraint"
   },
   {
     "jmdict_seq": "1380580",
@@ -10995,7 +10995,7 @@
     "jmdict_seq": "1211310",
     "kana": "たえる",
     "kanji": "堪える",
-    "waller_definition": "to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t"
+    "waller_definition": "to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for"
   },
   {
     "jmdict_seq": "1633260",
@@ -11079,7 +11079,7 @@
     "jmdict_seq": "1216210",
     "kana": "たち",
     "kanji": "館",
-    "waller_definition": "1. mansion, small castle"
+    "waller_definition": "mansion, small castle"
   },
   {
     "jmdict_seq": "1551810",
@@ -11199,7 +11199,7 @@
     "jmdict_seq": "1597150",
     "kana": "たばこ",
     "kanji": "煙草",
-    "waller_definition": "(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes"
+    "waller_definition": "tobacco, cigarettes"
   },
   {
     "jmdict_seq": "1597160",
@@ -11265,7 +11265,7 @@
     "jmdict_seq": "1513250",
     "kana": "たもつ",
     "kanji": "保つ",
-    "waller_definition": "to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we"
+    "waller_definition": "to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure"
   },
   {
     "jmdict_seq": "1545360",
@@ -11301,7 +11301,7 @@
     "jmdict_seq": "1370870",
     "kana": "たれる",
     "kanji": "垂れる",
-    "waller_definition": "to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave"
+    "waller_definition": "to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle"
   },
   {
     "jmdict_seq": "1891990",
@@ -11463,7 +11463,7 @@
     "jmdict_seq": "1408870",
     "kana": "だげき",
     "kanji": "打撃",
-    "waller_definition": "1. blow, shock, strike, damage, 2. batting (baseball)"
+    "waller_definition": "blow, shock, strike, damage, batting (baseball)"
   },
   {
     "jmdict_seq": "1409040",
@@ -11517,7 +11517,7 @@
     "jmdict_seq": "1419320",
     "kana": "だん",
     "kanji": "壇",
-    "waller_definition": "1. platform, podium, rostrum, 2. (arch) mandala"
+    "waller_definition": "platform, podium, rostrum, (arch) mandala"
   },
   {
     "jmdict_seq": "1419230",
@@ -11955,7 +11955,7 @@
     "jmdict_seq": "1163940",
     "kana": "ちょっと",
     "kanji": "一寸",
-    "waller_definition": "(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath"
+    "waller_definition": "just a minute, a short time, a while, just a little, somewhat, easily, readily"
   },
   {
     "jmdict_seq": "1427150",
@@ -12141,7 +12141,7 @@
     "jmdict_seq": "1444150",
     "kana": "つく",
     "kanji": "吐く",
-    "waller_definition": "1. to breathe, 2. to tell (lies), 3. to vomit, to disgorge"
+    "waller_definition": "to breathe, to tell (lies), to vomit, to disgorge"
   },
   {
     "jmdict_seq": "1370090",
@@ -12201,7 +12201,7 @@
     "jmdict_seq": "1610410",
     "kana": "つっぱる",
     "kanji": "突っ張る",
-    "waller_definition": "to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in"
+    "waller_definition": "to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion)"
   },
   {
     "jmdict_seq": "1449590",
@@ -12213,7 +12213,7 @@
     "jmdict_seq": "1456895",
     "kana": "つつく",
     "kanji": "突く",
-    "waller_definition": "1. to thrust, to strike, to attack, 2. to poke, to nudge, to pick at"
+    "waller_definition": "to thrust, to strike, to attack, to poke, to nudge, to pick at"
   },
   {
     "jmdict_seq": "1598000",
@@ -12831,7 +12831,7 @@
     "jmdict_seq": "1008490",
     "kana": "と",
     "kanji": "",
-    "waller_definition": "1. if (conjunction), 2. promoted pawn (shogi) (abbr)"
+    "waller_definition": "if (conjunction), promoted pawn (shogi) (abbr)"
   },
   {
     "jmdict_seq": "1535960",
@@ -14331,7 +14331,7 @@
     "jmdict_seq": "2863070",
     "kana": "ねず",
     "kanji": "鼠",
-    "waller_definition": "1. mouse, rat, 2. dark gray, slate color"
+    "waller_definition": "mouse, rat, dark gray, slate color"
   },
   {
     "jmdict_seq": "1444380",
@@ -14553,7 +14553,7 @@
     "jmdict_seq": "1354910",
     "kana": "のりこむ",
     "kanji": "乗り込む",
-    "waller_definition": "to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int"
+    "waller_definition": "to board, to embark on, to get into (a car), to ship (passengers), to man (a ship)"
   },
   {
     "jmdict_seq": "1369820",
@@ -14721,7 +14721,7 @@
     "jmdict_seq": "1600670",
     "kana": "はがす",
     "kanji": "剥がす",
-    "waller_definition": "to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t"
+    "waller_definition": "to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach"
   },
   {
     "jmdict_seq": "1471300",
@@ -14835,7 +14835,7 @@
     "jmdict_seq": "1419400",
     "kana": "はずむ",
     "kanji": "弾む",
-    "waller_definition": "to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to"
+    "waller_definition": "to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to"
   },
   {
     "jmdict_seq": "1471380",
@@ -14997,7 +14997,7 @@
     "jmdict_seq": "1601030",
     "kana": "はまる",
     "kanji": "填まる",
-    "waller_definition": "to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be"
+    "waller_definition": "to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived"
   },
   {
     "jmdict_seq": "1601040",
@@ -15471,7 +15471,7 @@
     "jmdict_seq": "1169360",
     "kana": "ひっかける",
     "kanji": "引っ掛ける",
-    "waller_definition": "1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar"
+    "waller_definition": "to hang (something) on (something), to throw on (clothes), to hook, to catch, to trap"
   },
   {
     "jmdict_seq": "1487510",
@@ -15807,7 +15807,7 @@
     "jmdict_seq": "1499960",
     "kana": "ふうぞく",
     "kanji": "風俗",
-    "waller_definition": "1. manners, customs, 2. sex service, sex industry"
+    "waller_definition": "manners, customs, sex service, sex industry"
   },
   {
     "jmdict_seq": "1500020",
@@ -17247,7 +17247,7 @@
     "jmdict_seq": "1604010",
     "kana": "まちまち",
     "kanji": "区々",
-    "waller_definition": "1. several, various, divergent, conflicting, different, diverse, 2. trivial"
+    "waller_definition": "several, various, divergent, conflicting, different, diverse, trivial"
   },
   {
     "jmdict_seq": "1604040",
@@ -17901,7 +17901,7 @@
     "jmdict_seq": "1346450",
     "kana": "めす",
     "kanji": "召す",
-    "waller_definition": "to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a"
+    "waller_definition": "to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink"
   },
   {
     "jmdict_seq": "1312880",
@@ -17997,7 +17997,7 @@
     "jmdict_seq": "1362930",
     "kana": "もうしでる",
     "kanji": "申し出る",
-    "waller_definition": "to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati"
+    "waller_definition": "to report to, to tell, to suggest, to submit, to request, to make an offer"
   },
   {
     "jmdict_seq": "1363030",
@@ -18099,7 +18099,7 @@
     "jmdict_seq": "1612060",
     "kana": "もち",
     "kanji": "持ち",
-    "waller_definition": "1. hold, charge, keep possession, in charge, 2. wear, durability, life, draw, 3. usage (suff)"
+    "waller_definition": "hold, charge, keep possession, in charge, wear, durability, life, draw, usage"
   },
   {
     "jmdict_seq": "1315630",
@@ -18195,7 +18195,7 @@
     "jmdict_seq": "1292160",
     "kana": "もよおす",
     "kanji": "催す",
-    "waller_definition": "to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick"
+    "waller_definition": "to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of"
   },
   {
     "jmdict_seq": "1605320",
@@ -18549,7 +18549,7 @@
     "jmdict_seq": "1541710",
     "kana": "ゆうりょく",
     "kanji": "有力",
-    "waller_definition": "1. influence, prominence, 2. potent"
+    "waller_definition": "influence, prominence, potent"
   },
   {
     "jmdict_seq": "1540590",
@@ -19221,7 +19221,7 @@
     "jmdict_seq": "1560120",
     "kana": "ろこつ",
     "kanji": "露骨",
-    "waller_definition": "1. frank, blunt, plain, outspoken, 2. conspicuous, open, 3. broad, suggestive"
+    "waller_definition": "frank, blunt, plain, outspoken, conspicuous, open, broad, suggestive"
   },
   {
     "jmdict_seq": "1561660",
@@ -19401,7 +19401,7 @@
     "jmdict_seq": "1019940",
     "kana": "アンケート",
     "kanji": "",
-    "waller_definition": "(fr:) (n) questionnaire (fr: enquete), survey"
+    "waller_definition": "questionnaire, survey"
   },
   {
     "jmdict_seq": "1019950",
@@ -19551,7 +19551,7 @@
     "jmdict_seq": "1039000",
     "kana": "カルテ",
     "kanji": "",
-    "waller_definition": "(de:) (n) clinical records (de: Karte)"
+    "waller_definition": "clinical records"
   },
   {
     "jmdict_seq": "1039490",
@@ -19749,7 +19749,7 @@
     "jmdict_seq": "1064050",
     "kana": "ジーパン",
     "kanji": "Ｇパン",
-    "waller_definition": "jeans (lit: jeans pants), dungarees"
+    "waller_definition": "jeans, dungarees"
   },
   {
     "jmdict_seq": "1065290",
@@ -19815,7 +19815,7 @@
     "jmdict_seq": "1071600",
     "kana": "ストロボ",
     "kanji": "",
-    "waller_definition": "stroboscope (lit: strobo), strobe lamp, stroboscopic lamp"
+    "waller_definition": "stroboscope, strobe lamp, stroboscopic lamp"
   },
   {
     "jmdict_seq": "1072310",
@@ -19881,7 +19881,7 @@
     "jmdict_seq": "1075190",
     "kana": "ゼリー",
     "kanji": "",
-    "waller_definition": "1. jelly, 2. Jerry"
+    "waller_definition": "jelly, Jerry"
   },
   {
     "jmdict_seq": "1075270",
@@ -20049,7 +20049,7 @@
     "jmdict_seq": "1083290",
     "kana": "デッサン",
     "kanji": "",
-    "waller_definition": "(fr:) (n) rough sketch (fr: dessin)"
+    "waller_definition": "rough sketch"
   },
   {
     "jmdict_seq": "1084080",
@@ -20109,7 +20109,7 @@
     "jmdict_seq": "1089740",
     "kana": "ナイター",
     "kanji": "",
-    "waller_definition": "game under lights (e.g. baseball) (lit: nighter), night game"
+    "waller_definition": "game under lights (e.g. baseball), night game"
   },
   {
     "jmdict_seq": "1090630",
@@ -20145,7 +20145,7 @@
     "jmdict_seq": "1093780",
     "kana": "ノイローゼ",
     "kanji": "",
-    "waller_definition": "(de:) (n) neurosis (de: Neurose)"
+    "waller_definition": "neurosis"
   },
   {
     "jmdict_seq": "1096430",
@@ -20193,7 +20193,7 @@
     "jmdict_seq": "1103110",
     "kana": "パンク",
     "kanji": "",
-    "waller_definition": "1. (abbr) puncture, bursting, 2. punk"
+    "waller_definition": "(abbr) puncture, bursting, punk"
   },
   {
     "jmdict_seq": "1104300",
@@ -20529,13 +20529,13 @@
     "jmdict_seq": "1146160",
     "kana": "レンタカー",
     "kanji": "",
-    "waller_definition": "hire car (lit: rent-a-car)"
+    "waller_definition": "hire car"
   },
   {
     "jmdict_seq": "1146230",
     "kana": "レントゲン",
     "kanji": "",
-    "waller_definition": "X-ray (lit: Roentgen)"
+    "waller_definition": "X-ray"
   },
   {
     "jmdict_seq": "1146750",

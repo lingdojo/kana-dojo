@@ -171,7 +171,7 @@
     "jmdict_seq": "1383680",
     "kana": "あと",
     "kanji": "跡",
-    "waller_definition": "(1) trace,tracks,mark,sign,(2) remains,ruins,(3) scar"
+    "waller_definition": "trace,tracks,mark,sign,remains,ruins,scar"
   },
   {
     "jmdict_seq": "1254480",
@@ -249,7 +249,7 @@
     "jmdict_seq": "1263510",
     "kana": "あらわれる",
     "kanji": "現れる",
-    "waller_definition": "(1) to appear,to come in sight,to become visible,(2) to express oneself"
+    "waller_definition": "to appear,to come in sight,to become visible,to express oneself"
   },
   {
     "jmdict_seq": "1586820",
@@ -585,13 +585,13 @@
     "jmdict_seq": "1164510",
     "kana": "いったい",
     "kanji": "一体",
-    "waller_definition": "(1) one object,one body,(2) what on earth?,really?,(3) generally"
+    "waller_definition": "one object,one body,what on earth?,really?,generally"
   },
   {
     "jmdict_seq": "1164740",
     "kana": "いっち",
     "kanji": "一致",
-    "waller_definition": "(1) coincidence,agreement,(2) conformity"
+    "waller_definition": "coincidence,agreement,conformity"
   },
   {
     "jmdict_seq": "1577130",
@@ -609,7 +609,7 @@
     "jmdict_seq": "1166510",
     "kana": "いっぽう",
     "kanji": "一方",
-    "waller_definition": "(1) on the other hand,(2) meanwhile,(3) only,simple,in turn"
+    "waller_definition": "on the other hand,meanwhile,only,simple,in turn"
   },
   {
     "jmdict_seq": "1188880",
@@ -699,7 +699,7 @@
     "jmdict_seq": "1155710",
     "kana": "いらい",
     "kanji": "依頼",
-    "waller_definition": "(1) request,commission,dispatch,(2) dependence,trust"
+    "waller_definition": "request,commission,dispatch,dependence,trust"
   },
   {
     "jmdict_seq": "1587700",
@@ -885,7 +885,7 @@
     "jmdict_seq": "1471560",
     "kana": "うま",
     "kanji": "馬",
-    "waller_definition": "(1) horse,(2) promoted bishop (shogi)"
+    "waller_definition": "horse,promoted bishop (shogi)"
   },
   {
     "jmdict_seq": "1609350",
@@ -999,7 +999,7 @@
     "jmdict_seq": "1029430",
     "kana": "エネルギー",
     "kanji": "",
-    "waller_definition": "(n) energy (de: Energie)"
+    "waller_definition": "energy"
   },
   {
     "jmdict_seq": "1588760",
@@ -1131,7 +1131,7 @@
     "jmdict_seq": "1032390",
     "kana": "オーバー",
     "kanji": "",
-    "waller_definition": "(1) overcoat,(2) over"
+    "waller_definition": "overcoat,over"
   },
   {
     "jmdict_seq": "1413140",
@@ -1287,7 +1287,7 @@
     "jmdict_seq": "1535140",
     "kana": "おめにかかる",
     "kanji": "お目に掛かる",
-    "waller_definition": ""
+    "waller_definition": "to meet, to see"
   },
   {
     "jmdict_seq": "1589340",
@@ -1839,7 +1839,7 @@
     "jmdict_seq": "1242590",
     "kana": "かね",
     "kanji": "金",
-    "waller_definition": "(1) gold,(2) gold general (shogi) (abbr)"
+    "waller_definition": "gold,gold general (shogi) (abbr)"
   },
   {
     "jmdict_seq": "1191060",
@@ -1875,7 +1875,7 @@
     "jmdict_seq": "1352150",
     "kana": "かみ",
     "kanji": "上",
-    "waller_definition": "(1) first volume,(2) superior quality,(3) governmental"
+    "waller_definition": "first volume,superior quality,governmental"
   },
   {
     "jmdict_seq": "1364440",
@@ -2073,7 +2073,7 @@
     "jmdict_seq": "1211490",
     "kana": "かんせい",
     "kanji": "完成",
-    "waller_definition": "(1) complete,completion,(2) perfection,accomplishment"
+    "waller_definition": "complete,completion,perfection,accomplishment"
   },
   {
     "jmdict_seq": "1211510",
@@ -2409,7 +2409,7 @@
     "jmdict_seq": "2269050",
     "kana": "きゅうに",
     "kanji": "急に",
-    "waller_definition": ""
+    "waller_definition": "suddenly, abruptly"
   },
   {
     "jmdict_seq": "1230360",
@@ -2535,7 +2535,7 @@
     "jmdict_seq": "1384860",
     "kana": "きれる",
     "kanji": "切れる",
-    "waller_definition": "(1) to cut well,to be sharp,(2) to break (off)"
+    "waller_definition": "to cut well,to be sharp,to break (off)"
   },
   {
     "jmdict_seq": "1223440",
@@ -2553,13 +2553,13 @@
     "jmdict_seq": "1242600",
     "kana": "きん",
     "kanji": "金",
-    "waller_definition": "(1) gold,(2) gold general (shogi) (abbr)"
+    "waller_definition": "gold,gold general (shogi) (abbr)"
   },
   {
     "jmdict_seq": "1595090",
     "kana": "ぎん",
     "kanji": "銀",
-    "waller_definition": "(1) silver,silver coin,silver paint"
+    "waller_definition": "silver,silver coin,silver paint"
   },
   {
     "jmdict_seq": "1241490",
@@ -2763,7 +2763,7 @@
     "jmdict_seq": "1046430",
     "kana": "グラス",
     "kanji": "",
-    "waller_definition": "(1) glass,(2) grass"
+    "waller_definition": "glass,grass"
   },
   {
     "jmdict_seq": "1046840",
@@ -3639,7 +3639,7 @@
     "jmdict_seq": "1055000",
     "kana": "サービス",
     "kanji": "",
-    "waller_definition": "(1) service,support system,(2) goods or services without charge"
+    "waller_definition": "service,support system,goods or services without charge"
   },
   {
     "jmdict_seq": "1296300",
@@ -3705,7 +3705,7 @@
     "jmdict_seq": "1056230",
     "kana": "サイン",
     "kanji": "",
-    "waller_definition": "(1) autograph,(2) sign,(3) sine"
+    "waller_definition": "autograph,sign,sine"
   },
   {
     "jmdict_seq": "1235950",
@@ -3771,7 +3771,7 @@
     "jmdict_seq": "1583260",
     "kana": "さける",
     "kanji": "避ける",
-    "waller_definition": "(1) to avoid (physical contact ),(2) to ward off,to avert"
+    "waller_definition": "to avoid (physical contact ),to ward off,to avert"
   },
   {
     "jmdict_seq": "1310090",
@@ -3795,13 +3795,13 @@
     "jmdict_seq": "1541900",
     "kana": "さそう",
     "kanji": "誘う",
-    "waller_definition": "(1) to invite,to ask,(2) to tempt,to lure,to induce"
+    "waller_definition": "to invite,to ask,to tempt,to lure,to induce"
   },
   {
     "jmdict_seq": "1298960",
     "kana": "さつ",
     "kanji": "札",
-    "waller_definition": "(1) token,label,(2) ticket,(3) charm"
+    "waller_definition": "token,label,ticket,charm"
   },
   {
     "jmdict_seq": "1297510",
@@ -3873,7 +3873,7 @@
     "jmdict_seq": "1290810",
     "kana": "さゆう",
     "kanji": "左右",
-    "waller_definition": "(1) left and right,(2) influence,control,domination"
+    "waller_definition": "left and right,influence,control,domination"
   },
   {
     "jmdict_seq": "1299680",
@@ -4095,7 +4095,7 @@
     "jmdict_seq": "1316680",
     "kana": "しだい",
     "kanji": "次第",
-    "waller_definition": "(1) order,precedence,(2) circumstances,(3) immediate(ly)"
+    "waller_definition": "order,precedence,circumstances,immediate(ly)"
   },
   {
     "jmdict_seq": "1595240",
@@ -4305,7 +4305,7 @@
     "jmdict_seq": "1389460",
     "kana": "しめる",
     "kanji": "占める",
-    "waller_definition": "(1) to comprise,to account for,to make up (of),(2) to hold,to occupy"
+    "waller_definition": "to comprise,to account for,to make up (of),to hold,to occupy"
   },
   {
     "jmdict_seq": "2080210",
@@ -4569,13 +4569,13 @@
     "jmdict_seq": "2083540",
     "kana": "しょう",
     "kanji": "小",
-    "waller_definition": ""
+    "waller_definition": "small, little"
   },
   {
     "jmdict_seq": "1351270",
     "kana": "しょう",
     "kanji": "章",
-    "waller_definition": "(1) chapter,section,(2) medal"
+    "waller_definition": "chapter,section,medal"
   },
   {
     "jmdict_seq": "1351910",
@@ -4587,7 +4587,7 @@
     "jmdict_seq": "1352170",
     "kana": "じょう",
     "kanji": "上",
-    "waller_definition": "(1) first volume,(2) superior quality,(3) governmental"
+    "waller_definition": "first volume,superior quality,governmental"
   },
   {
     "jmdict_seq": "1352060",
@@ -4881,7 +4881,7 @@
     "jmdict_seq": "1168060",
     "kana": "しるし",
     "kanji": "印",
-    "waller_definition": "(1) mark,(2) symbol,(3) evidence"
+    "waller_definition": "mark,symbol,evidence"
   },
   {
     "jmdict_seq": "1355710",
@@ -5055,7 +5055,7 @@
     "jmdict_seq": "1371610",
     "kana": "すいじゅん",
     "kanji": "水準",
-    "waller_definition": "(1) water level,(2) level,standard"
+    "waller_definition": "water level,level,standard"
   },
   {
     "jmdict_seq": "1371170",
@@ -5277,7 +5277,7 @@
     "jmdict_seq": "2088240",
     "kana": "せい",
     "kanji": "生",
-    "waller_definition": "(1) draft (beer),(2) raw,unprocessed"
+    "waller_definition": "draft (beer),raw,unprocessed"
   },
   {
     "jmdict_seq": "1375260",
@@ -5295,7 +5295,7 @@
     "jmdict_seq": "2081570",
     "kana": "ぜい",
     "kanji": "税",
-    "waller_definition": ""
+    "waller_definition": "tax"
   },
   {
     "jmdict_seq": "1375290",
@@ -5571,7 +5571,7 @@
     "jmdict_seq": "1392250",
     "kana": "せんしゅ",
     "kanji": "選手",
-    "waller_definition": "(1) player (in game),(2) team"
+    "waller_definition": "player (in game),team"
   },
   {
     "jmdict_seq": "1393350",
@@ -5673,7 +5673,7 @@
     "jmdict_seq": "1397630",
     "kana": "そしき",
     "kanji": "組織",
-    "waller_definition": "(1) organization,(2) structure,construction,(3) tissue,(4) system"
+    "waller_definition": "organization,structure,construction,tissue,system"
   },
   {
     "jmdict_seq": "1581730",
@@ -5751,7 +5751,7 @@
     "jmdict_seq": "2396190",
     "kana": "それと",
     "kanji": "",
-    "waller_definition": ""
+    "waller_definition": "and also, in addition"
   },
   {
     "jmdict_seq": "1007010",
@@ -5811,7 +5811,7 @@
     "jmdict_seq": "2082450",
     "kana": "だい",
     "kanji": "大",
-    "waller_definition": ""
+    "waller_definition": "big, large, great"
   },
   {
     "jmdict_seq": "1412560",
@@ -5949,7 +5949,7 @@
     "jmdict_seq": "1076860",
     "kana": "ダイヤ",
     "kanji": "",
-    "waller_definition": "(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond"
+    "waller_definition": "dyer,diagram,(railway) schedule,diamond"
   },
   {
     "jmdict_seq": "1408370",
@@ -5991,7 +5991,7 @@
     "jmdict_seq": "2055530",
     "kana": "だが",
     "kanji": "",
-    "waller_definition": ""
+    "waller_definition": "but, however"
   },
   {
     "jmdict_seq": "1268770",
@@ -6135,7 +6135,7 @@
     "jmdict_seq": "1328820",
     "kana": "たね",
     "kanji": "種",
-    "waller_definition": "(1) seed,(2) material,(3) cause,source"
+    "waller_definition": "seed,material,cause,source"
   },
   {
     "jmdict_seq": "1404450",
@@ -6459,7 +6459,7 @@
     "jmdict_seq": "1424150",
     "kana": "ちゅうこ",
     "kanji": "中古",
-    "waller_definition": "(1) used,second-hand,old"
+    "waller_definition": "used,second-hand,old"
   },
   {
     "jmdict_seq": "1424410",
@@ -6525,7 +6525,7 @@
     "jmdict_seq": "1430230",
     "kana": "ちょうだい",
     "kanji": "頂戴",
-    "waller_definition": "(1) please do for me (preceded by -te),(2) reception,being given,get"
+    "waller_definition": "please do for me (preceded by -te),reception,being given,get"
   },
   {
     "jmdict_seq": "1427170",
@@ -6645,13 +6645,13 @@
     "jmdict_seq": "1240810",
     "kana": "つとめ",
     "kanji": "勤め",
-    "waller_definition": "(1) service,duty,business,responsibility,task,(2) Buddhist religious services"
+    "waller_definition": "service,duty,business,responsibility,task,Buddhist religious services"
   },
   {
     "jmdict_seq": "1240810",
     "kana": "つとめ",
     "kanji": "務め",
-    "waller_definition": "(1) service,duty,(2) Buddhist religious services"
+    "waller_definition": "service,duty,Buddhist religious services"
   },
   {
     "jmdict_seq": "1251900",
@@ -6711,7 +6711,7 @@
     "jmdict_seq": "1434040",
     "kana": "つり",
     "kanji": "釣",
-    "waller_definition": ""
+    "waller_definition": "fishing, change"
   },
   {
     "jmdict_seq": "1559260",
@@ -6825,7 +6825,7 @@
     "jmdict_seq": "2825960",
     "kana": "できれば",
     "kanji": "",
-    "waller_definition": ""
+    "waller_definition": "if possible"
   },
   {
     "jmdict_seq": "1328310",
@@ -7059,7 +7059,7 @@
     "jmdict_seq": "1315840",
     "kana": "とき",
     "kanji": "時",
-    "waller_definition": "(1) time,hour,(2) occasion,moment"
+    "waller_definition": "time,hour,occasion,moment"
   },
   {
     "jmdict_seq": "1198890",
@@ -7257,7 +7257,7 @@
     "jmdict_seq": "1085760",
     "kana": "トラック",
     "kanji": "",
-    "waller_definition": "(1) truck,(2) (running) track"
+    "waller_definition": "truck,(running) track"
   },
   {
     "jmdict_seq": "1088830",
@@ -7269,7 +7269,7 @@
     "jmdict_seq": "1086410",
     "kana": "トランプ",
     "kanji": "",
-    "waller_definition": "playing cards (lit: trump)"
+    "waller_definition": "playing cards"
   },
   {
     "jmdict_seq": "1326800",
@@ -7455,7 +7455,7 @@
     "jmdict_seq": "1378450",
     "kana": "なま",
     "kanji": "生",
-    "waller_definition": "(1) draft (beer),(2) raw,unprocessed"
+    "waller_definition": "draft (beer),raw,unprocessed"
   },
   {
     "jmdict_seq": "1410660",
@@ -7659,7 +7659,7 @@
     "jmdict_seq": "1397840",
     "kana": "ねずみ",
     "kanji": "鼠",
-    "waller_definition": "(1) mouse,rat,(2) dark gray,slate color"
+    "waller_definition": "mouse,rat,dark gray,slate color"
   },
   {
     "jmdict_seq": "1600160",
@@ -7755,7 +7755,7 @@
     "jmdict_seq": "2080530",
     "kana": "ノー",
     "kanji": "",
-    "waller_definition": ""
+    "waller_definition": "no"
   },
   {
     "jmdict_seq": "1260330",
@@ -7809,7 +7809,7 @@
     "jmdict_seq": "1093920",
     "kana": "ノック",
     "kanji": "",
-    "waller_definition": "(1) knock,(2) fungo (baseball)"
+    "waller_definition": "knock,fungo (baseball)"
   },
   {
     "jmdict_seq": "1600290",
@@ -7851,7 +7851,7 @@
     "jmdict_seq": "2069620",
     "kana": "はあ",
     "kanji": "",
-    "waller_definition": ""
+    "waller_definition": "huh, what, yes"
   },
   {
     "jmdict_seq": "1100610",
@@ -7893,7 +7893,7 @@
     "jmdict_seq": "1101120",
     "kana": "パイプ",
     "kanji": "",
-    "waller_definition": "(1) pipe,tube,(2) channels, official or otherwise"
+    "waller_definition": "pipe,tube,channels, official or otherwise"
   },
   {
     "jmdict_seq": "1471970",
@@ -7935,7 +7935,7 @@
     "jmdict_seq": "2646460",
     "kana": "はく",
     "kanji": "吐く",
-    "waller_definition": "(1) to breathe,(2) to tell (lies),(3) to vomit,to disgorge"
+    "waller_definition": "to breathe,to tell (lies),to vomit,to disgorge"
   },
   {
     "jmdict_seq": "1474820",
@@ -8187,7 +8187,7 @@
     "jmdict_seq": "2022640",
     "kana": "ばん",
     "kanji": "番",
-    "waller_definition": ""
+    "waller_definition": "turn, number, watch"
   },
   {
     "jmdict_seq": "1100090",
@@ -8331,7 +8331,7 @@
     "jmdict_seq": "1601900",
     "kana": "ひっぱる",
     "kanji": "引っ張る",
-    "waller_definition": "(1) to pull,to draw,to stretch,to drag,(2) to pull the ball (baseball)"
+    "waller_definition": "to pull,to draw,to stretch,to drag,to pull the ball (baseball)"
   },
   {
     "jmdict_seq": "1482990",
@@ -8403,7 +8403,7 @@
     "jmdict_seq": "1487970",
     "kana": "ひも",
     "kanji": "紐",
-    "waller_definition": "(1) string,cord,(2) pimp"
+    "waller_definition": "string,cord,pimp"
   },
   {
     "jmdict_seq": "1484620",
@@ -8739,7 +8739,7 @@
     "jmdict_seq": "1361330",
     "kana": "ふる",
     "kanji": "振る",
-    "waller_definition": "(1) to wave,to shake,to swing,(2) to sprinkle,(3) to cast (actor),to allocate (work)"
+    "waller_definition": "to wave,to shake,to swing,to sprinkle,to cast (actor),to allocate (work)"
   },
   {
     "jmdict_seq": "1366310",
@@ -8757,7 +8757,7 @@
     "jmdict_seq": "1357990",
     "kana": "ふれる",
     "kanji": "触れる",
-    "waller_definition": "to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t"
+    "waller_definition": "to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive"
   },
   {
     "jmdict_seq": "1117030",
@@ -8853,7 +8853,7 @@
     "jmdict_seq": "1121390",
     "kana": "ペンキ",
     "kanji": "",
-    "waller_definition": "(n) paint (nl: pek)"
+    "waller_definition": "paint"
   },
   {
     "jmdict_seq": "1511040",
@@ -8955,7 +8955,7 @@
     "jmdict_seq": "1121740",
     "kana": "ホーム",
     "kanji": "",
-    "waller_definition": "(1) platform,(2) home"
+    "waller_definition": "platform,home"
   },
   {
     "jmdict_seq": "1123550",
@@ -9189,7 +9189,7 @@
     "jmdict_seq": "1603990",
     "kana": "まち",
     "kanji": "街",
-    "waller_definition": "(1) town,(2) street,road"
+    "waller_definition": "town,street,road"
   },
   {
     "jmdict_seq": "1215320",
@@ -9201,7 +9201,7 @@
     "jmdict_seq": "1349860",
     "kana": "まつ",
     "kanji": "松",
-    "waller_definition": "(1) pine tree,(2) highest (of a three-tier ranking system)"
+    "waller_definition": "pine tree,highest (of a three-tier ranking system)"
   },
   {
     "jmdict_seq": "1363250",
@@ -9351,7 +9351,7 @@
     "jmdict_seq": "2014380",
     "kana": "みつ",
     "kanji": "密",
-    "waller_definition": ""
+    "waller_definition": "dense, close, secret"
   },
   {
     "jmdict_seq": "1467530",
@@ -9663,7 +9663,7 @@
     "jmdict_seq": "2219590",
     "kana": "もと",
     "kanji": "元",
-    "waller_definition": "(1) origin,original,(2) former"
+    "waller_definition": "origin,original,former"
   },
   {
     "jmdict_seq": "1260670",
@@ -9693,7 +9693,7 @@
     "jmdict_seq": "1229350",
     "kana": "もとめる",
     "kanji": "求める",
-    "waller_definition": "to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),"
+    "waller_definition": "to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job)"
   },
   {
     "jmdict_seq": "1322990",
