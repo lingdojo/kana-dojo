@@ -373,6 +373,6 @@ If all commands complete successfully, you're ready to contribute! 🎉
 ## 📚 Additional Resources
 
 - [Next.js Documentation](https://nextjs.org/docs)
-- [Node.js Troubleshooting](https://nodejs.org/en/docs/guides/debugging-getting-started/)
+- [Node.js Troubleshooting](https://nodejs.org/en/learn/getting-started/debugging)
 - [npm Documentation](https://docs.npmjs.com/)
 - [WSL2 Setup Guide](https://docs.microsoft.com/en-us/windows/wsl/install)
