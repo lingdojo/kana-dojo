@@ -434,12 +434,12 @@
     "character": "Giorno Giovanna"
   },
   {
-  "japanese": "まだまだだね",
-  "romaji": "Mada mada da ne",
-  "english": "You still have lots more to work on.",
-  "game": "The Prince of Tennis: Sweat & Tears 2",
-  "character": "Ryoma Echizen"
-},
+    "japanese": "まだまだだね",
+    "romaji": "Mada mada da ne",
+    "english": "You still have lots more to work on.",
+    "game": "The Prince of Tennis: Sweat & Tears 2",
+    "character": "Ryoma Echizen"
+  },
   {
     "japanese": "約束された勝利の剣",
     "romaji": "Yakusoku sareta shouri no ken",
@@ -481,5 +481,12 @@
     "english": "Next time, I'll be stronger.",
     "game": "Pokemon series",
     "character": "Rival characters"
+  },
+  {
+    "japanese": "世界を救うって、そういうことだろ？",
+    "romaji": "Sekai o sukuu tte, sou iu koto daro?",
+    "english": "Saving the world means doing this, right?",
+    "game": "Persona 5 Strikers",
+    "character": "Joker"
   }
 ]
