@@ -443,29 +443,28 @@
   "explanation": "Often means slim/stylish, not necessarily intelligent. (Set 3)",
   "example": "彼はスマートな着こなしをしている。"
 },
-<<<<<<< HEAD
   {
   "termA": "手紙 (tegami)",
   "termB": "letter (English)",
   "explanation": "手紙 means physical mail, not alphabet letters. (Set 6)",
   "example": "祖母に手紙を書きました。"
-=======
-{
+},
+  {
   "termA": "アニメ (anime)",
   "termB": "anime (English usage)",
   "explanation": "In Japanese it can refer to animation in general. (Set 5)",
   "example": "子どものころからアニメが好きだ。"
->>>>>>> 953f2c58d (content: add new japanese false friend)
-}
-
-]
-
-
-,
+},
   {
     "termA": " イメージ (imeeji) " ,
     "termB": " image " ,
     "explanation": " Often means impression/public image. (Set 6) " ,
     "example": " 会社のイメージが良くなった。 "
+  },
+  {
+    "termA": "スマート (sumaato)",
+    "termB": "smart (English)",
+    "explanation": "Often means slim/stylish, not necessarily intelligent. (Set 5)",
+    "example": "彼はスマートな着こなしをしている。"
   }
 ]
