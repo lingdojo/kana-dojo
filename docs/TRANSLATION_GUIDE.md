@@ -27,13 +27,12 @@ KanaDojo uses **namespace-based JSON files** for translations. Each feature has 
 
 ### Supported Languages
 
-Currently, we support:
+The app currently enables these UI locales in [`core/i18n/routing.ts`](../core/i18n/routing.ts):
 
 - 🇬🇧 **English (en)** - Reference language
 - 🇪🇸 **Spanish (es)**
-- 🇯🇵 **Japanese (ja)**
 
-We're planning to add: Portuguese, French, German, Italian, Chinese, Korean, Russian, and Arabic.
+Complete translation namespace directories also exist for French (`fr`) and Chinese (`zh`), but those locales are not enabled in routing. German (`de`) currently has metadata only. Translation files alone do not make a locale available: a locale must be enabled in routing and have its messages available.
 
 ---
 
@@ -55,7 +54,9 @@ core/i18n/locales/
 │   └── errors.json
 ├── es/          # Spanish
 │   └── (same files)
-└── ja/          # Japanese
+├── fr/          # French (not enabled in routing)
+│   └── (same files)
+└── zh/          # Chinese (not enabled in routing)
     └── (same files)
 ```
 
@@ -442,11 +443,11 @@ npm run i18n:scan
 
 ### Q: How do I add a new language?
 
-1. Create a new folder: `core/i18n/locales/pt/` (for Portuguese)
-2. Copy all JSON files from `en/` to `pt/`
+1. Create a locale folder under `core/i18n/locales/` using the locale code (for example, `pt-br/` for Brazilian Portuguese)
+2. Copy all namespace JSON files from `en/` to the new locale folder
 3. Translate each file
-4. Add the language code to `core/i18n/config.ts`
-5. Run `npm run i18n:validate`
+4. Add the locale to `core/i18n/routing.ts`, its names and types in `core/i18n/config.ts`, and the language list in `scripts/i18n/validate-translations.js`
+5. Run `npm run i18n:check`
 
 ### Q: What if a translation key is missing?
 
