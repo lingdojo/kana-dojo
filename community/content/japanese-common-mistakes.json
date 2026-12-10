@@ -418,6 +418,11 @@
   "wrong": "日本へ旅行を行きたい。",
   "correct": "日本へ旅行に行きたい。",
   "explanation": "Use に行く for purpose. (Pattern set 3)"
-}
+},
+  {
+    "wrong": "これは私のです本。",
+    "correct": "これは私の本です。",
+    "explanation": "Place の correctly in noun phrase. (Pattern set 3)"
+  }
 ]
 
