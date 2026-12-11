@@ -243,6 +243,25 @@ describe('Text Extractor', () => {
           '***bold italic***',
         );
       });
+
+      it('should not treat longer tag names as formatting tags', () => {
+        // <br> must not be parsed as <b>
+        expect(preserveFormatting('<br>text<b>bold</b>')).toBe(
+          '<br>text**bold**',
+        );
+        // <span> must not be parsed as <s>
+        expect(preserveFormatting('<span>plain</span><s>strike</s>')).toBe(
+          '<span>plain</span>~~strike~~',
+        );
+        // <ul> must not be parsed as <u>
+        expect(preserveFormatting('<ul><li>item</li></ul><u>under</u>')).toBe(
+          '<ul><li>item</li></ul>_under_',
+        );
+        // <ins> must not be parsed as <i>
+        expect(preserveFormatting('<ins>inserted</ins><i>italic</i>')).toBe(
+          '<ins>inserted</ins>*italic*',
+        );
+      });
     });
 
     describe('decodeHtmlEntities', () => {
@@ -304,6 +323,10 @@ describe('Text Extractor', () => {
       it('should preserve Unicode characters', () => {
         const html = '<div>こんにちは 世界</div>';
         expect(extractText(html)).toBe('こんにちは 世界');
+      });
+
+      it('should not merge a line break into bold text', () => {
+        expect(extractText('<br>text<b>bold</b>')).toBe('text**bold**');
       });
 
       it('should handle empty input', () => {

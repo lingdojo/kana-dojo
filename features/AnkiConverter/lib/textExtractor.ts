@@ -40,6 +40,19 @@ const MEDIA_TAGS_WITH_CONTENT_PATTERN =
   /<(audio|video|object)[^>]*>[\s\S]*?<\/\1>/gi;
 
 /**
+ * Build a formatting tag pattern that matches one exact tag name.
+ * A plain `<b[^>]*>` would also match unrelated tags such as `<br>` or
+ * `<blockquote>`, so the tag name must be followed by whitespace
+ * (attributes) or the closing `>`.
+ */
+function formattingTagPattern(tagName: string): RegExp {
+  return new RegExp(
+    `<${tagName}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tagName}>`,
+    'gi',
+  );
+}
+
+/**
  * HTML formatting tags to convert to text markers
  */
 const FORMATTING_CONVERSIONS: Array<{
@@ -47,20 +60,20 @@ const FORMATTING_CONVERSIONS: Array<{
   replacement: string | ((match: string, content: string) => string);
 }> = [
   // Bold: <b>, <strong>
-  { pattern: /<b[^>]*>([\s\S]*?)<\/b>/gi, replacement: '**$1**' },
-  { pattern: /<strong[^>]*>([\s\S]*?)<\/strong>/gi, replacement: '**$1**' },
+  { pattern: formattingTagPattern('b'), replacement: '**$1**' },
+  { pattern: formattingTagPattern('strong'), replacement: '**$1**' },
   // Italic: <i>, <em>
-  { pattern: /<i[^>]*>([\s\S]*?)<\/i>/gi, replacement: '*$1*' },
-  { pattern: /<em[^>]*>([\s\S]*?)<\/em>/gi, replacement: '*$1*' },
+  { pattern: formattingTagPattern('i'), replacement: '*$1*' },
+  { pattern: formattingTagPattern('em'), replacement: '*$1*' },
   // Underline: <u>
-  { pattern: /<u[^>]*>([\s\S]*?)<\/u>/gi, replacement: '_$1_' },
+  { pattern: formattingTagPattern('u'), replacement: '_$1_' },
   // Strikethrough: <s>, <strike>, <del>
-  { pattern: /<s[^>]*>([\s\S]*?)<\/s>/gi, replacement: '~~$1~~' },
-  { pattern: /<strike[^>]*>([\s\S]*?)<\/strike>/gi, replacement: '~~$1~~' },
-  { pattern: /<del[^>]*>([\s\S]*?)<\/del>/gi, replacement: '~~$1~~' },
+  { pattern: formattingTagPattern('s'), replacement: '~~$1~~' },
+  { pattern: formattingTagPattern('strike'), replacement: '~~$1~~' },
+  { pattern: formattingTagPattern('del'), replacement: '~~$1~~' },
   // Subscript/Superscript
-  { pattern: /<sub[^>]*>([\s\S]*?)<\/sub>/gi, replacement: '[$1]' },
-  { pattern: /<sup[^>]*>([\s\S]*?)<\/sup>/gi, replacement: '^$1^' },
+  { pattern: formattingTagPattern('sub'), replacement: '[$1]' },
+  { pattern: formattingTagPattern('sup'), replacement: '^$1^' },
 ];
 
 /**
