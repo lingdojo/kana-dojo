@@ -77,13 +77,6 @@
     "character": "Ryoma Echizen"
   },
   {
-    "japanese": "行くぞ、みんな！",
-    "romaji": "Iku zo, minna!",
-    "english": "Let's go, everyone!",
-    "game": "Kingdom Hearts series (JP dub)",
-    "character": "Sora"
-  },
-  {
     "japanese": "世界を救うって、そういうことだろ？",
     "romaji": "Sekai o sukuu tte, sou iu koto daro?",
     "english": "Saving the world means doing this, right?",
@@ -243,13 +236,6 @@
     "english": "That too has its charm.",
     "game": "Onimusha series",
     "character": "Nobunaga Oda"
-  },
-  {
-    "japanese": "行くぞ、みんな！",
-    "romaji": "Iku zo, minna!",
-    "english": "Let's go, everyone!",
-    "game": "Kingdom Hearts series (JP dub)",
-    "character": "Sora"
   },
   {
     "japanese": "勇気は記憶にとどめる必要はない、決して忘れられることはない",
@@ -420,27 +406,6 @@
     "character": "Rintaro Okabe"
   },
   {
-    "japanese": "行くぞ、みんな！",
-    "romaji": "Iku zo, minna!",
-    "english": "Let's go, everyone!",
-    "game": "Kingdom Hearts series (JP dub)",
-    "character": "Sora"
-  },
-  {
-    "japanese": "行くぞ、みんな！",
-    "romaji": "Iku zo, minna!",
-    "english": "Let's go, everyone!",
-    "game": "Kingdom Hearts series (JP dub)",
-    "character": "Sora"
-  },
-  {
-    "japanese": "行くぞ、みんな！",
-    "romaji": "Iku zo, minna!",
-    "english": "Let's go, everyone!",
-    "game": "Kingdom Hearts series (JP dub)",
-    "character": "Sora"
-  },
-  {
     "japanese": "風が、来る！",
     "romaji": "Kaze ga, kuru!",
     "english": "The wind is coming!",
@@ -509,5 +474,12 @@
     "english": "Our story starts here.",
     "game": "Tales series",
     "character": "Various endings"
+  },
+  {
+    "japanese": "次はもっと強くなる",
+    "romaji": "Tsugi wa motto tsuyoku naru",
+    "english": "Next time, I'll be stronger.",
+    "game": "Pokemon series",
+    "character": "Rival characters"
   }
 ]
