@@ -1,0 +1,67 @@
+{
+  "title": "Bem-vindo ao KanaDojo!",
+  "subtitle": "Vamos personalizar seu aprendizado",
+  "steps": {
+    "welcome": {
+      "demoCta": "Experimentar"
+    },
+    "behavior": {
+      "title": "Configure o comportamento",
+      "subtitle": "Configure suas preferências de idioma e som",
+      "displayLanguage": {
+        "title": "Idioma de exibição",
+        "description": "No menu de seleção de caracteres, exibir para leitura:",
+        "romaji": "Romaji, Traduções 🇺🇸",
+        "kana": "Kana, Kanji 🇯🇵"
+      },
+      "soundEffects": {
+        "title": "Efeitos sonoros",
+        "description": "Reproduzir efeitos sonoros de feedback e da interface:",
+        "on": "Ligado",
+        "off": "Desligado"
+      }
+    },
+    "themes": {
+      "title": "Escolha seu Tema",
+      "subtitle": "Escolha um tema que combine com seu estilo",
+      "randomTheme": "Tema aleatório",
+      "moreInfo": "Mais temas disponíveis em",
+      "preferences": "Preferências"
+    },
+    "fonts": {
+      "title": "Escolha sua Fonte",
+      "subtitle": "Escolha a fonte ideal para os caracteres",
+      "randomFont": "Fonte aleatória",
+      "default": "(padrão)",
+      "moreInfo": "Mais fontes disponíveis em",
+      "preferences": "Preferências"
+    },
+    "complete": {
+      "title": "Tudo pronto!",
+      "subtitle": "Seu KanaDojo está personalizado",
+      "canChange": "Você pode alterar essas configurações a qualquer momento em Preferências.",
+      "happyLearning": "Bons estudos!"
+    }
+  },
+  "features": {
+    "behavior": {
+      "title": "Configure o comportamento",
+      "description": "Configure suas preferências de idioma e som"
+    },
+    "theme": {
+      "title": "Escolha um Tema",
+      "description": "Escolha um tema que combine com seu estilo"
+    },
+    "font": {
+      "title": "Selecione sua Fonte",
+      "description": "Escolha a fonte ideal para os caracteres"
+    }
+  },
+  "navigation": {
+    "previous": "Anterior",
+    "back": "Voltar",
+    "next": "Próximo",
+    "getStarted": "Começar",
+    "finishSetup": "Concluir configuração"
+  }
+}
