@@ -413,6 +413,21 @@
   "wrong": "宿題を忘れないよう、メモします。",
   "correct": "宿題を忘れないように、メモします。",
   "explanation": "Use ように for purpose/prevention. (Pattern set 3)"
-}
+},
+{
+  "wrong": "日本へ旅行を行きたい。",
+  "correct": "日本へ旅行に行きたい。",
+  "explanation": "Use に行く for purpose. (Pattern set 3)"
+},
+  {
+    "wrong": "これは私のです本。",
+    "correct": "これは私の本です。",
+    "explanation": "Place の correctly in noun phrase. (Pattern set 3)"
+  },
+  {
+    "wrong": "静かい部屋",
+    "correct": "静かな部屋",
+    "explanation": "な-adjectives require な before nouns. (Pattern set 6)"
+  }
 ]
 
