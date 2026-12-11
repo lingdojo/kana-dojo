@@ -5707,5 +5707,82 @@
       "forks": 2,
       "contributors": 1
     }
+  },
+  {
+    "collectedAt": "2026-12-08T00:01:06.696Z",
+    "stars": 3977,
+    "forks": 4095,
+    "contributors": 3866,
+    "diff": {
+      "stars": 5,
+      "forks": 6,
+      "contributors": 11
+    }
+  },
+  {
+    "collectedAt": "2026-12-08T12:01:11.758Z",
+    "stars": 3980,
+    "forks": 4097,
+    "contributors": 3867,
+    "diff": {
+      "stars": 3,
+      "forks": 2,
+      "contributors": 1
+    }
+  },
+  {
+    "collectedAt": "2026-12-09T00:01:04.710Z",
+    "stars": 3980,
+    "forks": 4102,
+    "contributors": 3874,
+    "diff": {
+      "stars": 0,
+      "forks": 5,
+      "contributors": 7
+    }
+  },
+  {
+    "collectedAt": "2026-12-09T12:01:09.995Z",
+    "stars": 3981,
+    "forks": 4109,
+    "contributors": 3874,
+    "diff": {
+      "stars": 1,
+      "forks": 7,
+      "contributors": 0
+    }
+  },
+  {
+    "collectedAt": "2026-12-10T00:01:11.780Z",
+    "stars": 3976,
+    "forks": 4116,
+    "contributors": 3882,
+    "diff": {
+      "stars": -5,
+      "forks": 7,
+      "contributors": 8
+    }
+  },
+  {
+    "collectedAt": "2026-12-11T00:01:09.631Z",
+    "stars": 3978,
+    "forks": 4120,
+    "contributors": 3895,
+    "diff": {
+      "stars": 2,
+      "forks": 4,
+      "contributors": 13
+    }
+  },
+  {
+    "collectedAt": "2026-12-11T12:01:07.418Z",
+    "stars": 3980,
+    "forks": 4127,
+    "contributors": 3898,
+    "diff": {
+      "stars": 2,
+      "forks": 7,
+      "contributors": 3
+    }
   }
 ]
