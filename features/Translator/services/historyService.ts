@@ -9,18 +9,33 @@ const historyStore = localforage.createInstance({
   storeName: 'translation_history',
 });
 
+// Localforage stores the history as one array, so keep this tab's writes in
+// call order to prevent overlapping read-modify-write operations.
+let pendingMutation: Promise<void> = Promise.resolve();
+
+function enqueueMutation<T>(operation: () => Promise<T>): Promise<T> {
+  const result = pendingMutation.then(operation);
+  // A failed write must not stop later operations; its own caller still sees
+  // the rejection from result.
+  pendingMutation = result.then(
+    () => undefined,
+    () => undefined,
+  );
+  return result;
+}
+
+async function readHistory(): Promise<TranslationEntry[]> {
+  const history = await historyStore.getItem<TranslationEntry[]>(STORAGE_KEY);
+  return (history ?? []).sort((a, b) => b.timestamp - a.timestamp);
+}
+
 /**
  * Load all translation history entries from localforage
  * @returns Promise resolving to array of TranslationEntry, sorted by timestamp descending
  */
 export async function loadHistory(): Promise<TranslationEntry[]> {
   try {
-    const history = await historyStore.getItem<TranslationEntry[]>(STORAGE_KEY);
-    if (!history) {
-      return [];
-    }
-    // Sort by timestamp descending (most recent first)
-    return history.sort((a, b) => b.timestamp - a.timestamp);
+    return await readHistory();
   } catch (error) {
     console.error('Failed to load translation history:', error);
     return [];
@@ -36,10 +51,12 @@ export async function saveEntry(
   entry: TranslationEntry,
 ): Promise<TranslationEntry[]> {
   try {
-    const history = await loadHistory();
-    const updatedHistory = [entry, ...history];
-    await historyStore.setItem(STORAGE_KEY, updatedHistory);
-    return updatedHistory;
+    return await enqueueMutation(async () => {
+      const history = await readHistory();
+      const updatedHistory = [entry, ...history];
+      await historyStore.setItem(STORAGE_KEY, updatedHistory);
+      return updatedHistory;
+    });
   } catch (error) {
     console.error('Failed to save translation entry:', error);
     throw error;
@@ -53,10 +70,12 @@ export async function saveEntry(
  */
 export async function deleteEntry(id: string): Promise<TranslationEntry[]> {
   try {
-    const history = await loadHistory();
-    const updatedHistory = history.filter(entry => entry.id !== id);
-    await historyStore.setItem(STORAGE_KEY, updatedHistory);
-    return updatedHistory;
+    return await enqueueMutation(async () => {
+      const history = await readHistory();
+      const updatedHistory = history.filter(entry => entry.id !== id);
+      await historyStore.setItem(STORAGE_KEY, updatedHistory);
+      return updatedHistory;
+    });
   } catch (error) {
     console.error('Failed to delete translation entry:', error);
     throw error;
@@ -69,7 +88,7 @@ export async function deleteEntry(id: string): Promise<TranslationEntry[]> {
  */
 export async function clearAll(): Promise<void> {
   try {
-    await historyStore.setItem(STORAGE_KEY, []);
+    await enqueueMutation(() => historyStore.setItem(STORAGE_KEY, []));
   } catch (error) {
     console.error('Failed to clear translation history:', error);
     throw error;
