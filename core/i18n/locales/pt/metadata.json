@@ -1,0 +1,287 @@
+{
+  "home": {
+    "title": "KanaDojo - Aprenda Hiragana, Katakana, Kanji e Vocabulário em Japonês Online",
+    "titleShort": "KanaDojo - Aprenda Japonês Online",
+    "description": "Domine o japonês com o KanaDojo — uma plataforma divertida, estética e minimalista para aprender Hiragana, Katakana, Kanji e Vocabulário. Pratique com jogos interativos, acompanhe seu progresso e personalize sua experiência com mais de 100 temas.",
+    "descriptionShort": "Domine Hiragana, Katakana, Kanji e Vocabulário em japonês com jogos interativos, acompanhamento de progresso e belas opções de personalização.",
+    "keywords": "aprender japonês 2025, aprender hiragana online, aprender katakana grátis, aprender kana rápido, aprender kanji grátis, vocabulário japonês, prática de hiragana online, prática de katakana grátis, app para aprender kanji, aplicativo de japonês 2025, aulas de japonês online grátis, sistema de escrita japonês, preparação JLPT 2025, aprendizado de língua japonesa, kana dojo, ferramenta de estudo de japonês, aulas de japonês gratuitas, como aprender hiragana, como aprender katakana, como aprender kanji, melhor aplicativo para aprender japonês, japonês para iniciantes 2025, aprender japonês online grátis, prática do alfabeto japonês, tabela de hiragana e katakana, flashcards de japonês online, aulas interativas de japonês, aprendizado gamificado de japonês, estudar japonês sozinho, jogos para praticar japonês"
+  },
+  "kana": {
+    "title": "Kana Dojo - Aprenda Hiragana e Katakana por Nível",
+    "titleShort": "Kana Dojo - Aprenda Hiragana e Katakana",
+    "description": "Domine o Hiragana e o Katakana com jogos interativos, quizzes e exercícios. Pratique caracteres kana por nível com feedback imediato, acompanhamento de progresso e fluxos de estudo ideais para iniciantes.",
+    "keywords": "aprender kana, tabela de kana, tabela de kana japonês, hiragana e katakana, prática de hiragana online, prática de katakana online, prática do alfabeto japonês, quiz de kana, flashcards de kana, exercícios de kana, treino de reconhecimento de kana, prática de leitura de kana, tabela de hiragana com pronúncia, tabela de katakana com pronúncia, prática do silabário japonês, sistema de escrita japonês para iniciantes"
+  },
+  "learnHiragana": {
+    "title": "Aprender Hiragana - Tabela Completa, Exercícios e Prática | KanaDojo",
+    "titleShort": "Aprender Hiragana",
+    "description": "Aprenda Hiragana rapidamente com exercícios interativos, cartões selecionáveis e prática guiada. Domine a tabela completa de hiragana, dakuon e yoon com feedback imediato e foco em retenção.",
+    "keywords": "aprender hiragana, tabela de hiragana, quadro de hiragana, exercícios de hiragana, prática de hiragana, quiz de hiragana, flashcards de hiragana, alfabeto hiragana japonês, guia de pronúncia hiragana, prática de leitura hiragana, hiragana para iniciantes, dakuon hiragana, yoon hiragana, tabela completa de hiragana, memorizar hiragana rápido"
+  },
+  "learnKatakana": {
+    "title": "Aprender Katakana - Tabela Completa, Exercícios e Prática | KanaDojo",
+    "titleShort": "Aprender Katakana",
+    "description": "Aprenda Katakana rapidamente com exercícios interativos, cartões selecionáveis e prática guiada. Domine a tabela completa de katakana, dakuon, yoon e sons estrangeiros com feedback imediato.",
+    "keywords": "aprender katakana, tabela de katakana, quadro de katakana, prática de katakana, exercícios de katakana, quiz de katakana, flashcards de katakana, alfabeto katakana japonês, guia de pronúncia katakana, prática de leitura katakana, katakana para iniciantes, dakuon katakana, yoon katakana, sons estrangeiros katakana, tabela completa de katakana"
+  },
+  "kanaBlitz": {
+    "title": "Kana Blitz - Teste sua Velocidade em Hiragana e Katakana",
+    "titleShort": "Kana Blitz - Teste sua Velocidade",
+    "description": "Teste sua velocidade de reconhecimento de kana em japonês com o Kana Blitz. Desafie-se com exercícios cronometrados e acompanhe seu progresso.",
+    "keywords": "teste de velocidade kana, velocidade hiragana, velocidade katakana, prática de kana japonês, flashcards de kana, leitura rápida kana, quiz cronometrado de kana, recordação rápida hiragana, reconhecimento rápido katakana, treino de kana"
+  },
+  "kanaGauntlet": {
+    "title": "Kana Gauntlet - Domine Todos os Caracteres",
+    "titleShort": "Kana Gauntlet - Domine Todos os Caracteres",
+    "description": "Domine todos os caracteres de Hiragana e Katakana com o Kana Gauntlet. Prática completa para todos os kana do japonês.",
+    "keywords": "domínio de kana, domínio de hiragana, domínio de katakana, prática completa de kana"
+  },
+  "kanji": {
+    "title": "Kanji Dojo - Aprenda Caracteres Kanji por Nível JLPT",
+    "titleShort": "Kanji Dojo - Aprenda Kanji em Japonês",
+    "description": "Aprenda kanji em japonês organizados pelos níveis JLPT N5 a N1. Pratique leituras e significados com exercícios interativos, seleção rápida de conjuntos e acompanhamento de progresso.",
+    "keywords": "aprender kanji, caracteres kanji japoneses, prática de kanji online, kanji jlpt, kanji jlpt n5, kanji jlpt n4, kanji jlpt n3, kanji jlpt n2, kanji jlpt n1, kanji por nível, quiz de kanji, flashcards de kanji, onyomi kunyomi, significados de kanji, leituras de kanji, prática de reconhecimento de kanji, aplicativo de estudo de kanji"
+  },
+  "kanjiJlptN5": {
+    "title": "Lista e Prática de Kanji JLPT N5 - Aprenda Kanji para Iniciantes | KanaDojo",
+    "titleShort": "Prática de Kanji JLPT N5",
+    "description": "Estude os kanji do JLPT N5 com exercícios interativos, conjuntos por nível e feedback imediato. Construa uma base sólida de reconhecimento e precisão na leitura de kanji.",
+    "keywords": "kanji jlpt n5, lista de kanji n5, prática de kanji iniciante, aprender kanji n5, quiz kanji n5, caracteres japoneses n5, leituras kanji n5, significados kanji n5, flashcards kanji n5"
+  },
+  "kanjiJlptN4": {
+    "title": "Lista e Prática de Kanji JLPT N4 - Aprenda Kanji Intermediário | KanaDojo",
+    "titleShort": "Prática de Kanji JLPT N4",
+    "description": "Pratique os kanji do JLPT N4 com conjuntos interativos, quizzes e acompanhamento de progresso. Melhore sua velocidade de recordação, leituras e reconhecimento de significados.",
+    "keywords": "kanji jlpt n4, lista de kanji n4, prática de kanji n4, aprender kanji n4, quiz kanji n4, caracteres japoneses n4, leituras kanji n4, significados kanji n4, flashcards kanji n4"
+  },
+  "kanjiJlptN3": {
+    "title": "Lista e Prática de Kanji JLPT N3 - Aprenda Kanji Intermediário | KanaDojo",
+    "titleShort": "Prática de Kanji JLPT N3",
+    "description": "Treine os kanji do JLPT N3 com seleção focada de conjuntos e quizzes interativos. Fortaleça o reconhecimento, as leituras e a preparação para o exame.",
+    "keywords": "kanji jlpt n3, lista de kanji n3, prática de kanji n3, aprender kanji n3, quiz kanji n3, caracteres japoneses n3, leituras kanji n3, significados kanji n3, flashcards kanji n3"
+  },
+  "kanjiJlptN2": {
+    "title": "Lista e Prática de Kanji JLPT N2 - Estudo Avançado de Kanji | KanaDojo",
+    "titleShort": "Prática de Kanji JLPT N2",
+    "description": "Estude os kanji do JLPT N2 com conjuntos avançados e prática interativa. Aprimore a precisão na leitura e a recordação de significados de kanji avançados para o exame.",
+    "keywords": "kanji jlpt n2, lista de kanji n2, prática de kanji n2, aprender kanji n2, quiz kanji n2, caracteres japoneses n2, leituras kanji n2, significados kanji n2, flashcards kanji n2"
+  },
+  "kanjiJlptN1": {
+    "title": "Lista e Prática de Kanji JLPT N1 - Domine Kanji Avançados | KanaDojo",
+    "titleShort": "Prática de Kanji JLPT N1",
+    "description": "Domine os kanji do JLPT N1 com exercícios avançados e prática por conjuntos. Treine o reconhecimento, as leituras e a recordação de significados em nível avançado.",
+    "keywords": "kanji jlpt n1, lista de kanji n1, prática de kanji n1, aprender kanji n1, quiz kanji n1, caracteres japoneses n1, leituras kanji n1, significados kanji n1, flashcards kanji n1"
+  },
+  "kanjiBlitz": {
+    "title": "Kanji Blitz - Teste sua Velocidade de Reconhecimento de Kanji",
+    "titleShort": "Kanji Blitz - Teste sua Velocidade",
+    "description": "Teste sua velocidade de reconhecimento de kanji em japonês com o Kanji Blitz. Exercícios dinâmicos para aprimorar suas habilidades.",
+    "keywords": "teste de velocidade kanji, reconhecimento de kanji, prática rápida de kanji, flashcards de kanji, treino de kanji, leitura rápida kanji, quiz cronometrado de kanji, recordação rápida kanji, prática de kanji JLPT"
+  },
+  "kanjiGauntlet": {
+    "title": "Kanji Gauntlet - Domine Todos os Caracteres",
+    "titleShort": "Kanji Gauntlet - Domine Todos os Caracteres",
+    "description": "Domine todos os caracteres Kanji com o Kanji Gauntlet. Prática completa para todos os níveis do JLPT.",
+    "keywords": "domínio de kanji, prática completa de kanji, todos os kanji do JLPT"
+  },
+  "vocabulary": {
+    "title": "Vocabulary Dojo - Aprenda Palavras e Vocabulário Japonês por Nível JLPT",
+    "titleShort": "Vocabulary Dojo - Aprenda Palavras em Japonês",
+    "description": "Amplie seu vocabulário em japonês por nível JLPT com exercícios interativos, quizzes e revisão rápida. Pratique significados, leituras e usos do N5 ao N1.",
+    "keywords": "aprender vocabulário japonês, vocabulário jlpt, vocabulário por nível, vocabulário jlpt n5, vocabulário jlpt n4, vocabulário jlpt n3, vocabulário jlpt n2, vocabulário jlpt n1, lista de palavras em japonês, quiz de vocabulário japonês, prática de vocabulário online, flashcards de vocabulário japonês, significados de palavras japonesas, vocabulário japonês iniciante, vocabulário japonês avançado"
+  },
+  "vocabularyJlptN5": {
+    "title": "Lista e Prática de Vocabulário JLPT N5 - Aprenda Palavras Básicas | KanaDojo",
+    "titleShort": "Prática de Vocabulário JLPT N5",
+    "description": "Pratique o vocabulário do JLPT N5 com conjuntos interativos e exercícios rápidos. Melhore o reconhecimento de palavras básicas, significados e leituras.",
+    "keywords": "vocabulário jlpt n5, lista de palavras n5, vocabulário japonês iniciante, prática de vocabulário n5, aprender palavras japonesas n5, quiz vocabulário n5, significados vocabulário n5"
+  },
+  "vocabularyJlptN4": {
+    "title": "Lista e Prática de Vocabulário JLPT N4 - Palavras Intermediárias | KanaDojo",
+    "titleShort": "Prática de Vocabulário JLPT N4",
+    "description": "Treine o vocabulário do JLPT N4 com quizzes e exercícios por conjunto. Melhore a velocidade de recordação, a confiança na leitura e a precisão nos significados.",
+    "keywords": "vocabulário jlpt n4, lista de palavras n4, prática de vocabulário n4, aprender palavras japonesas n4, quiz vocabulário n4, significados vocabulário n4"
+  },
+  "vocabularyJlptN3": {
+    "title": "Lista e Prática de Vocabulário JLPT N3 - Estudo Intermediário | KanaDojo",
+    "titleShort": "Prática de Vocabulário JLPT N3",
+    "description": "Estude o vocabulário do JLPT N3 com exercícios focados e seleção rápida de conjuntos. Fortaleça o reconhecimento e a retenção de palavras de nível intermediário.",
+    "keywords": "vocabulário jlpt n3, lista de palavras n3, prática de vocabulário n3, aprender palavras japonesas n3, quiz vocabulário n3, significados vocabulário n3"
+  },
+  "vocabularyJlptN2": {
+    "title": "Lista e Prática de Vocabulário JLPT N2 - Palavras Avançadas | KanaDojo",
+    "titleShort": "Prática de Vocabulário JLPT N2",
+    "description": "Pratique o vocabulário do JLPT N2 com exercícios interativos avançados e revisão por conjuntos. Aprimore a recordação e o reconhecimento de uso de palavras avançadas.",
+    "keywords": "vocabulário jlpt n2, lista de palavras n2, prática de vocabulário n2, aprender palavras japonesas n2, quiz vocabulário n2, significados vocabulário n2"
+  },
+  "vocabularyJlptN1": {
+    "title": "Lista e Prática de Vocabulário JLPT N1 - Domine Vocabulário Avançado | KanaDojo",
+    "titleShort": "Prática de Vocabulário JLPT N1",
+    "description": "Domine o vocabulário do JLPT N1 com exercícios avançados, prática por conjuntos e fluxos rápidos de revisão para a preparação do exame em nível máximo.",
+    "keywords": "vocabulário jlpt n1, lista de palavras n1, prática de vocabulário n1, aprender palavras japonesas n1, quiz vocabulário n1, significados vocabulário n1"
+  },
+  "vocabularyBlitz": {
+    "title": "Vocabulary Blitz - Teste sua Velocidade em Vocabulário Japonês",
+    "titleShort": "Vocabulary Blitz - Teste sua Velocidade",
+    "description": "Teste sua velocidade no vocabulário japonês com o Vocabulary Blitz. Exercícios dinâmicos de reconhecimento de palavras.",
+    "keywords": "teste de velocidade vocabulário, palavras em japonês, prática rápida de vocabulário, flashcards de vocabulário, treino de palavras, leitura rápida japonês, quiz cronometrado de vocabulário, recordação rápida de palavras, prática de vocabulário JLPT"
+  },
+  "vocabularyGauntlet": {
+    "title": "Vocabulary Gauntlet - Domine Todas as Palavras",
+    "titleShort": "Vocabulary Gauntlet - Domine Todas as Palavras",
+    "description": "Domine um amplo vocabulário japonês com o Vocabulary Gauntlet. Pratique todas as palavras do JLPT.",
+    "keywords": "domínio de vocabulário, vocabulário completo, todas as palavras do JLPT"
+  },
+  "academy": {
+    "title": "Academia - Artigos para Aprender Japonês | KanaDojo",
+    "titleShort": "Academia - Artigos de Japonês",
+    "description": "Leia guias completos e artigos sobre como aprender japonês. Dicas, estratégias e orientações para dominar Hiragana, Katakana, Kanji e Vocabulário.",
+    "keywords": "guias de aprendizado de japonês, dicas de japonês, guia de hiragana, guia de katakana, guia de kanji"
+  },
+  "preferences": {
+    "title": "Preferências - Personalize sua Experiência de Aprendizado",
+    "titleShort": "Preferências - Personalize o KanaDojo",
+    "description": "Personalize sua experiência de aprendizado no KanaDojo. Escolha temas, fontes e configure suas preferências de estudo.",
+    "keywords": "personalizar KanaDojo, preferências de aprendizado, temas, fontes"
+  },
+  "progress": {
+    "title": "Progresso - Acompanhe suas Estatísticas de Japonês",
+    "titleShort": "Progresso - Suas Estatísticas",
+    "description": "Acompanhe seu progresso no aprendizado de japonês. Visualize estatísticas detalhadas, conquistas e marcos de estudo.",
+    "keywords": "progresso de aprendizado, estatísticas de japonês, análise de desempenho"
+  },
+  "privacy": {
+    "title": "Política de Privacidade - A Proteção de seus Dados no KanaDojo",
+    "titleShort": "Política de Privacidade",
+    "description": "Saiba como o KanaDojo protege sua privacidade e trata seus dados. Nosso compromisso com a privacidade do usuário e a segurança da informação.",
+    "keywords": "política de privacidade, proteção de dados, privacidade do usuário"
+  },
+  "terms": {
+    "title": "Termos de Serviço - Diretrizes de Uso do KanaDojo",
+    "titleShort": "Termos de Serviço",
+    "description": "Leia os Termos de Serviço do KanaDojo. Diretrizes para utilização de nossa plataforma de aprendizado de japonês.",
+    "keywords": "termos de serviço, diretrizes de uso, termos e condições"
+  },
+  "security": {
+    "title": "Política de Segurança - Como Mantemos o KanaDojo Seguro",
+    "titleShort": "Política de Segurança",
+    "description": "Conheça as medidas de segurança do KanaDojo e como protegemos nossa plataforma e nossos usuários.",
+    "keywords": "política de segurança, segurança da plataforma, segurança de dados"
+  },
+  "credits": {
+    "title": "Créditos - Colaboradores e Apoiadores",
+    "titleShort": "Créditos",
+    "description": "Conheça os colaboradores e apoiadores que tornam o KanaDojo possível. Nossa comunidade de desenvolvedores, designers e apoiadores.",
+    "keywords": "créditos, colaboradores, apoiadores, comunidade"
+  },
+  "patchNotes": {
+    "title": "Notas de Atualização - Últimas Novidades e Recursos",
+    "titleShort": "Notas de Atualização",
+    "description": "Fique por dentro dos últimos recursos, melhorias e correções do KanaDojo. Confira nosso registro de alterações e histórico de atualizações.",
+    "keywords": "notas de atualização, atualizações, changelog, novos recursos"
+  },
+  "faq": {
+    "title": "Perguntas Frequentes - Ajuda e Suporte do KanaDojo",
+    "titleShort": "FAQ - Ajuda e Suporte",
+    "description": "Perguntas frequentes do KanaDojo: respostas claras sobre como aprender Hiragana, Katakana, Kanji e vocabulário JLPT online. Saiba como funciona o acompanhamento de progresso, quais modos usar, detalhes de privacidade e a melhor trilha para iniciantes.",
+    "keywords": "faq kanadojo, perguntas frequentes japonês, dúvidas aprender hiragana, dúvidas aprender katakana, dúvidas aprender kanji, preparação JLPT, plano de estudos jlpt n5, prática de vocabulário japonês, como aprender japonês online, ajuda aplicativo japonês, como usar o kanadojo, flashcards de kana, reconhecimento vs recordação, armazenamento local navegador, site gratuito para aprender japonês"
+  },
+  "experiments": {
+    "title": "Experimentos - Explore Métodos Alternativos de Aprendizado",
+    "titleShort": "Experimentos",
+    "description": "Explore recursos experimentais e métodos alternativos para aprender japonês. Experimente novas formas de praticar e estudar.",
+    "keywords": "experimentos, aprendizado alternativo, métodos de prática de japonês"
+  },
+  "translate": {
+    "title": "Tradutor de Inglês para Japonês e Japonês para Inglês | KanaDojo",
+    "titleShort": "Tradutor de Japonês com Romaji",
+    "description": "Tradutor online gratuito de japonês para textos de inglês para japonês e japonês para inglês. Inclui suporte à pronúncia em romaji para traduções de hiragana, katakana e kanji.",
+    "keywords": "tradutor inglês para japonês, tradutor japonês para inglês, tradutor de japonês gratuito, tradutor de japonês online, tradução inglês japonês, tradutor de japonês com romaji, tradutor de texto japonês, hiragana para inglês, katakana para inglês, kanji para inglês, tradutor romaji, japonês para romaji"
+  },
+  "zen": {
+    "title": "Modo Zen - Prática de Japonês sem Distrações",
+    "titleShort": "Modo Zen",
+    "description": "Pratique japonês em um ambiente minimalista e livre de distrações. Concentre-se nos seus estudos com o Modo Zen.",
+    "keywords": "modo zen, prática focada, aprendizado minimalista, sem distrações"
+  },
+  "kanaTrain": {
+    "title": "Treinamento de Kana - Pratique Hiragana e Katakana",
+    "titleShort": "Treinamento de Kana",
+    "description": "Treine suas habilidades em Hiragana e Katakana com sessões de prática estruturadas. Desenvolva memória muscular e melhore o reconhecimento.",
+    "keywords": "treinamento de kana, prática de hiragana, prática de katakana, aprendizado estruturado"
+  },
+  "kanjiTrain": {
+    "title": "Treinamento de Kanji - Pratique Kanji em Japonês",
+    "titleShort": "Treinamento de Kanji",
+    "description": "Treine o reconhecimento e a escrita de Kanji com sessões de prática estruturadas. Domine os caracteres japoneses progressivamente.",
+    "keywords": "treinamento de kanji, prática de kanji, aprendizado estruturado de kanji"
+  },
+  "vocabularyTrain": {
+    "title": "Treinamento de Vocabulário - Pratique Palavras em Japonês",
+    "titleShort": "Treinamento de Vocabulário",
+    "description": "Treine seu vocabulário em japonês com sessões de prática estruturadas. Aprenda e retenha novas palavras com eficiência.",
+    "keywords": "treinamento de vocabulário, prática de palavras, aprendizado estruturado de vocabulário, exercícios de vocabulário japonês, retenção de palavras, repetição espaçada, treinamento de vocabulário JLPT"
+  },
+  "kanaSubset": {
+    "hiraganaBase": {
+      "title": "Caracteres Básicos de Hiragana (あ-わ) - Aprenda o Hiragana Básico | KanaDojo",
+      "titleShort": "Caracteres Básicos de Hiragana",
+      "description": "Domine os 46 caracteres básicos de Hiragana (あいうえお, かきくけこ, さしすせそ, etc.). Guia de referência completo com romanização para todo o hiragana fundamental.",
+      "keywords": "hiragana básico, hiragana fundamental, tabela de hiragana, あいうえお, referência de hiragana, aprender hiragana básico, alfabeto japonês hiragana, romanização de hiragana"
+    },
+    "hiraganaDakuon": {
+      "title": "Hiragana Dakuon (が-ぽ) - Caracteres Hiragana Sonorizados | KanaDojo",
+      "titleShort": "Caracteres Hiragana Dakuon",
+      "description": "Aprenda os caracteres sonorizados Dakuon e Handakuon do Hiragana (がぎぐげご, ざじずぜぞ, だぢづでど, ばびぶべぼ, ぱぴぷぺぽ). Domine todos os 25 sons com guia de pronúncia.",
+      "keywords": "hiragana dakuon, hiragana sonorizado, hiragana com dakuten, がぎぐげご, hiragana handakuon, ばびぶべぼ, ぱぴぷぺぽ"
+    },
+    "hiraganaYoon": {
+      "title": "Hiragana Yoon (きゃ-りょ) - Caracteres Hiragana Combinados | KanaDojo",
+      "titleShort": "Caracteres Hiragana Yoon",
+      "description": "Domine as combinações Yoon do Hiragana (きゃきゅきょ, しゃしゅしょ, ちゃちゅちょ, etc.). Aprenda todos os 33 sons combinados de hiragana com romanização.",
+      "keywords": "hiragana yoon, hiragana combinado, combinações de hiragana, きゃきゅきょ, しゃしゅしょ, ちゃちゅちょ, dígrafos hiragana"
+    },
+    "katakanaBase": {
+      "title": "Caracteres Básicos de Katakana (ア-ワ) - Aprenda o Katakana Básico | KanaDojo",
+      "titleShort": "Caracteres Básicos de Katakana",
+      "description": "Domine os 46 caracteres básicos de Katakana (アイウエオ, カキクケコ, サシスセソ, etc.). Guia de referência completo com romanização para todo o katakana fundamental.",
+      "keywords": "katakana básico, katakana fundamental, tabela de katakana, アイウエオ, referência de katakana, aprender katakana básico, alfabeto japonês katakana, romanização de katakana"
+    },
+    "katakanaDakuon": {
+      "title": "Katakana Dakuon (ガ-ポ) - Caracteres Katakana Sonorizados | KanaDojo",
+      "titleShort": "Caracteres Katakana Dakuon",
+      "description": "Aprenda os caracteres sonorizados Dakuon e Handakuon do Katakana (ガギグゲゴ, ザジズゼゾ, ダヂヅデド, バビブベボ, パピプペポ). Domine todos os 25 sons com guia de pronúncia.",
+      "keywords": "katakana dakuon, katakana sonorizado, katakana com dakuten, ガギグゲゴ, katakana handakuon, バビブベボ, パピプペポ"
+    },
+    "katakanaYoon": {
+      "title": "Katakana Yoon (キャ-リョ) - Caracteres Katakana Combinados | KanaDojo",
+      "titleShort": "Caracteres Katakana Yoon",
+      "description": "Domine as combinações Yoon do Katakana (キャキュキョ, シャシュショ, チャチュチョ, etc.). Aprenda todos os 33 sons combinados de katakana com romanização.",
+      "keywords": "katakana yoon, katakana combinado, combinações de katakana, キャキュキョ, シャシュショ, チャチュチョ, dígrafos katakana"
+    },
+    "katakanaForeign": {
+      "title": "Katakana para Sons Estrangeiros (ファ-ウィ) - Katakana Estendido | KanaDojo",
+      "titleShort": "Katakana para Sons Estrangeiros",
+      "description": "Aprenda os caracteres estendidos de Katakana para palavras estrangeiras (ファ, フィ, ウィ, ウェ, etc.). Domine as combinações especiais usadas no japonês moderno.",
+      "keywords": "katakana sons estrangeiros, katakana estendido, empréstimos em katakana, ファフィ, ウィウェ, katakana especial, katakana moderno"
+    }
+  },
+  "hiraganaPractice": {
+    "title": "Prática de Hiragana - Aprenda Hiragana Rápido | KanaDojo",
+    "titleShort": "Prática de Hiragana",
+    "description": "Pratique o Hiragana japonês com exercícios e jogos interativos. Aprenda a tabela de hiragana, melhore sua velocidade de leitura e ganhe confiança com feedback imediato.",
+    "keywords": "prática de hiragana, praticar hiragana, aprender hiragana, tabela de hiragana, exercícios de hiragana, quiz de hiragana, jogos de hiragana, hiragana japonês"
+  },
+  "katakanaPractice": {
+    "title": "Prática de Katakana - Aprenda Katakana Rápido | KanaDojo",
+    "titleShort": "Prática de Katakana",
+    "description": "Pratique o Katakana japonês com exercícios e jogos interativos. Domine o katakana rapidamente com feedback imediato e acompanhamento de progresso.",
+    "keywords": "prática de katakana, praticar katakana, aprender katakana, tabela de katakana, exercícios de katakana, quiz de katakana, jogos de katakana, katakana japonês"
+  },
+  "kanjiPractice": {
+    "title": "Prática de Kanji - Aprenda Kanji por Nível JLPT | KanaDojo",
+    "titleShort": "Prática de Kanji",
+    "description": "Pratique Kanji em japonês por nível JLPT com treinamento interativo. Melhore o reconhecimento, as leituras e a retenção com exercícios rápidos e acompanhamento de progresso.",
+    "keywords": "prática de kanji, praticar kanji, aprender kanji, kanji jlpt, kanji por nível, exercícios de kanji, quiz de kanji, kanji japonês"
+  }
+}
