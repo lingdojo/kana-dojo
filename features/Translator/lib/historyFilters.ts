@@ -17,8 +17,8 @@ export function filterHistory(
   let filtered = [...entries];
 
   // Search filter (searches in source and translated text)
-  if (filters.searchQuery.trim()) {
-    const query = filters.searchQuery.toLowerCase();
+  const query = filters.searchQuery.trim().toLowerCase();
+  if (query) {
     filtered = filtered.filter(
       entry =>
         entry.sourceText.toLowerCase().includes(query) ||
