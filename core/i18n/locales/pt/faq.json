@@ -1,0 +1,134 @@
+{
+  "kicker": "CENTRAL DE AJUDA",
+  "title": "Perguntas Frequentes",
+  "subtitle": "Respostas claras, detalhes práticos e o caminho mais rápido de “não sei ler japonês” até uma prática confiante de kana, kanji e vocabulário.",
+  "links": {
+    "howToUse": "Como usar o KanaDojo",
+    "glossary": "Glossário de japonês",
+    "translator": "Tradutor Inglês ↔ Japonês",
+    "academy": "Guias de aprendizado",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço"
+  },
+  "nav": {
+    "title": "Ir para",
+    "backToTop": "Topo",
+    "aria": "Navegação pelas seções de perguntas frequentes",
+    "note": "Dica: Consulte o Glossário caso encontre termos como ‘dakuon’, ‘yoon’, ‘onyomi’ ou ‘kunyomi’."
+  },
+  "intro": {
+    "title": "Orientação rápida",
+    "body": "O KanaDojo é um aplicativo web gratuito para aprender japonês, focado na prática de Hiragana, Katakana, Kanji e vocabulário JLPT. Não é necessário criar conta. Seu progresso é salvo localmente no seu navegador e você pode personalizar a experiência com temas e fontes."
+  },
+  "cta": {
+    "hiragana": "Iniciar prática de Hiragana",
+    "katakana": "Iniciar prática de Katakana",
+    "kanji": "Iniciar prática de Kanji"
+  },
+  "footer": {
+    "title": "Ainda com dúvidas?",
+    "body": "Se algo parecer fora do lugar, geralmente é um de dois motivos: um conjunto de prática inadequado (muitos caracteres novos de uma vez) ou o modo incorreto (reconhecimento vs. recordação). Use os links abaixo para ajustar seu treino em menos de um minuto.",
+    "links": {
+      "kana": "Explorar conjuntos de Kana",
+      "progress": "Abrir painel de Progresso"
+    }
+  },
+  "sections": {
+    "gettingStarted": {
+      "title": "Primeiros passos",
+      "description": "O que é o KanaDojo, como funciona e por onde começar.",
+      "q1": {
+        "question": "O que é o KanaDojo?",
+        "answer": "O KanaDojo é uma plataforma gratuita de aprendizado de japonês para praticar Hiragana, Katakana, Kanji e vocabulário com exercícios rápidos e modos de treino em estilo de jogo. Foi projetado para o estudo autônomo, com feedback imediato e progresso contínuo."
+      },
+      "q2": {
+        "question": "O KanaDojo é realmente gratuito?",
+        "answer": "Sim. O KanaDojo é gratuito para usar, sem necessidade de conta e sem conteúdo de prática bloqueado por assinatura."
+      },
+      "q3": {
+        "question": "Preciso criar uma conta?",
+        "answer": "Não. Suas preferências e estatísticas de aprendizado ficam armazenadas localmente no seu navegador. Se você limpar os dados do site ou trocar de dispositivo/navegador, seu progresso local não será transferido automaticamente."
+      }
+    },
+    "learningPath": {
+      "title": "Trilha de aprendizado",
+      "description": "Uma ordem prática para aprender os fundamentos da leitura em japonês.",
+      "q1": {
+        "question": "Devo aprender Hiragana ou Katakana primeiro?",
+        "answer": "A maioria dos estudantes começa pelo Hiragana e depois passa para o Katakana. Assim que conseguir ler kana com conforto, inicie os estudos de Kanji básico e vocabulário juntos para acelerar a compreensão real."
+      },
+      "q2": {
+        "question": "Quanto tempo leva para aprender Hiragana e Katakana?",
+        "answer": "Com prática diária consistente, muitos estudantes memorizam cada conjunto de kana em 1 a 2 semanas e passam a ler com conforto em cerca de um mês. A velocidade e a precisão melhoram com sessões curtas e frequentes."
+      },
+      "q3": {
+        "question": "Quando devo começar a estudar Kanji?",
+        "answer": "Depois de dominar o kana o suficiente para ler palavras básicas (mesmo que devagar), comece pelo Kanji — idealmente por nível JLPT (N5 → N4 → N3 → N2 → N1). Aprender Kanji junto com vocabulário ajuda na retenção."
+      }
+    },
+    "features": {
+      "title": "Recursos e modos de treinamento",
+      "description": "Como a prática funciona e qual modo escolher para o seu objetivo.",
+      "q1": {
+        "question": "Quais são os modos de treinamento?",
+        "answer": "O KanaDojo inclui modos de reconhecimento e recordação (seleção/seleção reversa, entrada/entrada reversa), além de desafios de velocidade como o Blitz e testes completos de domínio como o Gauntlet. Alterne entre os modos conforme desejar focar em precisão, memorização ou velocidade."
+      },
+      "q2": {
+        "question": "Qual é o melhor modo para iniciantes?",
+        "answer": "Comece pelo modo de reconhecimento (modo de seleção) para criar associação rápida de padrões e, em seguida, adicione o modo de entrada para praticar a recordação. Para kana, alternar entre reconhecimento e digitação é uma ótima combinação."
+      },
+      "q3": {
+        "question": "Posso personalizar temas e fontes?",
+        "answer": "Sim. O KanaDojo oferece ampla personalização (temas, fontes e preferências) para que você encontre um visual confortável para longas sessões de estudo."
+      }
+    },
+    "privacy": {
+      "title": "Privacidade e dados",
+      "description": "O que é armazenado, onde fica salvo e o que isso significa para você.",
+      "q1": {
+        "question": "Onde meu progresso é salvo?",
+        "answer": "Seu progresso é salvo localmente no seu navegador (no seu dispositivo). Isso mantém suas estatísticas privadas e permite que você comece imediatamente sem cadastro."
+      },
+      "q2": {
+        "question": "Meu progresso sincroniza entre dispositivos?",
+        "answer": "Não automaticamente. Como o progresso é armazenado localmente, trocar de navegador ou dispositivo não transfere os dados, a menos que você os exporte e importe manualmente."
+      },
+      "q3": {
+        "question": "O KanaDojo funciona offline?",
+        "answer": "O KanaDojo pode funcionar offline para as práticas principais depois que os recursos forem armazenados em cache, mas a melhor experiência ocorre com conexão à internet — especialmente no primeiro carregamento."
+      }
+    },
+    "jlpt": {
+      "title": "Preparação para o JLPT",
+      "description": "Como o KanaDojo se encaixa em um plano de estudos para o JLPT.",
+      "q1": {
+        "question": "O KanaDojo ajuda na preparação para o JLPT?",
+        "answer": "Sim. O KanaDojo organiza os Kanji e o vocabulário por nível JLPT (N5–N1), o que facilita direcionar sua prática para o nível de exame desejado."
+      },
+      "q2": {
+        "question": "O KanaDojo é suficiente para passar no JLPT?",
+        "answer": "É uma excelente ferramenta de prática para reconhecimento, recordação e velocidade, mas o JLPT também avalia compreensão auditiva, leitura e gramática em contexto. Combine o KanaDojo com leituras graduadas, áudios e um material de gramática."
+      },
+      "q3": {
+        "question": "O que devo estudar primeiro para o JLPT N5?",
+        "answer": "Comece com Hiragana + Katakana e depois passe para os Kanji e o vocabulário essencial do N5. Sessões diárias curtas são mais eficazes do que estudar tudo de uma vez — busque consistência e revise os itens com mais erros com frequência."
+      }
+    },
+    "troubleshooting": {
+      "title": "Solução de problemas",
+      "description": "Resolva os problemas mais comuns de “por que não estou evoluindo?”.",
+      "q1": {
+        "question": "Continuo confundindo caracteres parecidos. O que devo fazer?",
+        "answer": "Reduza seu conjunto ativo, treine o reconhecimento primeiro e adicione sessões curtas de recordação. Para kana, pratique pares mínimos e concentre-se nos traços que os diferenciam (por exemplo, さ vs ち, シ vs ツ)."
+      },
+      "q2": {
+        "question": "Minha precisão está boa, mas estou lento.",
+        "answer": "Adicione práticas cronometradas (Blitz) com um conjunto pequeno. A velocidade costuma melhorar depois que a precisão se estabiliza."
+      },
+      "q3": {
+        "question": "Meu progresso parece ter sido zerado. Perdi tudo?",
+        "answer": "O progresso é armazenado localmente. Limpar os dados do navegador, usar o modo anônimo ou trocar de dispositivo/navegador pode fazer com que pareça zerado. Verifique se você está no mesmo perfil de navegador e se os dados do site não estão sendo apagados automaticamente."
+      }
+    }
+  }
+}

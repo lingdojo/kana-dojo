@@ -1,0 +1,33 @@
+{
+  "privacy": {
+    "title": "Política de Privacidade",
+    "subtitle": "A proteção de seus dados no KanaDojo",
+    "lastUpdated": "Última atualização"
+  },
+  "terms": {
+    "title": "Termos de Serviço",
+    "subtitle": "Diretrizes de uso do KanaDojo",
+    "lastUpdated": "Última atualização"
+  },
+  "security": {
+    "title": "Política de Segurança",
+    "subtitle": "Como mantemos o KanaDojo seguro",
+    "lastUpdated": "Última atualização"
+  },
+  "credits": {
+    "title": "Créditos",
+    "subtitle": "Colaboradores e apoiadores",
+    "contributors": {
+      "title": "Colaboradores",
+      "description": "Agradecemos a todos os nossos incríveis colaboradores"
+    },
+    "sponsors": {
+      "title": "Patrocinadores",
+      "description": "Um agradecimento especial aos nossos patrocinadores"
+    },
+    "openSource": {
+      "title": "Código aberto",
+      "description": "Desenvolvido com estes incríveis projetos de código aberto"
+    }
+  }
+}
