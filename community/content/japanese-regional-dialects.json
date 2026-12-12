@@ -460,5 +460,12 @@
   "english": "negative form",
   "region": "Kansai",
   "note": "Example: 食べへん = 食べない。 (Set 2)"
-}
+},
+  {
+    "dialect": "にふぇーでーびる",
+    "standardJapanese": "ありがとうございます",
+    "english": "thank you",
+    "region": "Okinawa",
+    "note": "Okinawan gratitude expression. (Set 3)"
+  }
 ]
