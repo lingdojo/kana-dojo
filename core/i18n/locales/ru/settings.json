@@ -1,0 +1,58 @@
+{
+  "title": "Настройки",
+  "description": "Настрой процесс обучения под себя",
+  "general": {
+    "title": "Общие",
+    "language": "Язык",
+    "theme": "Тема",
+    "sound": "Звуковые эффекты",
+    "notifications": "Уведомления"
+  },
+  "appearance": {
+    "title": "Внешний вид",
+    "colorTheme": "Цветовая тема",
+    "font": "Японский шрифт",
+    "fontSize": "Размер шрифта",
+    "darkMode": "Тёмная тема",
+    "customTheme": "Своя тема"
+  },
+  "game": {
+    "title": "Настройки игры",
+    "timeLimit": "Лимит времени",
+    "questionsPerSession": "Вопросов за сессию",
+    "difficulty": "Сложность",
+    "autoNext": "Автопереход к следующему вопросу",
+    "showHints": "Показывать подсказки"
+  },
+  "audio": {
+    "title": "Звуки",
+    "soundEffects": "Звуковые эффекты",
+    "volume": "Громкость",
+    "clickSound": "Звук нажатия",
+    "correctSound": "Звук правильного ответа",
+    "incorrectSound": "Звук неправильного ответа"
+  },
+  "preferences": {
+    "title": "Параметры",
+    "showRomaji": "Показывать ромадзи",
+    "showFurigana": "Показывать фуригану",
+    "inputMethod": "Способ ввода",
+    "keyboardShortcuts": "Горячие клавиши"
+  },
+  "data": {
+    "title": "Данные",
+    "exportData": "Экспортировать данные",
+    "importData": "Импортировать данные",
+    "resetProgress": "Сбросить прогресс",
+    "clearCache": "Очистить кэш",
+    "confirmReset": "Точно сбросить весь прогресс? Это действие нельзя отменить."
+  },
+  "themes": {
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "system": "Системная",
+    "custom": "Своя",
+    "presets": "Готовые темы",
+    "createCustom": "Создать свою тему"
+  }
+}

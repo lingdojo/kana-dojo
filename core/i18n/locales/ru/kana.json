@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "title": "KanaDojo: Кана",
+    "description": "Додзё каны — это место, где можно изучить и попрактиковать две основные слоговые азбуки: хирагану и катакану."
+  },
+  "title": "Тренировка каны",
+  "description": "Освой хирагану и катакану",
+  "selection": {
+    "title": "Выбери категории каны",
+    "hiragana": "Хирагана",
+    "katakana": "Катакана",
+    "selectAll": "Выбрать все",
+    "deselectAll": "Отменить выбор",
+    "groups": {
+      "basic": "Базовые",
+      "dakuon": "Дакуон",
+      "combo": "Сочетания",
+      "yoon": "Ёон"
+    }
+  },
+  "game": {
+    "title": "Игра с каной",
+    "start": "Играть",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "finish": "Завершить",
+    "nextQuestion": "Следующий вопрос",
+    "submit": "Ответить",
+    "score": "Счёт: {{points}}",
+    "timeLeft": "Осталось: {{seconds}} с",
+    "streak": "Подряд: {{count}}",
+    "correct": "Правильно!",
+    "incorrect": "Неправильно",
+    "tryAgain": "Попробуй ещё раз"
+  },
+  "modes": {
+    "pick": "Режим выбора",
+    "reversePick": "Обратный выбор",
+    "input": "Режим ввода",
+    "reverseInput": "Обратный ввод",
+    "description": {
+      "pick": "Смотри на кану и выбирай чтение",
+      "reversePick": "Смотри на чтение и выбирай кану",
+      "input": "Смотри на кану и вводи чтение",
+      "reverseInput": "Смотри на чтение и вводи кану"
+    }
+  },
+  "results": {
+    "title": "Результаты",
+    "congratulations": "Поздравляем!",
+    "correct": "Верно: {{count}}",
+    "incorrect": "Неверно: {{count}}",
+    "accuracy": "Точность: {{percentage}}%",
+    "timeSpent": "Время: {{time}}",
+    "playAgain": "Играть снова",
+    "backToMenu": "В главное меню"
+  },
+  "dictionary": {
+    "title": "Словарь каны",
+    "search": "Поиск каны...",
+    "character": "Символ",
+    "romaji": "Ромадзи",
+    "type": "Тип"
+  }
+}

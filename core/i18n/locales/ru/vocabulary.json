@@ -1,0 +1,71 @@
+{
+  "title": "Тренировка лексики",
+  "description": "Пополняй японский словарный запас",
+  "selection": {
+    "title": "Выбери слова",
+    "byLevel": "По уровню JLPT",
+    "byCategory": "По категории",
+    "selectAll": "Выбрать все",
+    "deselectAll": "Отменить выбор",
+    "levels": {
+      "n5": "JLPT N5",
+      "n4": "JLPT N4",
+      "n3": "JLPT N3",
+      "n2": "JLPT N2",
+      "n1": "JLPT N1"
+    },
+    "categories": {
+      "all": "Все",
+      "nouns": "Существительные",
+      "verbs": "Глаголы",
+      "adjectives": "Прилагательные",
+      "adverbs": "Наречия",
+      "expressions": "Выражения"
+    }
+  },
+  "game": {
+    "title": "Игра со словами",
+    "start": "Начать игру",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "finish": "Завершить",
+    "nextQuestion": "Следующий вопрос",
+    "submit": "Ответить",
+    "score": "Счёт: {{points}}",
+    "timeLeft": "Осталось: {{seconds}} с",
+    "streak": "Подряд: {{count}}",
+    "correct": "Правильно!",
+    "incorrect": "Неправильно",
+    "showAnswer": "Показать ответ"
+  },
+  "modes": {
+    "pick": "Режим выбора",
+    "reversePick": "Обратный выбор",
+    "input": "Режим ввода",
+    "reverseInput": "Обратный ввод",
+    "description": {
+      "pick": "Смотри на слово и выбирай значение",
+      "reversePick": "Смотри на значение и выбирай слово",
+      "input": "Смотри на слово и вводи значение",
+      "reverseInput": "Смотри на значение и вводи слово"
+    }
+  },
+  "results": {
+    "title": "Результаты",
+    "congratulations": "Поздравляем!",
+    "correct": "Верно: {{count}}",
+    "incorrect": "Неверно: {{count}}",
+    "accuracy": "Точность: {{percentage}}%",
+    "timeSpent": "Время: {{time}}",
+    "playAgain": "Играть снова",
+    "backToMenu": "В главное меню"
+  },
+  "details": {
+    "word": "Слово",
+    "reading": "Чтение",
+    "meaning": "Значение",
+    "examples": "Примеры предложений",
+    "type": "Тип",
+    "jlptLevel": "Уровень JLPT"
+  }
+}

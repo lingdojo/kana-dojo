@@ -1,0 +1,47 @@
+{
+  "title": "Статистика",
+  "description": "Твой прогресс обучения и статистика",
+  "overview": {
+    "title": "Обзор",
+    "totalStudyTime": "Общее время обучения",
+    "questionsAnswered": "Всего ответов",
+    "accuracy": "Общая точность",
+    "currentStreak": "Текущая серия",
+    "longestStreak": "Лучшая серия"
+  },
+  "charts": {
+    "dailyActivity": "Активность по дням",
+    "accuracyOverTime": "Динамика точности",
+    "progressByLevel": "Прогресс по уровням",
+    "timeByDojo": "Время по додзё"
+  },
+  "kana": {
+    "title": "Статистика по кане",
+    "mastered": "Освоено",
+    "learning": "Изучается",
+    "notStarted": "Не начато",
+    "hiraganaProgress": "Прогресс по хирагане",
+    "katakanaProgress": "Прогресс по катакане"
+  },
+  "kanji": {
+    "title": "Статистика по кандзи",
+    "mastered": "Освоено",
+    "learning": "Изучается",
+    "notStarted": "Не начато",
+    "byLevel": "По уровням JLPT"
+  },
+  "vocabulary": {
+    "title": "Статистика по лексике",
+    "wordsLearned": "Изучено слов",
+    "mastered": "Освоено",
+    "learning": "Изучается",
+    "byLevel": "По уровням JLPT"
+  },
+  "performance": {
+    "title": "Показатели",
+    "bestAccuracy": "Лучшая точность",
+    "fastestTime": "Лучшее время",
+    "longestSession": "Самая долгая сессия",
+    "mostImproved": "Наибольший прогресс"
+  }
+}
