@@ -1,0 +1,114 @@
+{
+  "hiragana": {
+    "title": "Prática de Hiragana",
+    "subtitle": "Aprenda hiragana com exercícios rápidos, focados e feedback imediato.",
+    "ctaPrimary": "Começar a praticar hiragana",
+    "ctaSecondary": "Abrir dojo de kana",
+    "sections": {
+      "what": {
+        "title": "O que é hiragana?",
+        "body": "O hiragana é um dos três sistemas de escrita japoneses. Ele é utilizado para palavras nativas japonesas, elementos gramaticais e partículas. Dominar o hiragana é o primeiro grande passo para ler em japonês."
+      },
+      "how": {
+        "title": "Como praticar hiragana com eficiência",
+        "bullets": [
+          "Pratique em sessões curtas diariamente (5 a 15 minutos).",
+          "Combine reconhecimento (leitura) com recordação (digitação/resposta).",
+          "Revise seus erros imediatamente e repita os caracteres com mais dificuldade.",
+          "Evite depender do romaji assim que dominar o básico."
+        ]
+      },
+      "why": {
+        "title": "Por que usar o KanaDojo para praticar hiragana?",
+        "bullets": [
+          "Exercícios interativos e modos em estilo de jogo.",
+          "Acompanhamento de progresso para visualizar o que você já domina.",
+          "Vários modos disponíveis: treinamento, blitz e gauntlet.",
+          "Funciona perfeitamente em computadores e dispositivos móveis."
+        ]
+      }
+    },
+    "links": {
+      "kana": "Kana",
+      "train": "Treinamento",
+      "blitz": "Blitz",
+      "gauntlet": "Gauntlet",
+      "faq": "Perguntas Frequentes"
+    }
+  },
+  "katakana": {
+    "title": "Prática de Katakana",
+    "subtitle": "Domine o katakana com exercícios rápidos, feedback claro e progresso constante.",
+    "ctaPrimary": "Começar a praticar katakana",
+    "ctaSecondary": "Abrir dojo de kana",
+    "sections": {
+      "what": {
+        "title": "O que é katakana?",
+        "body": "O katakana é um dos três sistemas de escrita japoneses. Ele é comumente utilizado para palavras estrangeiras, nomes próprios de origem estrangeira, onomatopeias e ênfase. O katakana torna-se essencial assim que você começa a ler japonês moderno."
+      },
+      "how": {
+        "title": "Como praticar katakana com eficiência",
+        "bullets": [
+          "Concentre-se nos pares semelhantes que causam confusão (シ/ツ, ソ/ン, etc.).",
+          "Pratique tanto o reconhecimento quanto a recordação — não apenas a leitura.",
+          "Revise os erros e repita os caracteres mais difíceis até alcançar consistência.",
+          "Misture kana básico, dakuon e combinações ao longo do tempo."
+        ]
+      },
+      "why": {
+        "title": "Por que usar o KanaDojo para praticar katakana?",
+        "bullets": [
+          "Exercícios interativos e modos em estilo de jogo.",
+          "Acompanhamento de progresso para focar no que você costuma errar.",
+          "Modo Blitz para desenvolver velocidade.",
+          "Modo Gauntlet para garantir cobertura completa."
+        ]
+      }
+    },
+    "links": {
+      "kana": "Kana",
+      "train": "Treinamento",
+      "blitz": "Blitz",
+      "gauntlet": "Gauntlet",
+      "faq": "Perguntas Frequentes"
+    }
+  },
+  "kanji": {
+    "title": "Prática de Kanji",
+    "subtitle": "Pratique kanji por nível JLPT com exercícios rápidos e acompanhamento de progresso.",
+    "ctaPrimary": "Começar a praticar kanji",
+    "ctaSecondary": "Abrir dojo de kanji",
+    "sections": {
+      "what": {
+        "title": "O que é kanji?",
+        "body": "Os kanji são caracteres utilizados no japonês para representar significados e conceitos. Aprender kanji leva tempo, mas estudar por nível (como JLPT N5 → N1) torna o processo mais organizado e mensurável."
+      },
+      "how": {
+        "title": "Como praticar kanji com eficiência",
+        "bullets": [
+          "Estude por nível e mantenha sua seleção bem focada.",
+          "Priorize o reconhecimento primeiro e depois expanda para leituras e usos.",
+          "Revise os kanji que errar com frequência (em estilo de repetição espaçada).",
+          "Use exercícios cronometrados ocasionalmente para melhorar a velocidade de recordação."
+        ]
+      },
+      "why": {
+        "title": "Por que usar o KanaDojo para praticar kanji?",
+        "bullets": [
+          "Seleção de kanji organizada por nível JLPT.",
+          "Múltiplos modos para diferentes objetivos.",
+          "Acompanhamento de progresso para focar nos kanji mais difíceis.",
+          "Ideal para manter uma prática diária consistente."
+        ]
+      }
+    },
+    "links": {
+      "kanji": "Kanji",
+      "train": "Treinamento",
+      "blitz": "Blitz",
+      "gauntlet": "Gauntlet",
+      "jlpt": "Guia JLPT",
+      "faq": "Perguntas Frequentes"
+    }
+  }
+}
