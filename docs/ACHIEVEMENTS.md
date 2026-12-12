@@ -15,23 +15,24 @@ The Achievement System is a comprehensive gamification feature that tracks user 
   - [Mastery Achievements](#-mastery-achievements)
   - [Exploration Achievements](#-exploration-achievements)
 - [Content-Specific Achievements](#content-specific-achievements)
-  - [Kana Achievements](#-kana-achievements)
-  - [Kanji Achievements](#-kanji-achievements)
+  - [Kana Achievements](#あ-kana-achievements)
+  - [Kanji Achievements](#漢-kanji-achievements)
   - [Vocabulary Achievements](#-vocabulary-achievements)
 - [Game Mode Achievements](#game-mode-achievements)
   - [Gauntlet Achievements](#-gauntlet-achievements)
   - [Blitz Achievements](#-blitz-achievements)
   - [Speed Achievements](#-speed-achievements)
-- [Fun \& Secret Achievements](#-fun--secret-achievements)
+- [Fun \& Secret Achievements](#fun--secret-achievements)
 - [Rarity System](#-rarity-system)
-- [Achievements by Difficulty](#achievements-by-difficulty)
-- [Celebration System](#-celebration-system)
+- [Achievements by Difficulty](#-achievements-by-difficulty)
+- [Celebration System](#celebration-system)
 - [Points \& Leveling](#-points--leveling)
 - [Technical Implementation](#technical-implementation)
 - [Usage](#usage)
 - [File Structure](#file-structure)
 - [Best Practices](#best-practices)
 - [Troubleshooting](#troubleshooting)
+- [Achievement Audit Matrix](#achievement-audit-matrix)
 - [Contributing](#contributing)
 
 ---
@@ -405,6 +406,8 @@ Exceptional feats that represent mastery of KanaDojo.
 | **Completionist**          | Fun         | 2000   | Unlock all achievements                           |
 
 ---
+
+## Celebration System
 
 - **Confetti Animations** - Full-screen celebrations with rarity-specific colors
 - **Achievement Modals** - Beautiful modal displays with achievement details
