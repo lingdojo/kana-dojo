@@ -1,7 +1,7 @@
 {
-  "lastType": "regionalDialect",
-  "lastRun": "2026-12-13T15:55:50.265Z",
-  "totalIssuesCreated": 22619,
+  "lastType": "falseFriend",
+  "lastRun": "2026-12-13T16:45:48.383Z",
+  "totalIssuesCreated": 22620,
   "consecutiveNoIssueRuns": 0,
-  "lastIssueCreatedAt": "2026-12-13T15:55:50.377Z"
+  "lastIssueCreatedAt": "2026-12-13T16:45:48.409Z"
 }
