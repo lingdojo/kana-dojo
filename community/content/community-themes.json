@@ -545,4 +545,10 @@
     "mainColor": "oklch(88.0% 0.195 115.0 / 1)",
     "secondaryColor": "oklch(82.0% 0.175 350.0 / 1)"
   }
+{
+  id: 'jpop-energy',
+  backgroundColor: 'oklch(15.0% 0.055 310.0 / 1)',
+  mainColor: 'oklch(80.0% 0.210 345.0 / 1)',
+  secondaryColor: 'oklch(85.0% 0.175 180.0 / 1)'
+}
 ]
