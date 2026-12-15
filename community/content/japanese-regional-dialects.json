@@ -460,5 +460,12 @@
   "english": "negative form",
   "region": "Kansai",
   "note": "Example: 食べへん = 食べない。 (Set 2)"
+},
+  {
+  "dialect": "したっけ",
+  "standardJapanese": "それじゃあ",
+  "english": "well then/see you",
+  "region": "Hokkaido",
+  "note": "Transition/goodbye phrase. (Set 4)"
 }
 ]
