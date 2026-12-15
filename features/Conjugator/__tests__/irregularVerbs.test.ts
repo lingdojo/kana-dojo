@@ -415,3 +415,45 @@ describe('Honorific Verb Conjugation', () => {
     });
   });
 });
+
+// ============================================================================
+// Honorific (keigo) forms - issue #35580
+// ============================================================================
+
+describe('Honorific forms of する, 来る and honorific verbs', () => {
+  function honorifics(verb: string) {
+    const forms = conjugateIrregular(classifyVerb(verb));
+    return {
+      respectful: getFormById(forms, 'honorific-respectful'),
+      humble: getFormById(forms, 'honorific-humble'),
+    };
+  }
+
+  it('uses なさる / いたす for する', () => {
+    const { respectful, humble } = honorifics('する');
+    expect(respectful?.hiragana).toBe('なさる');
+    expect(humble?.hiragana).toBe('いたす');
+  });
+
+  it('uses なさる / いたす for suru-compounds', () => {
+    const { respectful, humble } = honorifics('勉強する');
+    expect(respectful?.kanji).toBe('勉強なさる');
+    expect(humble?.kanji).toBe('勉強いたす');
+  });
+
+  it('uses いらっしゃる / 参る for 来る', () => {
+    const { respectful, humble } = honorifics('来る');
+    expect(respectful?.hiragana).toBe('いらっしゃる');
+    expect(humble?.hiragana).toBe('まいる');
+    expect(humble?.kanji).toBe('参る');
+  });
+
+  it.each(['くださる', 'なさる', 'いらっしゃる', 'おっしゃる'])(
+    'does not add お〜になる / お〜する to %s',
+    verb => {
+      const { respectful, humble } = honorifics(verb);
+      expect(respectful).toBeUndefined();
+      expect(humble).toBeUndefined();
+    },
+  );
+});
