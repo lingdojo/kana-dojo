@@ -471,5 +471,16 @@
       "Oden"
     ],
     "correctIndex": 0
+  },
+  {
+    "question": "What is the Japanese art of arranging flowers called?",
+    "difficulty": "easy",
+    "answers": [
+      "Ikebana",
+      "Shodo",
+      "Kodo",
+      "Origami"
+    ],
+    "correctIndex": 0
   }
 ]
