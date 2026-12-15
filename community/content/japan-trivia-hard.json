@@ -241,5 +241,16 @@
       "Oki"
     ],
     "correctIndex": 0
+  },
+  {
+    "question": "What is the Japanese name for the autumn moon-viewing festival?",
+    "difficulty": "hard",
+    "answers": [
+      "Tanabata",
+      "Tsukimi",
+      "Shogatsu",
+      "Hina Matsuri"
+    ],
+    "correctAnswer": 1
   }
 ]
