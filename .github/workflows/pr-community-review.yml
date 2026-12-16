@@ -323,7 +323,20 @@ jobs:
 
             const targetIssue = linkedIssue || foundIssue;
             if (!targetIssue) {
-              // warnings.push('Could not find a matching community issue for this PR');
+              errors.push('Could not find a linked or matching issue for this contribution');
+            } else {
+              try {
+                const { data: issue } = await github.rest.issues.get({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: targetIssue,
+                });
+                if (issue.pull_request) {
+                  errors.push(`#${targetIssue} is a pull request, not an issue`);
+                }
+              } catch (e) {
+                errors.push(`Could not verify related issue #${targetIssue}: ${e.message}`);
+              }
             }
 
             const isValid = errors.length === 0;
@@ -357,6 +370,7 @@ jobs:
 
               const checks = t.passed.checks.map(function(c) { return '- ✅ ' + c; }).join('\n');
               commentBody = `${t.passed.title}\n\n${t.passed.body.replace('{type}', validationType)}\n\n**Checks passed:**\n${checks}${issueNote}${warningList}\n\n${t.passed.footer}`;
+              commentBody += `\n\n<!-- kanadojo:community-review:passed:${context.payload.pull_request.head.sha} -->`;
             } else {
               const errorList = errors.map(function(e) { return '- ❌ ' + e; }).join('\n');
               commentBody = `${t.failed.title}\n\n${t.failed.body.replace('{type}', validationType)}\n\n${errorList}${warningList}\n\n${t.failed.footer}`;
