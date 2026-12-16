@@ -19,12 +19,14 @@ export const evaluateKanaAdaptivePositions = ({
   if (!normalizedInput) return results;
 
   if (isReverse) {
-    const expectedChars = answerParts.join('');
-    const actualChars = normalizedInput;
+    const actualChars = Array.from(normalizedInput);
+    let cursor = 0;
     for (let i = 0; i < promptChars.length; i++) {
-      const expected = expectedChars[i] ?? '';
-      const actual = actualChars[i] ?? '';
-      results[i] = expected.length > 0 && expected === actual;
+      const expected = Array.from(answerParts[i] ?? '');
+      const actual = actualChars.slice(cursor, cursor + expected.length);
+      results[i] =
+        expected.length > 0 && expected.every((char, j) => char === actual[j]);
+      cursor += expected.length;
     }
     return results;
   }
