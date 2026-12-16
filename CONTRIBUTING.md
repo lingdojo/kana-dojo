@@ -152,7 +152,7 @@ Quick rule: keep JSON keys and values wrapped in double quotes, and write embedd
 
 ## 🌐 Translating the App
 
-KanaDojo is available in English, Spanish, and Japanese — and we're always looking to add more languages! If you're interested in translating the app, see our [**Translation Guide**](./docs/TRANSLATION_GUIDE.md) for detailed instructions on:
+The app's active UI locales are English (`en`) and Spanish (`es`), as configured in [`core/i18n/routing.ts`](./core/i18n/routing.ts). Other translation files may exist without being enabled in the app. If you're interested in translating the app, see the [**Translation Guide**](./docs/TRANSLATION_GUIDE.md) for the current locale status and workflow:
 
 - How translations are structured (namespace-based JSON files)
 - How to add a new language
