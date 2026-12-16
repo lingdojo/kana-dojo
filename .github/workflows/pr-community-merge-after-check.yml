@@ -1,31 +1,261 @@
-name: Merge Community PR After Checks
+name: Merge First-Time Community PRs
 
-'on':
+on:
   workflow_run:
-    workflows: ['PR Quality Check']
+    workflows:
+      - PR Quality Check
+      - Community Contribution Auto-Review
+      - Welcome PR Authors
     types: [completed]
-  pull_request_target:
-    types: [labeled]
 
 permissions: {}
+
+concurrency:
+  group: community-auto-merge-${{ github.event.workflow_run.head_sha }}
+  cancel-in-progress: false
 
 jobs:
   merge:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    if: (github.event_name == 'pull_request_target' || github.event.workflow_run.conclusion == 'success') && github.repository == 'lingdojo/kana-dojo'
+    if: >-
+      github.repository == 'lingdojo/kana-dojo' &&
+      github.event.workflow_run.conclusion == 'success'
     env:
       AUTOMATION_PR_TOKEN: ${{ secrets.AUTOMATION_PR_TOKEN }}
 
-    concurrency:
-      group: community-merge-after-check-${{ github.event.pull_request.number || github.event.workflow_run.id || github.run_id }}
-      cancel-in-progress: false
-
     steps:
-      - name: Merge community PR
-        if: (github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository) && env.AUTOMATION_PR_TOKEN != ''
+      - name: Evaluate and merge eligible PR
+        if: env.AUTOMATION_PR_TOKEN != ''
         uses: actions/github-script@v7
         with:
           github-token: ${{ secrets.AUTOMATION_PR_TOKEN }}
           script: |
-            console.log('Community PR auto-merge is disabled; skipping merge step.');
+            const run = context.payload.workflow_run;
+            const expectedHeadSha = run.head_sha;
+
+            if (!expectedHeadSha) {
+              console.log('Workflow run has no head SHA; skipping.');
+              return;
+            }
+
+            const { data: automationUser } = await github.request('GET /user');
+            const automationLogin = automationUser.login.toLowerCase();
+
+            async function resolveOpenPr() {
+              const associated = await github.paginate(
+                github.rest.repos.listPullRequestsAssociatedWithCommit,
+                {
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  commit_sha: expectedHeadSha,
+                  per_page: 100,
+                },
+              );
+              const matching = associated.find(function(pr) {
+                return pr.state === 'open' &&
+                  pr.head &&
+                  pr.head.sha === expectedHeadSha;
+              });
+              if (matching) {
+                return matching;
+              }
+
+              const headOwner = run.head_repository &&
+                run.head_repository.owner &&
+                run.head_repository.owner.login;
+              if (!headOwner || !run.head_branch) {
+                return null;
+              }
+
+              const { data: branchPrs } = await github.rest.pulls.list({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open',
+                head: `${headOwner}:${run.head_branch}`,
+                per_page: 100,
+              });
+              return branchPrs.find(function(pr) {
+                return pr.head && pr.head.sha === expectedHeadSha;
+              }) || null;
+            }
+
+            const pr = await resolveOpenPr();
+            if (!pr) {
+              console.log(`No open PR found for head SHA ${expectedHeadSha}; skipping.`);
+              return;
+            }
+
+            const prNumber = pr.number;
+            const { data: currentPr } = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+            });
+
+            if (currentPr.state !== 'open' || currentPr.draft) {
+              console.log(`PR #${prNumber} is closed or draft; skipping.`);
+              return;
+            }
+            if (currentPr.base.ref !== 'main') {
+              console.log(`PR #${prNumber} does not target main; skipping.`);
+              return;
+            }
+            if (!currentPr.head || currentPr.head.sha !== expectedHeadSha) {
+              console.log(`PR #${prNumber} has moved past workflow SHA ${expectedHeadSha}; skipping.`);
+              return;
+            }
+            if (currentPr.head.ref && currentPr.head.ref.startsWith('automation/')) {
+              console.log(`PR #${prNumber} is an automation PR; skipping.`);
+              return;
+            }
+
+            const files = await github.paginate(github.rest.pulls.listFiles, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+              per_page: 100,
+            });
+            const isCommunityContentOnly = files.length > 0 && files.every(function(file) {
+              return file.filename.startsWith('community/content/') &&
+                file.filename.endsWith('.json') &&
+                file.status !== 'removed' &&
+                file.status !== 'renamed';
+            });
+            if (!isCommunityContentOnly) {
+              console.log(`PR #${prNumber} is not exclusively an eligible community-content JSON contribution; skipping.`);
+              return;
+            }
+
+            const closingReferences = Array.from(
+              (currentPr.body || '').matchAll(/\b(?:closes?|fixes?|resolves?)\s+#(\d+)\b/gi),
+              function(match) { return Number(match[1]); },
+            );
+            const issueNumbers = Array.from(new Set(closingReferences));
+            if (issueNumbers.length !== 1) {
+              console.log(`PR #${prNumber} must reference exactly one issue to be auto-merged; found ${issueNumbers.length}.`);
+              return;
+            }
+
+            let relatedIssue;
+            try {
+              const { data } = await github.rest.issues.get({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: issueNumbers[0],
+              });
+              relatedIssue = data;
+            } catch (error) {
+              console.log(`Could not load related issue #${issueNumbers[0]}: ${error.message}`);
+              return;
+            }
+
+            if (relatedIssue.pull_request) {
+              console.log(`#${issueNumbers[0]} is a pull request, not an issue; skipping.`);
+              return;
+            }
+            const issueLabels = new Set((relatedIssue.labels || []).map(function(label) {
+              return typeof label === 'string' ? label : label.name;
+            }));
+            if (!issueLabels.has('community') || !issueLabels.has('good first issue')) {
+              console.log(`#${issueNumbers[0]} is not labeled both community and good first issue; skipping.`);
+              return;
+            }
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: prNumber,
+              per_page: 100,
+            });
+            const isAutomationComment = function(comment) {
+              return comment.user &&
+                comment.user.login.toLowerCase() === automationLogin;
+            };
+            const hasFirstTimeWelcome = comments.some(function(comment) {
+              return isAutomationComment(comment) &&
+                typeof comment.body === 'string' &&
+                comment.body.includes('<!-- kanadojo:pr-welcome:first-time:v1 -->');
+            });
+            if (!hasFirstTimeWelcome) {
+              console.log(`PR #${prNumber} has no first-time welcome marker from @${automationUser.login}; skipping.`);
+              return;
+            }
+
+            const passedReviewMarker = `<!-- kanadojo:community-review:passed:${expectedHeadSha} -->`;
+            const hasPassedReview = comments.some(function(comment) {
+              return isAutomationComment(comment) &&
+                typeof comment.body === 'string' &&
+                comment.body.includes(passedReviewMarker);
+            });
+            if (!hasPassedReview) {
+              console.log(`PR #${prNumber} has no passing community review for SHA ${expectedHeadSha}; skipping.`);
+              return;
+            }
+
+            const { data: checkRuns } = await github.request(
+              'GET /repos/{owner}/{repo}/actions/workflows/{workflow_id}/runs',
+              {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                workflow_id: 'pr-check.yml',
+                head_sha: expectedHeadSha,
+                per_page: 100,
+              },
+            );
+            const latestQualityRun = (checkRuns.workflow_runs || []).find(function(checkRun) {
+              return checkRun.event === 'pull_request' &&
+                checkRun.head_sha === expectedHeadSha;
+            });
+            if (!latestQualityRun || latestQualityRun.conclusion !== 'success') {
+              console.log(`PR #${prNumber} has no successful PR Quality Check for SHA ${expectedHeadSha}; skipping.`);
+              return;
+            }
+
+            // Re-fetch immediately before merging so a concurrent push or conflict
+            // cannot make the earlier eligibility checks stale.
+            const { data: mergeCandidate } = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+            });
+            if (mergeCandidate.state !== 'open' ||
+                mergeCandidate.draft ||
+                !mergeCandidate.head ||
+                mergeCandidate.head.sha !== expectedHeadSha) {
+              console.log(`PR #${prNumber} changed state or head SHA during evaluation; skipping.`);
+              return;
+            }
+
+            let mergeable = mergeCandidate.mergeable;
+            for (let attempt = 0; mergeable === null && attempt < 6; attempt += 1) {
+              await new Promise(function(resolve) { setTimeout(resolve, 2000); });
+              const { data: refreshedPr } = await github.rest.pulls.get({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: prNumber,
+              });
+              if (refreshedPr.head.sha !== expectedHeadSha || refreshedPr.state !== 'open') {
+                console.log(`PR #${prNumber} changed while GitHub calculated mergeability; skipping.`);
+                return;
+              }
+              mergeable = refreshedPr.mergeable;
+            }
+
+            if (mergeable !== true) {
+              console.log(`PR #${prNumber} is conflicted or mergeability is unknown; leaving it for manual handling.`);
+              return;
+            }
+
+            const { data: mergeResult } = await github.rest.pulls.merge({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+              sha: expectedHeadSha,
+              merge_method: 'squash',
+            });
+            if (!mergeResult.merged) {
+              console.log(`GitHub did not merge PR #${prNumber}: ${mergeResult.message || 'unknown reason'}`);
+              return;
+            }
+            console.log(`Auto-merged eligible first-time community PR #${prNumber} at ${expectedHeadSha}.`);
