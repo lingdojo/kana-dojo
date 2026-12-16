@@ -544,5 +544,17 @@
     "backgroundColor": "oklch(13.0% 0.035 290.0 / 1)",
     "mainColor": "oklch(88.0% 0.195 115.0 / 1)",
     "secondaryColor": "oklch(82.0% 0.175 350.0 / 1)"
+  },
+{
+  "id": "jpop-energy",
+"backgroundColor": "oklch(15.0% 0.055 310.0 / 1)",
+"mainColor": "oklch(80.0% 0.210 345.0 / 1)",
+"secondaryColor": "oklch(85.0% 0.175 180.0 / 1)"
+},
+  {
+    "id": "night-market",
+    "backgroundColor": "oklch(16.0% 0.035 35.0 / 1)",
+    "mainColor": "oklch(75.0% 0.165 55.0 / 1)",
+    "secondaryColor": "oklch(62.0% 0.185 20.0 / 1)"
   }
 ]
