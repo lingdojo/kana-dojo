@@ -201,7 +201,7 @@ KanaDojo collects minimal user data:
 ### External Links
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Node.js Security](https://nodejs.org/en/docs/guides/security/)
+- [Node.js Security](https://nodejs.org/en/learn/getting-started/security-best-practices)
 - [Next.js Security](https://nextjs.org/docs/security)
 
 ### Internal Documentation
