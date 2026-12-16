@@ -351,7 +351,7 @@ If KanaDojo expands to physical locations or local services:
 - [Google Search Central](https://developers.google.com/search)
 - [Schema.org Documentation](https://schema.org/)
 - [Next.js SEO Guide](https://nextjs.org/learn/seo/introduction-to-seo)
-- [Web.dev SEO](https://web.dev/learn/seo/)
+- [Google Search Central SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 - [Moz SEO Learning Center](https://moz.com/learn/seo)
 
 ## Contact
