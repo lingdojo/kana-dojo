@@ -472,5 +472,11 @@
     "termB": "number (English)",
     "explanation": "Can mean ranking position in Japanese usage. (Set 5)",
     "example": "彼はチームのナンバー1だ。"
-  }
+  },
+  {
+  "termA": "ペットボトル (petto botoru)",
+  "termB": "PET bottle",
+  "explanation": "Common term for plastic drink bottle. (Set 5)",
+  "example": "ペットボトルは分別して捨てる。"
+}
 ]
