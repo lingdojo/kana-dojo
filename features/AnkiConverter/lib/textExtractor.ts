@@ -113,6 +113,14 @@ const NUMERIC_ENTITY_PATTERN = /&#(\d+);/g;
 const HEX_ENTITY_PATTERN = /&#x([0-9a-fA-F]+);/g;
 
 /**
+ * Check whether a value is a valid Unicode code point.
+ * `String.fromCodePoint` throws a RangeError outside 0..0x10FFFF.
+ */
+function isValidCodePoint(value: number): boolean {
+  return Number.isInteger(value) && value >= 0 && value <= 0x10ffff;
+}
+
+/**
  * Named HTML entity pattern
  */
 const NAMED_ENTITY_PATTERN = /&[a-zA-Z]+;/g;
@@ -179,15 +187,15 @@ export function decodeHtmlEntities(text: string): string {
   let result = text;
 
   // Decode numeric entities (decimal)
-  result = result.replace(NUMERIC_ENTITY_PATTERN, (_, code) => {
+  result = result.replace(NUMERIC_ENTITY_PATTERN, (entity, code) => {
     const num = parseInt(code, 10);
-    return isNaN(num) ? '' : String.fromCodePoint(num);
+    return isValidCodePoint(num) ? String.fromCodePoint(num) : entity;
   });
 
   // Decode numeric entities (hex)
-  result = result.replace(HEX_ENTITY_PATTERN, (_, code) => {
+  result = result.replace(HEX_ENTITY_PATTERN, (entity, code) => {
     const num = parseInt(code, 16);
-    return isNaN(num) ? '' : String.fromCodePoint(num);
+    return isValidCodePoint(num) ? String.fromCodePoint(num) : entity;
   });
 
   // Decode named entities
