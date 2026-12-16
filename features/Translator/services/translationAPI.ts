@@ -75,7 +75,10 @@ export function getErrorMessage(code: string): string {
  * Check if the browser is online
  */
 export function isOnline(): boolean {
-  if (typeof navigator === 'undefined') {
+  if (
+    typeof navigator === 'undefined' ||
+    typeof navigator.onLine !== 'boolean'
+  ) {
     return true; // Assume online in SSR
   }
   return navigator.onLine;
