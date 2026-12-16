@@ -1,5 +1,29 @@
 {
   "greeting": "欢迎使用 KanaDojo！",
   "description": "KanaDojo 是一个美观、社区驱动的日语学习平台，灵感来自 Duolingo 和 Monkeytype。",
-  "instructions": "开始之前，请在下方选择一个道场，立即开始训练！"
+  "instructions": "开始之前，请在下方选择一个道场，立即开始训练！",
+  "phraseHunt": {
+    "title": "短语寻宝",
+    "instructions": "按顺序点击漂浮的汉字，发现一句日语格言。",
+    "progressLabel": "短语进度",
+    "progress": "{count}/{total}",
+    "discovered": "已发现 {count}/3",
+    "phrases": {
+      "ichigoIchie": {
+        "reading": "ichigo ichie",
+        "meaning": "珍惜每一次相遇，因为每个瞬间都只会发生一次。",
+        "note": "提醒我们珍惜当下，以及此刻相伴的人。"
+      },
+      "juuninToiro": {
+        "reading": "juunin toiro",
+        "meaning": "各有所好。",
+        "note": "每个人都有不同的喜好、想法和看待世界的方式。"
+      },
+      "nisshinGeppo": {
+        "reading": "nisshin geppo",
+        "meaning": "快速而稳步地进步。",
+        "note": "形容每天学习一点、持续进步。"
+      }
+    }
+  }
 }
