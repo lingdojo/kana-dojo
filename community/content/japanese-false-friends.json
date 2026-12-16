@@ -484,5 +484,11 @@
     "termB": "mansion (English)",
     "explanation": "マンション means apartment building in Japanese. (Set 5)",
     "example": "駅前のマンションに住んでいます。"
+  },
+  {
+    "termA": "ナンバー (nanbaa)",
+    "termB": "number (English)",
+    "explanation": "Can mean ranking position in Japanese usage. (Set 3)",
+    "example": "彼はチームのナンバー1だ。"
   }
 ]
