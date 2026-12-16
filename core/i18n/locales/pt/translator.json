@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "Tradutor de Japonês - Inglês para Japonês e Japonês para Inglês | KanaDojo",
+    "description": "Tradutor de japonês online gratuito. Traduza de inglês para japonês e de japonês para inglês automaticamente. Inclui romanização (romaji), histórico de traduções e traduções precisas com o Google Tradutor."
+  },
+  "header": {
+    "title": "Tradutor de Japonês"
+  },
+  "languages": {
+    "english": "Inglês",
+    "japanese": "日本語",
+    "en": "EN",
+    "ja": "JA"
+  },
+  "input": {
+    "placeholder": {
+      "en": "Digite o texto a ser traduzido...",
+      "ja": "テキストを入力してください..."
+    },
+    "clearButton": "Limpar campo de entrada",
+    "characterCount": "{count} / {max}",
+    "keyboardHint": "Pressione Ctrl+Enter (⌘+Enter no Mac) para traduzir",
+    "characterLimitWarning": "O texto excede o limite de {max} caracteres"
+  },
+  "output": {
+    "placeholder": {
+      "en": "A tradução aparecerá aqui...",
+      "ja": "翻訳がここに表示されます..."
+    },
+    "copyButton": "Copiar tradução",
+    "copied": "Copiado!",
+    "copiedMessage": "Copiado para a área de transferência!",
+    "romanization": "Romanização (Romaji)"
+  },
+  "actions": {
+    "translate": "Traduzir",
+    "translating": "Traduzindo...",
+    "swapLanguages": "Inverter idiomas"
+  },
+  "history": {
+    "title": "Histórico",
+    "empty": "Nenhum histórico de tradução ainda",
+    "emptyHint": "Suas traduções aparecerão aqui",
+    "clearAll": "Limpar tudo",
+    "deleteEntry": "Excluir registro",
+    "clearDialog": {
+      "title": "Limpar histórico de traduções?",
+      "description": "Isso excluirá permanentemente todo o seu histórico de traduções. Esta ação não pode ser desfeita.",
+      "cancel": "Cancelar",
+      "confirm": "Limpar tudo"
+    },
+    "timeAgo": {
+      "justNow": "Agora",
+      "minutesAgo": "há {count}m",
+      "hoursAgo": "há {count}h",
+      "daysAgo": "há {count}d"
+    }
+  },
+  "offline": {
+    "message": "Você está offline. A tradução está desabilitada até que sua conexão seja restabelecida."
+  },
+  "errors": {
+    "networkError": "Falha na conexão. Por favor, verifique sua conexão com a internet.",
+    "rateLimit": "Muitas solicitações. Aguarde um momento e tente novamente.",
+    "invalidInput": "Por favor, insira um texto válido para traduzir.",
+    "emptyInput": "Por favor, insira um texto para traduzir",
+    "serverError": "O serviço de tradução está temporariamente indisponível.",
+    "authError": "Erro de configuração no serviço de tradução.",
+    "unknownError": "Ocorreu um erro durante a tradução. Por favor, tente novamente."
+  },
+  "seo": {
+    "guideTitle": "Guia do Tradutor de Japonês",
+    "howToUse": {
+      "title": "Como usar o tradutor de japonês",
+      "intro": "Nosso tradutor gratuito de japonês facilita a tradução entre inglês e japonês. Veja como começar:",
+      "steps": {
+        "step1": "Digite seu texto no campo de entrada à esquerda",
+        "step2": "Selecione o idioma de origem (Inglês ou Japonês)",
+        "step3": "Clique no botão Traduzir ou pressione Ctrl+Enter",
+        "step4": "Visualize sua tradução com romanização (romaji) para textos em japonês",
+        "step5": "Copie a tradução ou consulte-a posteriormente no seu histórico"
+      },
+      "proTip": "Dica: Use o botão de inverter idiomas para alternar rapidamente a direção da tradução e traduzir o resultado de volta."
+    },
+    "writingSystems": {
+      "title": "Sobre os Sistemas de Escrita Japoneses",
+      "intro": "O japonês utiliza três sistemas de escrita principais, frequentemente combinados no mesmo texto:",
+      "hiragana": {
+        "name": "Hiragana (ひらがな)",
+        "description": "Um silabário fonético usado para palavras nativas japonesas, elementos gramaticais e leituras em furigana"
+      },
+      "katakana": {
+        "name": "Katakana (カタカナ)",
+        "description": "Um silabário fonético usado principalmente para palavras estrangeiras, onomatopeias e ênfase"
+      },
+      "kanji": {
+        "name": "Kanji (漢字)",
+        "description": "Caracteres chineses adaptados para o japonês, que representam significados e conceitos. Existem mais de 2.000 kanji de uso comum"
+      },
+      "outro": "Nosso tradutor oferece suporte aos três sistemas de escrita e fornece romanização (romaji) para ajudar você a ler textos em japonês usando o alfabeto latino."
+    },
+    "faq": {
+      "title": "Perguntas Frequentes",
+      "isFree": {
+        "question": "Este tradutor de japonês é gratuito?",
+        "answer": "Sim! Nosso tradutor de japonês é totalmente gratuito e não exige cadastro. Traduza quanto texto precisar."
+      },
+      "accuracy": {
+        "question": "Qual é a precisão da tradução?",
+        "answer": "Nosso tradutor utiliza a API do Google Cloud Translation, um dos serviços de tradução automática mais precisos disponíveis. Embora nenhuma tradução automática seja perfeita, ele oferece resultados de alta qualidade para a maioria dos usos cotidianos."
+      },
+      "romanization": {
+        "question": "O que é romanização (romaji)?",
+        "answer": "A romanização, ou romaji, é a representação do texto japonês usando o alfabeto latino. Ela ajuda falantes não nativos a ler e pronunciar palavras em japonês. Nosso tradutor fornece automaticamente a romanização para textos em japonês."
+      },
+      "historySaved": {
+        "question": "Meu histórico de traduções fica salvo?",
+        "answer": "Sim, seu histórico de traduções é salvo localmente no seu navegador. Isso significa que suas traduções são privadas e acessíveis apenas no seu dispositivo. Você pode limpar o histórico a qualquer momento."
+      },
+      "maxLength": {
+        "question": "Qual é o limite máximo de caracteres?",
+        "answer": "Você pode traduzir até 5.000 caracteres por vez. Para textos maiores, recomendamos dividi-los em partes menores."
+      }
+    }
+  }
+}

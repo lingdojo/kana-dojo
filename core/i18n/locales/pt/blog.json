@@ -1,0 +1,34 @@
+{
+  "pageTitle": "Blog",
+  "pageDescription": "Explore nossa coleção de artigos para aprender japonês, incluindo Hiragana, Katakana, Kanji, vocabulário, gramática e cultura japonesa.",
+  "metaTitle": "Blog - Artigos para aprender japonês | KanaDojo",
+  "metaDescription": "Explore nossa coleção de artigos para aprender japonês, incluindo Hiragana, Katakana, Kanji, vocabulário, gramática e cultura japonesa. Conteúdo gratuito para todos os níveis.",
+  "categories": {
+    "all": "Todos",
+    "hiragana": "Hiragana",
+    "katakana": "Katakana",
+    "kanji": "Kanji",
+    "vocabulary": "Vocabulário",
+    "grammar": "Gramática",
+    "culture": "Cultura"
+  },
+  "filter": {
+    "label": "Filtrar publicações por categoria",
+    "noResults": "Nenhuma publicação encontrada nesta categoria."
+  },
+  "card": {
+    "readMore": "Leia mais sobre: {title}"
+  },
+  "post": {
+    "by": "Por {author}",
+    "updated": "Atualizado em: {date}",
+    "readingTime": "{minutes} min de leitura",
+    "tableOfContents": "Nesta página",
+    "relatedPosts": "Publicações relacionadas"
+  },
+  "difficulty": {
+    "beginner": "Iniciante",
+    "intermediate": "Intermediário",
+    "advanced": "Avançado"
+  }
+}

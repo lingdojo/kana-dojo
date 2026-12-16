@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "title": "KanaDojo: Kana",
+    "description": "O Dojo de Kana é onde você aprenderá e praticará os dois silabários principais do japonês: Hiragana e Katakana."
+  },
+  "title": "Treinamento de Kana",
+  "description": "Domine o Hiragana e o Katakana",
+  "selection": {
+    "title": "Selecionar grupos de kana",
+    "hiragana": "Hiragana",
+    "katakana": "Katakana",
+    "selectAll": "Selecionar tudo",
+    "deselectAll": "Desmarcar tudo",
+    "groups": {
+      "basic": "Básico",
+      "dakuon": "Dakuon",
+      "combo": "Combinações",
+      "yoon": "Yōon"
+    }
+  },
+  "game": {
+    "title": "Jogo de Kana",
+    "start": "Iniciar jogo",
+    "pause": "Pausar",
+    "resume": "Retomar",
+    "finish": "Finalizar",
+    "nextQuestion": "Próxima pergunta",
+    "submit": "Enviar resposta",
+    "score": "Pontuação: {{points}}",
+    "timeLeft": "Tempo restante: {{seconds}}s",
+    "streak": "Sequência: {{count}}",
+    "correct": "Correto!",
+    "incorrect": "Incorreto",
+    "tryAgain": "Tente novamente"
+  },
+  "modes": {
+    "pick": "Modo de seleção",
+    "reversePick": "Seleção reversa",
+    "input": "Modo de entrada",
+    "reverseInput": "Entrada reversa",
+    "description": {
+      "pick": "Veja o kana e escolha a leitura",
+      "reversePick": "Veja a leitura e escolha o kana",
+      "input": "Veja o kana e digite a leitura",
+      "reverseInput": "Veja a leitura e digite o kana"
+    }
+  },
+  "results": {
+    "title": "Resultados",
+    "congratulations": "Parabéns!",
+    "correct": "Corretas: {{count}}",
+    "incorrect": "Incorretas: {{count}}",
+    "accuracy": "Precisão: {{percentage}}%",
+    "timeSpent": "Tempo gasto: {{time}}",
+    "playAgain": "Jogar novamente",
+    "backToMenu": "Voltar ao menu"
+  },
+  "dictionary": {
+    "title": "Dicionário de Kana",
+    "search": "Pesquisar kana...",
+    "character": "Caractere",
+    "romaji": "Romaji",
+    "type": "Tipo"
+  }
+}

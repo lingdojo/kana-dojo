@@ -1,0 +1,40 @@
+{
+  "title": "Experimentos",
+  "description": "Explore recursos experimentais e métodos alternativos de aprendizado",
+  "zenMode": {
+    "title": "Modo Zen",
+    "description": "Modo de foco minimalista para uma prática livre de distrações"
+  },
+  "breathing": {
+    "title": "Exercício de respiração",
+    "description": "Exercícios de respiração consciente para melhorar o foco e reduzir o estresse"
+  },
+  "ambient": {
+    "title": "Modo ambiente",
+    "description": "Pratique com plano de fundo ambiente e sons relaxantes"
+  },
+  "constellation": {
+    "title": "Constelação Kana",
+    "description": "Conecte as estrelas e forme caracteres kana"
+  },
+  "rain": {
+    "title": "Chuva de Kana",
+    "description": "Os caracteres kana caem como chuva neste jogo em estilo arcade"
+  },
+  "memory": {
+    "title": "Palácio da memória",
+    "description": "Use técnicas de memorização para lembrar dos caracteres"
+  },
+  "sound": {
+    "title": "Jardim sonoro",
+    "description": "Aprenda por meio de associações audiovisuais"
+  },
+  "typing": {
+    "title": "Digitação rápida",
+    "description": "Melhore sua velocidade de digitação de caracteres japoneses"
+  },
+  "haiku": {
+    "title": "Haiku diário",
+    "description": "Aprenda por meio da bela poesia japonesa"
+  }
+}

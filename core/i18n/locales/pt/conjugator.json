@@ -1,0 +1,421 @@
+{
+  "meta": {
+    "title": "Conjugador de Verbos em Japonês - Ferramenta Online Gratuita | KanaDojo",
+    "titleWithVerb": "Conjugação de {verb} ({romaji}) - Todas as Formas Verbais em Japonês | KanaDojo",
+    "description": "Conjugador gratuito de verbos em japonês com todas as formas de conjugação. Conjugue qualquer verbo japonês instantaneamente — Godan, Ichidan e irregulares. Obtenha forma te, forma masu, potencial, passiva, causativa e muito mais.",
+    "descriptionWithVerb": "Conjugação completa de {verb} ({romaji}). Veja todas as formas, incluindo forma te, forma masu, potencial, passiva, causativa e muito mais. Conjugador gratuito de verbos em japonês."
+  },
+  "header": {
+    "title": "Conjugador de Verbos em Japonês",
+    "subtitle": "Conjugue qualquer verbo em japonês instantaneamente. Veja todas as formas, incluindo forma te, forma masu, potencial, passiva, causativa e muito mais."
+  },
+  "input": {
+    "title": "Digite um verbo em japonês",
+    "hint": "Forma de dicionário (ex.: 食べる, 行く, する)",
+    "placeholder": "日本語の動詞を入力...",
+    "conjugateButton": "Conjugar",
+    "conjugating": "Conjugando...",
+    "clearButton": "Limpar campo de entrada",
+    "keyboardHint": "Pressione {enter} para conjugar ou {escape} para limpar"
+  },
+  "results": {
+    "loading": "Conjugando verbo...",
+    "empty": {
+      "title": "Digite um verbo para ver as conjugações",
+      "hint": "Experimente verbos como 食べる, 行く ou する"
+    },
+    "statusMessage": "Conjugação concluída para {verb}. {formCount} formas disponíveis em {categoryCount} categorias.",
+    "expandAll": "Expandir tudo",
+    "collapseAll": "Recolher tudo",
+    "copyAll": "Copiar tudo",
+    "copied": "Copiado!",
+    "copiedMessage": "Todas as formas de conjugação foram copiadas para a área de transferência.",
+    "formCount": "{count} formas de conjugação em {categories} categorias"
+  },
+  "verbInfo": {
+    "type": "Tipo",
+    "stem": "Radical",
+    "ending": "Terminação",
+    "compoundPrefix": "Verbo composto com prefixo:",
+    "conjugationRules": "Regras de conjugação"
+  },
+  "verbTypes": {
+    "godan": {
+      "label": "Godan (五段)",
+      "description": "Os verbos Godan (também chamados de verbos-u ou Grupo I) conjugam-se em cinco sons vocálicos. O kana final muda conforme a forma de conjugação.",
+      "rules": [
+        "O radical muda de acordo com a vogal da base (a, i, u, e, o)",
+        "A forma te sofre alterações sonoras conforme a terminação (って, んで, いて, etc.)",
+        "A forma negativa usa a base em -a + ない",
+        "A forma masu usa a base em -i + ます"
+      ]
+    },
+    "ichidan": {
+      "label": "Ichidan (一段)",
+      "description": "Os verbos Ichidan (também chamados de verbos-ru ou Grupo II) possuem um padrão de conjugação mais simples. A terminação る é substituída pelo sufixo adequado.",
+      "rules": [
+        "Remova る e adicione o sufixo de conjugação",
+        "Forma te: radical + て",
+        "Forma negativa: radical + ない",
+        "Forma masu: radical + ます",
+        "A forma potencial possui tanto a forma tradicional (-られる) quanto a coloquial (-れる)"
+      ]
+    },
+    "irregular": {
+      "label": "Irregular",
+      "description": "Este verbo possui padrões de conjugação irregulares que precisam ser memorizados.",
+      "rules": [
+        "Os padrões de conjugação não seguem as regras padrão"
+      ]
+    },
+    "suru": {
+      "label": "Verbo する",
+      "description": "する (fazer) é um dos dois principais verbos irregulares em japonês. Ele possui padrões de conjugação próprios.",
+      "rules": [
+        "Forma te: して",
+        "Negativa: しない",
+        "Forma masu: します",
+        "Potencial: できる (verbo distinto)",
+        "Passiva: される",
+        "Causativa: させる"
+      ]
+    },
+    "kuru": {
+      "label": "Verbo 来る",
+      "description": "来る (vir) é um dos dois principais verbos irregulares. Sua leitura alterna entre く e こ dependendo da forma.",
+      "rules": [
+        "Forma te: 来て (きて)",
+        "Negativa: 来ない (こない)",
+        "Forma masu: 来ます (きます)",
+        "Potencial: 来られる (こられる)",
+        "Passado: 来た (きた)"
+      ]
+    },
+    "aru": {
+      "label": "Verbo ある",
+      "description": "ある (existir, para objetos inanimados) possui uma forma negativa única.",
+      "rules": [
+        "Negativa: ない (e não あらない)",
+        "As demais formas seguem o padrão Godan",
+        "Forma te: あって",
+        "Passado: あった"
+      ]
+    },
+    "iku": {
+      "label": "Verbo 行く",
+      "description": "行く (ir) é majoritariamente regular, mas possui uma forma te irregular.",
+      "rules": [
+        "Forma te: 行って (e não 行いて)",
+        "Forma ta: 行った (e não 行いた)",
+        "As demais formas seguem o padrão Godan regular"
+      ]
+    },
+    "honorific": {
+      "label": "Honorífico",
+      "description": "Verbos honoríficos (くださる, なさる, いらっしゃる, おっしゃる, ござる) possuem formas masu irregulares.",
+      "rules": [
+        "A forma masu usa ます em vez de ります",
+        "Exemplo: くださる → くださいます (e não くださります)",
+        "As demais formas seguem o padrão Godan"
+      ]
+    },
+    "unknown": {
+      "label": "Desconhecido",
+      "description": "Não foi possível determinar o tipo do verbo.",
+      "rules": []
+    }
+  },
+  "categories": {
+    "basic": {
+      "name": "Formas Básicas",
+      "nameJa": "基本形"
+    },
+    "polite": {
+      "name": "Formas Polidas",
+      "nameJa": "丁寧形"
+    },
+    "negative": {
+      "name": "Formas Negativas",
+      "nameJa": "否定形"
+    },
+    "past": {
+      "name": "Formas no Passado",
+      "nameJa": "過去形"
+    },
+    "volitional": {
+      "name": "Formas Volitivas",
+      "nameJa": "意向形"
+    },
+    "potential": {
+      "name": "Formas Potenciais",
+      "nameJa": "可能形"
+    },
+    "passive": {
+      "name": "Formas Passivas",
+      "nameJa": "受身形"
+    },
+    "causative": {
+      "name": "Formas Causativas",
+      "nameJa": "使役形"
+    },
+    "causative-passive": {
+      "name": "Causativa-Passiva",
+      "nameJa": "使役受身形"
+    },
+    "imperative": {
+      "name": "Formas Imperativas",
+      "nameJa": "命令形"
+    },
+    "conditional": {
+      "name": "Formas Condicionais",
+      "nameJa": "条件形"
+    },
+    "tai-form": {
+      "name": "Formas de Desejo",
+      "nameJa": "たい形"
+    },
+    "progressive": {
+      "name": "Formas Progressivas",
+      "nameJa": "進行形"
+    },
+    "honorific": {
+      "name": "Formas Honoríficas",
+      "nameJa": "敬語"
+    }
+  },
+  "forms": {
+    "polite": "Polida",
+    "form": "forma",
+    "forms": "formas",
+    "reading": "Leitura",
+    "romaji": "Romaji",
+    "expand": "Expandir",
+    "collapse": "Recolher",
+    "copy": "Copiar",
+    "copyForm": "Copiar {form}: {kanji}"
+  },
+  "history": {
+    "title": "Verbos Recentes",
+    "empty": {
+      "title": "Nenhum histórico ainda",
+      "hint": "Seus verbos conjugados aparecerão aqui"
+    },
+    "verbCount": "{count} verbo no histórico",
+    "verbCountPlural": "{count} verbos no histórico",
+    "clearButton": "Limpar",
+    "clearDialog": {
+      "title": "Limpar histórico?",
+      "description": "Isso excluirá permanentemente todo o seu histórico de conjugações. Esta ação não pode ser desfeita.",
+      "cancel": "Cancelar",
+      "confirm": "Limpar tudo"
+    },
+    "removeEntry": "Remover {verb} do histórico",
+    "timeAgo": {
+      "now": "agora",
+      "minutes": "{count}m",
+      "hours": "{count}h",
+      "days": "{count}d"
+    }
+  },
+  "share": {
+    "button": "Compartilhar",
+    "copied": "Copiado!",
+    "error": "Falha ao copiar",
+    "title": "Conjugação de {verb} - KanaDojo",
+    "text": "Confira a conjugação de {verb} ({romaji})"
+  },
+  "errors": {
+    "emptyInput": "Por favor, digite um verbo em japonês",
+    "invalidCharacters": "Por favor, digite um verbo válido em japonês usando hiragana, katakana ou kanji",
+    "unknownVerb": "Este verbo não foi reconhecido. Verifique a grafia ou tente a forma de dicionário",
+    "ambiguousVerb": "Esta entrada pode corresponder a vários verbos. Seja mais específico",
+    "conjugationFailed": "Ocorreu um erro inesperado"
+  },
+  "accessibility": {
+    "mainRegion": "Conjugador de verbos em japonês",
+    "inputRegion": "Campo de entrada para conjugação de verbos em japonês",
+    "resultsRegion": "Resultados da conjugação",
+    "historyRegion": "Histórico de conjugações",
+    "historySidebar": "Barra lateral do histórico de conjugações",
+    "categoryToggle": "{category} ({categoryJa}), {count} forma. Clique para {action}",
+    "categoryTogglePlural": "{category} ({categoryJa}), {count} formas. Clique para {action}",
+    "categoryForms": "{count} formas de {category}",
+    "verbInfoRegion": "Informações do verbo {verb}",
+    "classificationDetails": "Detalhes da classificação verbal",
+    "rulesExplanation": "Explicação das regras de conjugação",
+    "showRules": "Mostrar regras de conjugação para verbos {verbType}",
+    "hideRules": "Ocultar regras de conjugação para verbos {verbType}",
+    "resultActions": "Ações do resultado da conjugação",
+    "keyboardShortcuts": "Atalhos de teclado: Pressione Enter no campo de entrada para conjugar. Pressione Escape para limpar o campo. Use Tab para navegar entre os elementos."
+  },
+  "seo": {
+    "title": "Entendendo a Conjugação Verbal em Japonês",
+    "intro": "A conjugação verbal em japonês é um aspecto fundamental do idioma que permite aos falantes expressar tempo, modo, polidez e diversas relações gramaticais. Diferentemente do inglês, os verbos japoneses conjugam-se segundo padrões determinados pelo seu tipo verbal, tornando essencial compreender essas classificações.",
+    "verbIntro": "O verbo {verb} ({romaji}) é classificado como {verbType}. Compreender seu padrão de conjugação ajudará você a utilizá-lo corretamente em diversos contextos.",
+    "verbTypesTitle": "Tipos de Verbos em Japonês",
+    "verbTypesGodan": {
+      "title": "Verbos Godan (五段動詞)",
+      "description": "Também chamados de verbos-u ou verbos do Grupo I. Esses verbos conjugam-se em cinco sons vocálicos (a, i, u, e, o). Exemplos incluem 書く (kaku), 読む (yomu) e 話す (hanasu)."
+    },
+    "verbTypesIchidan": {
+      "title": "Verbos Ichidan (一段動詞)",
+      "description": "Também chamados de verbos-ru ou verbos do Grupo II. Esses verbos terminam em -iru ou -eru e conjugam-se removendo o る e adicionando sufixos. Exemplos incluem 食べる (taberu) e 見る (miru)."
+    },
+    "verbTypesIrregular": {
+      "title": "Verbos Irregulares (不規則動詞)",
+      "description": "O japonês possui apenas dois verbos verdadeiramente irregulares: する (suru - fazer) e 来る (kuru - vir). Alguns verbos, como ある e 行く, apresentam irregularidades parciais."
+    },
+    "commonFormsTitle": "Formas de Conjugação Mais Comuns",
+    "commonForms": {
+      "teForm": {
+        "name": "Forma Te (て形)",
+        "description": "A forma conectiva usada para fazer pedidos, expressar ações contínuas e ligar orações. Essencial para a conversação cotidiana.",
+        "example": "食べる → 食べて (tabete)"
+      },
+      "masuForm": {
+        "name": "Forma Masu (ます形)",
+        "description": "A forma polida usada em situações formais. Geralmente é a primeira forma ensinada aos estudantes de japonês.",
+        "example": "食べる → 食べます (tabemasu)"
+      },
+      "potentialForm": {
+        "name": "Forma Potencial (可能形)",
+        "description": "Expressa capacidade ou possibilidade. Para verbos Ichidan, existem tanto a forma tradicional (-rareru) quanto a coloquial (-reru).",
+        "example": "食べる → 食べられる/食べれる (taberareru/tabereru)"
+      },
+      "passiveForm": {
+        "name": "Forma Passiva (受身形)",
+        "description": "Indica que o sujeito recebe uma ação. Em japonês, também pode expressar adversidade ou sofrimento.",
+        "example": "食べる → 食べられる (taberareru)"
+      },
+      "causativeForm": {
+        "name": "Forma Causativa (使役形)",
+        "description": "Expressa fazer ou permitir que alguém faça algo. Importante para indicar permissão ou coerção.",
+        "example": "食べる → 食べさせる (tabesaseru)"
+      }
+    },
+    "tipsTitle": "Dicas para Aprender a Conjugação Verbal em Japonês",
+    "tips": [
+      {
+        "title": "Aprenda primeiro os tipos de verbos:",
+        "content": "Antes de memorizar conjugações, entenda se um verbo é Godan, Ichidan ou irregular. Isso determina todos os padrões de conjugação."
+      },
+      {
+        "title": "Domine a forma te:",
+        "content": "A forma te é a base para muitas outras construções, incluindo o progressivo (-ている), pedidos (-てください) e verbos de dar e receber."
+      },
+      {
+        "title": "Pratique com verbos comuns:",
+        "content": "Comece com verbos usados com frequência, como する, 行く, 来る, 見る, 食べる e 書く, para desenvolver o reconhecimento de padrões."
+      },
+      {
+        "title": "Use contexto:",
+        "content": "Aprenda as conjugações dentro de frases em vez de isoladamente. Isso ajuda a compreender quando e como usar cada forma naturalmente."
+      },
+      {
+        "title": "Revise regularmente:",
+        "content": "Os padrões de conjugação tornam-se automáticos com a prática constante. Use ferramentas como este conjugador para verificar seu entendimento."
+      }
+    ],
+    "aboutTool": "O Conjugador de Verbos em Japonês do KanaDojo é uma ferramenta educacional gratuita que gera todas as formas de conjugação para qualquer verbo em japonês. Ele oferece suporte a verbos Godan, Ichidan e irregulares, incluindo verbos compostos, fornecendo pronúncia em romaji, detecção do tipo verbal e cobertura completa para a preparação do JLPT e o estudo do idioma japonês."
+  },
+  "faq": {
+    "title": "Perguntas Frequentes",
+    "expandAll": "Expandir tudo",
+    "collapseAll": "Recolher tudo",
+    "showMore": "Mostrar mais {count} perguntas",
+    "showLess": "Mostrar menos",
+    "items": [
+      {
+        "question": "O que é um conjugador de verbos em japonês?",
+        "answer": "Um conjugador de verbos em japonês é uma ferramenta que transforma verbos japoneses de sua forma de dicionário em diversas formas gramaticais, como passado, negativa, potencial, passiva e outras. Nosso conjugador gratuito lida com todos os tipos verbais, incluindo Godan (verbos-u), Ichidan (verbos-ru) e irregulares como する e 来る."
+      },
+      {
+        "question": "Como faço para conjugar verbos em japonês?",
+        "answer": "Digite qualquer verbo em japonês na forma de dicionário (a forma terminada em -u) em nosso conjugador. A ferramenta identificará automaticamente o tipo do verbo e gerará todas as formas de conjugação, incluindo forma te, forma masu, potencial, passiva, causativa, condicional e muito mais."
+      },
+      {
+        "question": "O que são verbos Godan (verbos-u)?",
+        "answer": "Os verbos Godan, também chamados de verbos-u ou verbos do Grupo 1, são verbos japoneses que conjugam-se em cinco sons vocálicos (a, i, u, e, o). Eles terminam em combinações de consoante + u como -ku, -gu, -su, -tsu, -nu, -bu, -mu, -ru ou apenas -u. Exemplos incluem 書く (kaku - escrever), 読む (yomu - ler) e 話す (hanasu - falar)."
+      },
+      {
+        "question": "O que são verbos Ichidan (verbos-ru)?",
+        "answer": "Os verbos Ichidan, também chamados de verbos-ru ou verbos do Grupo 2, são verbos japoneses terminados em -iru ou -eru. Eles conjugam-se simplesmente removendo o る final e adicionando a terminação adequada. Exemplos incluem 食べる (taberu - comer), 見る (miru - ver) e 起きる (okiru - acordar)."
+      },
+      {
+        "question": "Quais são os verbos irregulares em japonês?",
+        "answer": "O japonês possui apenas dois verbos verdadeiramente irregulares: する (suru - fazer) e 来る (kuru - vir). Além disso, ある (aru - existir) tem uma forma negativa irregular (ない em vez de あらない), e 行く (iku - ir) possui uma forma te irregular (行って em vez de 行いて). Nosso conjugador trata todas essas exceções corretamente."
+      },
+      {
+        "question": "O que é a forma te em japonês?",
+        "answer": "A forma te (て形) é uma forma verbal conectiva usada para fazer pedidos, expressar ações contínuas (te-iru), ligar orações e formar verbos compostos. Nos verbos Godan, a forma te envolve mudanças sonoras conforme a terminação do verbo. Nos verbos Ichidan, basta substituir る por て."
+      },
+      {
+        "question": "O que é a forma masu em japonês?",
+        "answer": "A forma masu (ます形) é a forma polida dos verbos japoneses usada em situações formais. Ela é formada adicionando ます ao radical do verbo. Para verbos Godan, altere o som final -u para -i e adicione ます. Para verbos Ichidan, remova る e adicione ます."
+      },
+      {
+        "question": "O que é a forma potencial em japonês?",
+        "answer": "A forma potencial expressa capacidade ou possibilidade (\"conseguir fazer\"). Para verbos Godan, altere o -u final para -eru. Para verbos Ichidan, há duas formas: a tradicional (-rareru) e a coloquial (-reru). Nosso conjugador exibe ambas as formas para verbos Ichidan."
+      },
+      {
+        "question": "O que é a forma passiva em japonês?",
+        "answer": "A forma passiva (受身形) indica que o sujeito recebe uma ação. Para verbos Godan, altere o -u final para -areru. Para verbos Ichidan, remova る e adicione られる. A voz passiva também pode expressar sofrimento ou adversidade em japonês."
+      },
+      {
+        "question": "O que é a forma causativa em japonês?",
+        "answer": "A forma causativa (使役形) expressa fazer ou permitir que alguém faça algo. Para verbos Godan, altere o -u final para -aseru. Para verbos Ichidan, remova る e adicione させる. Essa forma é essencial para expressar permissão ou coerção."
+      },
+      {
+        "question": "Este conjugador de verbos em japonês é gratuito?",
+        "answer": "Sim! Nosso conjugador de verbos em japonês é totalmente gratuito e não exige cadastro. Você pode conjugar verbos ilimitados e acessar todas as formas de conjugação sem nenhum custo."
+      },
+      {
+        "question": "Posso usar este conjugador para me preparar para o JLPT?",
+        "answer": "Com certeza! Compreender a conjugação verbal é essencial para todos os níveis do JLPT. Nosso conjugador abrange todas as formas cobradas no exame, desde a forma masu básica (N5) até formas complexas como a causativa-passiva (N3–N1). Use-o em conjunto com nossos treinamentos de Kanji e Vocabulário para uma preparação completa."
+      },
+      {
+        "question": "O que é a forma condicional em japonês?",
+        "answer": "O japonês possui várias formas condicionais: a forma ba (ば形) para condições hipotéticas, a forma tara (たら形) para eventos sequenciais ou condicionais e a forma nara (なら形) para condições tópicas. Nosso conjugador gera todas essas três formas condicionais."
+      },
+      {
+        "question": "O que é a forma volitiva em japonês?",
+        "answer": "A forma volitiva (意向形) expressa intenção ou sugestão (\"vamos fazer\" ou \"vou fazer\"). A volitiva simples termina em -ou/-you, enquanto a volitiva polida utiliza ましょう. Ela é comumente usada para fazer sugestões ou expressar determinação."
+      },
+      {
+        "question": "Como funcionam os verbos compostos em japonês?",
+        "answer": "Verbos compostos combinam um substantivo ou radical verbal com する (fazer) ou 来る (vir). Exemplos incluem 勉強する (benkyou suru - estudar) e 持ってくる (motte kuru - trazer). Nosso conjugador trata corretamente os verbos compostos, preservando o prefixo enquanto conjuga a parte する ou 来る."
+      },
+      {
+        "question": "O que é a forma tai em japonês?",
+        "answer": "A forma tai (たい形) expressa desejo ou vontade (\"querer fazer\"). Ela é formada adicionando たい ao radical do verbo. A forma tai conjuga-se como um adjetivo-i, apresentando variações como たくない (não querer), たかった (queria) e たくなかった (não queria)."
+      }
+    ]
+  },
+  "relatedFeatures": {
+    "title": "Continue Aprendendo Japonês",
+    "subtitle": "Explore mais ferramentas e recursos para aprimorar sua jornada de aprendizado.",
+    "links": {
+      "kana": {
+        "title": "Prática de Kana",
+        "description": "Domine Hiragana e Katakana com treinamento interativo"
+      },
+      "kanji": {
+        "title": "Aprendizado de Kanji",
+        "description": "Estude caracteres Kanji organizados por nível JLPT"
+      },
+      "vocabulary": {
+        "title": "Treinamento de Vocabulário",
+        "description": "Amplie seu vocabulário em japonês com palavras focadas no JLPT"
+      },
+      "translate": {
+        "title": "Tradutor de Japonês",
+        "description": "Traduza entre inglês e japonês com suporte a romaji"
+      },
+      "academy": {
+        "title": "Academia de Japonês",
+        "description": "Aulas estruturadas para um aprendizado completo de japonês"
+      }
+    },
+    "footer": "O KanaDojo oferece um conjunto completo de ferramentas para aprender japonês. Do domínio dos fundamentos com a prática de Hiragana e Katakana até a ampliação de vocabulário e compreensão de Kanji, nossa plataforma apoia estudantes em todos os níveis. Use o conjugador de verbos junto com esses recursos para um estudo completo do idioma."
+  }
+}
