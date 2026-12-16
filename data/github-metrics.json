@@ -5872,5 +5872,16 @@
       "forks": 3,
       "contributors": 0
     }
+  },
+  {
+    "collectedAt": "2026-12-16T00:00:44.810Z",
+    "stars": 3998,
+    "forks": 4161,
+    "contributors": 3911,
+    "diff": {
+      "stars": 5,
+      "forks": 8,
+      "contributors": 2
+    }
   }
 ]
