@@ -1,6 +1,12 @@
 name: Merge First-Time Community PRs
 
 on:
+  workflow_dispatch:
+    inputs:
+      pull_request_number:
+        description: Open PR number to evaluate without merging
+        required: true
+        type: number
   workflow_run:
     workflows:
       - PR Quality Check
@@ -11,7 +17,7 @@ on:
 permissions: {}
 
 concurrency:
-  group: community-auto-merge-${{ github.event.workflow_run.head_sha }}
+  group: community-auto-merge-${{ inputs.pull_request_number || github.event.workflow_run.head_sha || github.run_id }}
   cancel-in-progress: false
 
 jobs:
@@ -20,7 +26,8 @@ jobs:
     timeout-minutes: 10
     if: >-
       github.repository == 'lingdojo/kana-dojo' &&
-      github.event.workflow_run.conclusion == 'success'
+      (github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success')
     env:
       AUTOMATION_PR_TOKEN: ${{ secrets.AUTOMATION_PR_TOKEN }}
 
@@ -31,16 +38,49 @@ jobs:
         with:
           github-token: ${{ secrets.AUTOMATION_PR_TOKEN }}
           script: |
-            const run = context.payload.workflow_run;
-            const expectedHeadSha = run.head_sha;
+            const isDryRun = context.eventName === 'workflow_dispatch';
+            const run = context.payload.workflow_run || {};
+            let expectedHeadSha = run.head_sha;
 
-            if (!expectedHeadSha) {
+            if (!isDryRun && !expectedHeadSha) {
               console.log('Workflow run has no head SHA; skipping.');
               return;
             }
 
             const { data: automationUser } = await github.request('GET /user');
             const automationLogin = automationUser.login.toLowerCase();
+            let pr = null;
+            function stop(message) {
+              console.log(message);
+              if (isDryRun) {
+                core.notice(`DRY RUN BLOCKED: ${message}`);
+              }
+            }
+
+            if (isDryRun) {
+              const prNumber = Number(context.payload.inputs.pull_request_number);
+              if (!Number.isInteger(prNumber) || prNumber < 1) {
+                core.setFailed('Enter a valid pull request number.');
+                return;
+              }
+              try {
+                const { data } = await github.rest.pulls.get({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  pull_number: prNumber,
+                });
+                pr = data;
+                expectedHeadSha = data.head && data.head.sha;
+              } catch (error) {
+                core.setFailed(`Could not load PR #${prNumber}: ${error.message}`);
+                return;
+              }
+              if (!expectedHeadSha) {
+                core.setFailed(`PR #${prNumber} has no head SHA.`);
+                return;
+              }
+              console.log(`DRY RUN: evaluating PR #${prNumber} at ${expectedHeadSha}; it will not be merged.`);
+            }
 
             async function resolveOpenPr() {
               const associated = await github.paginate(
@@ -80,9 +120,11 @@ jobs:
               }) || null;
             }
 
-            const pr = await resolveOpenPr();
+            if (!isDryRun) {
+              pr = await resolveOpenPr();
+            }
             if (!pr) {
-              console.log(`No open PR found for head SHA ${expectedHeadSha}; skipping.`);
+              stop(`No open PR found for head SHA ${expectedHeadSha}; skipping.`);
               return;
             }
 
@@ -94,19 +136,19 @@ jobs:
             });
 
             if (currentPr.state !== 'open' || currentPr.draft) {
-              console.log(`PR #${prNumber} is closed or draft; skipping.`);
+              stop(`PR #${prNumber} is closed or draft; skipping.`);
               return;
             }
             if (currentPr.base.ref !== 'main') {
-              console.log(`PR #${prNumber} does not target main; skipping.`);
+              stop(`PR #${prNumber} does not target main; skipping.`);
               return;
             }
             if (!currentPr.head || currentPr.head.sha !== expectedHeadSha) {
-              console.log(`PR #${prNumber} has moved past workflow SHA ${expectedHeadSha}; skipping.`);
+              stop(`PR #${prNumber} has moved past workflow SHA ${expectedHeadSha}; skipping.`);
               return;
             }
             if (currentPr.head.ref && currentPr.head.ref.startsWith('automation/')) {
-              console.log(`PR #${prNumber} is an automation PR; skipping.`);
+              stop(`PR #${prNumber} is an automation PR; skipping.`);
               return;
             }
 
@@ -123,7 +165,7 @@ jobs:
                 file.status !== 'renamed';
             });
             if (!isCommunityContentOnly) {
-              console.log(`PR #${prNumber} is not exclusively an eligible community-content JSON contribution; skipping.`);
+              stop(`PR #${prNumber} is not exclusively an eligible community-content JSON contribution; skipping.`);
               return;
             }
 
@@ -133,7 +175,7 @@ jobs:
             );
             const issueNumbers = Array.from(new Set(closingReferences));
             if (issueNumbers.length !== 1) {
-              console.log(`PR #${prNumber} must reference exactly one issue to be auto-merged; found ${issueNumbers.length}.`);
+              stop(`PR #${prNumber} must reference exactly one issue to be auto-merged; found ${issueNumbers.length}.`);
               return;
             }
 
@@ -151,14 +193,14 @@ jobs:
             }
 
             if (relatedIssue.pull_request) {
-              console.log(`#${issueNumbers[0]} is a pull request, not an issue; skipping.`);
+              stop(`#${issueNumbers[0]} is a pull request, not an issue; skipping.`);
               return;
             }
             const issueLabels = new Set((relatedIssue.labels || []).map(function(label) {
               return typeof label === 'string' ? label : label.name;
             }));
             if (!issueLabels.has('community') || !issueLabels.has('good first issue')) {
-              console.log(`#${issueNumbers[0]} is not labeled both community and good first issue; skipping.`);
+              stop(`#${issueNumbers[0]} is not labeled both community and good first issue; skipping.`);
               return;
             }
 
@@ -178,7 +220,7 @@ jobs:
                 comment.body.includes('<!-- kanadojo:pr-welcome:first-time:v1 -->');
             });
             if (!hasFirstTimeWelcome) {
-              console.log(`PR #${prNumber} has no first-time welcome marker from @${automationUser.login}; skipping.`);
+              stop(`PR #${prNumber} has no first-time welcome marker from @${automationUser.login}; skipping.`);
               return;
             }
 
@@ -189,7 +231,7 @@ jobs:
                 comment.body.includes(passedReviewMarker);
             });
             if (!hasPassedReview) {
-              console.log(`PR #${prNumber} has no passing community review for SHA ${expectedHeadSha}; skipping.`);
+              stop(`PR #${prNumber} has no passing community review for SHA ${expectedHeadSha}; skipping.`);
               return;
             }
 
@@ -208,7 +250,7 @@ jobs:
                 checkRun.head_sha === expectedHeadSha;
             });
             if (!latestQualityRun || latestQualityRun.conclusion !== 'success') {
-              console.log(`PR #${prNumber} has no successful PR Quality Check for SHA ${expectedHeadSha}; skipping.`);
+              stop(`PR #${prNumber} has no successful PR Quality Check for SHA ${expectedHeadSha}; skipping.`);
               return;
             }
 
@@ -223,7 +265,7 @@ jobs:
                 mergeCandidate.draft ||
                 !mergeCandidate.head ||
                 mergeCandidate.head.sha !== expectedHeadSha) {
-              console.log(`PR #${prNumber} changed state or head SHA during evaluation; skipping.`);
+              stop(`PR #${prNumber} changed state or head SHA during evaluation; skipping.`);
               return;
             }
 
@@ -236,14 +278,19 @@ jobs:
                 pull_number: prNumber,
               });
               if (refreshedPr.head.sha !== expectedHeadSha || refreshedPr.state !== 'open') {
-                console.log(`PR #${prNumber} changed while GitHub calculated mergeability; skipping.`);
+                stop(`PR #${prNumber} changed while GitHub calculated mergeability; skipping.`);
                 return;
               }
               mergeable = refreshedPr.mergeable;
             }
 
             if (mergeable !== true) {
-              console.log(`PR #${prNumber} is conflicted or mergeability is unknown; leaving it for manual handling.`);
+              stop(`PR #${prNumber} is conflicted or mergeability is unknown; leaving it for manual handling.`);
+              return;
+            }
+
+            if (isDryRun) {
+              core.notice(`DRY RUN PASSED: PR #${prNumber} satisfies all auto-merge gates at ${expectedHeadSha}. No merge was attempted.`);
               return;
             }
 
