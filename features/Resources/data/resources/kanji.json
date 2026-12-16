@@ -175,6 +175,21 @@
       "rating": 4.5,
       "featured": false,
       "notes": "Clean interface with helpful animations."
+    },
+    {
+      "id": "karasu-no-kanji",
+      "name": "Karasu no Kanji",
+      "description": "Free browser-based kanji dictionary and practice tools with meanings and examples in Brazilian Portuguese.",
+      "descriptionLong": "Karasu no Kanji is a free browser-based kanji learning resource with kanji reference and practice tools, including meanings and examples in Brazilian Portuguese.",
+      "category": "kanji",
+      "subcategory": "kanji-reference",
+      "tags": ["kanji", "dictionary", "reference", "practice", "portuguese", "free"],
+      "difficulty": "all-levels",
+      "priceType": "free",
+      "platforms": ["web"],
+      "url": "https://karasu-no-kanji.web.app/",
+      "featured": false,
+      "notes": "Includes JLPT N5 kanji and on'yomi and kun'yomi reference."
     }
   ]
 }
