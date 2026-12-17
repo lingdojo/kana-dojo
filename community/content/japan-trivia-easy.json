@@ -470,6 +470,28 @@
       "Tonkatsu",
       "Oden"
     ],
+    "correctIndex": 3
+  },
+  {
+    "question": "What is the name of the traditional Japanese summer festival featuring fireworks? (Community variation 8)",
+    "difficulty": "easy",
+    "answers": [
+    "Seijin Shiki",
+    "Hanabi Taikai",
+    "Setsubun",
+    "Obon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which Japanese dish is made of raw fish over rice? (Community variation 34)",
+    "difficulty": "easy",
+    "answers": [
+      "Sushi",
+      "Tempura",
+      "Tonkatsu",
+      "Okonomiyaki"
+    ],
     "correctIndex": 0
   }
 ]
