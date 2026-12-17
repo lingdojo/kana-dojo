@@ -33,4 +33,24 @@ describe('useSessionHistory', () => {
     await act(() => result.current.reload());
     expect(getAllSessions).toHaveBeenCalledTimes(2);
   });
+
+  it('ignores a stale response that resolves after a newer reload', async () => {
+    let resolveFirst!: (value: never) => void;
+    vi.mocked(getAllSessions)
+      .mockImplementationOnce(
+        () =>
+          new Promise(resolve => {
+            resolveFirst = resolve as never;
+          }) as never,
+      )
+      .mockResolvedValueOnce([{ id: 'new' }] as never);
+    const { result } = renderHook(() => useSessionHistory());
+    await act(async () => {
+      await result.current.reload();
+    });
+    await act(async () => {
+      resolveFirst([{ id: 'old' }] as never);
+    });
+    expect(result.current.sessions.map(s => s.id)).toEqual(['new']);
+  });
 });

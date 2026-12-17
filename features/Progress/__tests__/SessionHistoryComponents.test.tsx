@@ -40,11 +40,23 @@ describe('SessionCard', () => {
       </Accordion>,
     );
     expect(screen.getByText('Kanji')).toBeTruthy();
+    expect(screen.getByText('Completed')).toBeTruthy();
     expect(screen.getByText('75%')).toBeTruthy();
     expect(screen.getByText('3m 12s')).toBeTruthy();
     expect(screen.queryByText(/no attempts/i)).toBeNull(); // collapsed
     fireEvent.click(screen.getByRole('button'));
     expect(await screen.findByText(/no attempts/i)).toBeTruthy();
+  });
+
+  it('labels a quit as Quit', () => {
+    render(
+      <Accordion type='multiple'>
+        <SessionCard
+          session={{ ...session, endedReason: 'manual_quit' } as SessionRecord}
+        />
+      </Accordion>,
+    );
+    expect(screen.getByText('Quit')).toBeTruthy();
   });
 });
 

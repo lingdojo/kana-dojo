@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   getAllSessions,
   type SessionRecord,
@@ -18,28 +18,47 @@ export interface UseSessionHistoryResult {
  *
  * Runs after mount only (never during SSR) and keeps the error message so
  * the page can offer a retry instead of pretending the history is empty.
+ * Overlapping loads (e.g. retry clicked twice) resolve by request order:
+ * only the newest request may write state.
  */
 export function useSessionHistory(): UseSessionHistoryResult {
   const [sessions, setSessions] = useState<SessionRecord[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const requestRef = useRef(0);
 
-  const load = useCallback(async () => {
-    setIsLoading(true);
-    setError(null);
+  const fetchInto = useCallback(async (request: number) => {
     try {
       const loaded = await getAllSessions();
-      setSessions(loaded);
+      if (request === requestRef.current) {
+        setSessions(loaded);
+        setError(null);
+      }
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Failed to load session history');
+      if (request === requestRef.current) {
+        setError(
+          err instanceof Error ? err.message : 'Failed to load session history',
+        );
+      }
     } finally {
-      setIsLoading(false);
+      if (request === requestRef.current) setIsLoading(false);
     }
   }, []);
 
   useEffect(() => {
-    void load();
-  }, [load]);
+    const request = ++requestRef.current;
+    void fetchInto(request);
+    return () => {
+      requestRef.current += 1;
+    };
+  }, [fetchInto]);
 
-  return { sessions, isLoading, error, reload: load };
+  const reload = useCallback(async () => {
+    const request = ++requestRef.current;
+    setIsLoading(true);
+    setError(null);
+    await fetchInto(request);
+  }, [fetchInto]);
+
+  return { sessions, isLoading, error, reload };
 }

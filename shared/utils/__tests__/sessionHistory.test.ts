@@ -36,4 +36,24 @@ describe('getAllSessions', () => {
     } as never);
     expect(await getAllSessions()).toEqual([]);
   });
+
+  it('drops ids that only exist on the prototype chain', async () => {
+    vi.mocked(localforage.getItem).mockResolvedValue({
+      version: 1,
+      sessionOrder: ['toString', 'constructor', 'a'],
+      sessionsById: { a: record('a') },
+    } as never);
+    const sessions = await getAllSessions();
+    expect(sessions.map(s => s.id)).toEqual(['a']);
+  });
+
+  it('drops own-property values that are not session objects', async () => {
+    vi.mocked(localforage.getItem).mockResolvedValue({
+      version: 1,
+      sessionOrder: ['weird', 'a'],
+      sessionsById: { weird: 42, a: record('a') },
+    } as never);
+    const sessions = await getAllSessions();
+    expect(sessions.map(s => s.id)).toEqual(['a']);
+  });
 });

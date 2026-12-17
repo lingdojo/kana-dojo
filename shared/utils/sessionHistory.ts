@@ -213,7 +213,11 @@ export async function getAllSessions(): Promise<SessionRecord[]> {
   if (!store || store.version !== 1) return [];
   if (!Array.isArray(store.sessionOrder) || !store.sessionsById) return [];
   return store.sessionOrder
+    .filter(id => typeof id === 'string' && Object.hasOwn(store.sessionsById, id))
     .map(id => store.sessionsById[id])
-    .filter((session): session is SessionRecord => Boolean(session));
+    .filter(
+      (session): session is SessionRecord =>
+        typeof session === 'object' && session !== null,
+    );
 }
 

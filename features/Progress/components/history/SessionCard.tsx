@@ -15,6 +15,14 @@ const DOJO_LABEL: Record<SessionRecord['dojoType'], string> = {
   vocabulary: 'Vocabulary',
 };
 
+const ENDED_REASON_LABEL: Record<SessionRecord['endedReason'], string> = {
+  completed: 'Completed',
+  failed: 'Failed',
+  manual_quit: 'Quit',
+  navigation_exit: 'Navigation exit',
+  unload_exit: 'Unload',
+};
+
 /**
  * One collapsible row in the session history list. The attempt detail is
  * unmounted while collapsed, which keeps very large histories cheap.
@@ -31,6 +39,9 @@ export default function SessionCard({ session }: { session: SessionRecord }) {
           </span>
           <span className='capitalize text-(--secondary-color)'>
             {session.gameMode}
+          </span>
+          <span className='text-(--secondary-color)'>
+            {ENDED_REASON_LABEL[session.endedReason]}
           </span>
           <span className='text-(--secondary-color)'>
             {ended.toLocaleDateString()}{' '}
