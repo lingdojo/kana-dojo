@@ -907,7 +907,9 @@
     "mainColor": "oklch(78.0% 0.160 45.0 / 1)",
     "secondaryColor": "oklch(85.0% 0.120 85.0 / 1)",
     "issued": false,
-    "completed": false
+    "completed": false,
+    "completedBy": "aothoi",
+    "completedPR": 35652
   },
   {
     "id": "autumn-temple",
