@@ -39,7 +39,7 @@ export default function DonationModal({
                 <Heart className='size-6 fill-current' />
               </span>
               <DialogPrimitive.Title className='text-xl font-semibold text-(--main-color) sm:text-2xl'>
-                A small favor, if you can
+                Help Keep KanaDojo Free
               </DialogPrimitive.Title>
             </div>
             <button
@@ -55,33 +55,23 @@ export default function DonationModal({
             <div className='min-h-0 flex-1 overflow-y-auto px-4 py-3 sm:px-6 sm:py-5'>
               <div className='space-y-4 text-(--secondary-color)'>
                 <p className='text-base leading-7'>
-                  Thank you for spending your time with KanaDojo. We are honored
-                  to be a part of your Japanese learning journey.
+                  Thank you for learning with KanaDojo. We’re glad to be part
+                  of your Japanese-learning journey.
                 </p>
                 <p className='text-base leading-7'>
-                  If KanaDojo has been helpful to you, we would be incredibly
-                  grateful if you ever considered supporting it with a donation.
-                  {/*
-                  We completely understand that not everyone can, and we thank
-                  you sincerely just for considering it.
- */}
+                  Keeping KanaDojo available comes with ongoing server costs.
+                  We’re asking for support to help cover those costs so we can
+                  continue offering the app completely free to everyone.
                 </p>
                 <p className='text-base leading-7'>
-                  From day one, we have cared deeply about keeping this a fully
-                  free, accessible and open-source learning resource for everyone —
-                  and we are wholeheartedly committed to keeping it that way
-                  forever.
-                  {/*
-                  Thank
-                  you for your kindness, your understanding, and for helping us
-                  keep KanaDojo welcoming and accessible for everyone who relies
-                  on it.
- */}
+                  If KanaDojo has been useful to you and you’re able to
+                  contribute, any amount helps keep it online. There’s no
+                  obligation—using the app and sharing it with other learners is
+                  support too.
                 </p>
                 <p className='text-base leading-7'>
-                  We appreciate you more than we can properly express, and thank
-                  you again for being part of this project and for any support
-                  you can offer.
+                  Thank you for being part of the KanaDojo community and helping
+                  us keep learning accessible.
                 </p>
               </div>
             </div>
@@ -122,6 +112,7 @@ export default function DonationModal({
                     </svg>
                   </a>
                 </ActionButton>
+                {/*
                 <button
                   type='button'
                   onClick={handleClose}
@@ -129,6 +120,7 @@ export default function DonationModal({
                 >
                   Maybe later
                 </button>
+                */}
               </div>
             </div>
           </div>
