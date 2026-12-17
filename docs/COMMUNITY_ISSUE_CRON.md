@@ -118,3 +118,19 @@ The GitHub Actions workflow has `concurrency.cancel-in-progress: false`, so
 if a previous run is still queued when the next cron fires, it will not be
 cancelled — it will queue behind the in-progress run. This prevents issues
 from being skipped due to cancellation.
+
+## Backlog state persistence mode
+
+The workflow persists updates under `community/backlog/` as an automated PR
+and merges that PR by default. PRs are created with `AUTOMATION_PR_TOKEN`, so
+the PR author is the account associated with that token.
+
+To switch back to direct commits, add the repository Actions variable
+`COMMUNITY_BACKLOG_STATE_USE_PR` with the value `false`:
+
+1. Open **Settings → Secrets and variables → Actions → Variables**.
+2. Add or update `COMMUNITY_BACKLOG_STATE_USE_PR` to `false`.
+
+Set it to `true` (or remove it) to use PR-based persistence again. The Vercel
+cron dispatch does not need to change; the workflow reads this variable when
+each run starts.
