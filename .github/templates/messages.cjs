@@ -45,8 +45,8 @@ module.exports = {
   // =============================================================================
   config: {
     // Stale issue timing (in milliseconds)
-    staleWarningAfterMs: 3 * 24 * 60 * 60 * 1000, // 3 days
-    staleCloseAfterMs: 7 * 24 * 60 * 60 * 1000, // 7 days
+    staleWarningAfterMs: 2 * 24 * 60 * 60 * 1000, // 2 days
+    staleCloseAfterMs: 3 * 24 * 60 * 60 * 1000, // 3 days
   },
 
   // =============================================================================
