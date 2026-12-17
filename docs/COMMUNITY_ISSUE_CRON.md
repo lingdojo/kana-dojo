@@ -134,3 +134,16 @@ To switch back to direct commits, add the repository Actions variable
 Set it to `true` (or remove it) to use PR-based persistence again. The Vercel
 cron dispatch does not need to change; the workflow reads this variable when
 each run starts.
+
+### Safely test state persistence
+
+To exercise the configured persistence path without creating a community
+issue, manually run **Create Community Contribution Issue** with:
+
+- `dry_run`: `true`
+- `persist_state_test`: `true`
+
+This updates only `automation-state.json`'s `lastRun` timestamp, then uses the
+selected persistence mode. In PR mode it creates and auto-merges a PR; in
+direct mode it commits the state update directly. Issue totals, selected type,
+and backlog files are not changed.

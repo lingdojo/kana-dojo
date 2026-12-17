@@ -13,6 +13,10 @@ on:
         description: 'Do not create an issue; only log selection'
         required: false
         type: boolean
+      persist_state_test:
+        description: 'With dry_run=true, persist only lastRun to test PR/direct state persistence'
+        required: false
+        type: boolean
       scheduler_run_id:
         description: 'Internal random-scheduler run identifier'
         required: false
@@ -103,6 +107,7 @@ jobs:
 
             const forceType = (context.payload.inputs && context.payload.inputs.force_type) ? String(context.payload.inputs.force_type).trim() : '';
             const dryRun = !!(context.payload.inputs && (context.payload.inputs.dry_run === true || context.payload.inputs.dry_run === 'true'));
+            const persistStateTest = !!(context.payload.inputs && (context.payload.inputs.persist_state_test === true || context.payload.inputs.persist_state_test === 'true'));
 
             function pickEmoji() {
               return emojiBank[Math.floor(Math.random() * emojiBank.length)];
@@ -197,6 +202,23 @@ jobs:
             const wallpaperUrlsSourcePath = 'community/content/community-wallpaper-urls.json';
 
             let state = JSON.parse(fs.readFileSync(statePath, 'utf8'));
+            if (persistStateTest) {
+              if (!dryRun) {
+                core.setFailed('persist_state_test requires dry_run=true; no issue will be created.');
+                return;
+              }
+
+              state.lastRun = new Date().toISOString();
+              fs.writeFileSync(statePath, JSON.stringify(state, null, 2));
+              core.setOutput('issue_created', 'false');
+              core.setOutput('reason', 'state_persistence_test');
+              core.setOutput('should_commit', 'true');
+              core.setOutput('consecutive_no_issue_runs', String(state.consecutiveNoIssueRuns || 0));
+              core.setOutput('notify_discord', 'false');
+              console.log('State persistence test: only automation-state.json.lastRun was updated; no issue was created.');
+              return;
+            }
+
             const themes = JSON.parse(fs.readFileSync(themeBacklogPath, 'utf8'));
             const facts = JSON.parse(fs.readFileSync(factsBacklogPath, 'utf8'));
             const proverbs = JSON.parse(fs.readFileSync(proverbsBacklogPath, 'utf8'));
