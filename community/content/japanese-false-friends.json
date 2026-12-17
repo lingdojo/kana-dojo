@@ -474,21 +474,9 @@
     "example": "彼はチームのナンバー1だ。"
   },
   {
-    "termA": "ペットボトル (petto botoru)",
-    "termB": "PET bottle",
-    "explanation": "Common term for plastic drink bottle. (Set 5)",
-    "example": "ペットボトルは分別して捨てる。"
-  },
-  {
-    "termA": "マンション (manshon)",
-    "termB": "mansion (English)",
-    "explanation": "マンション means apartment building in Japanese. (Set 5)",
-    "example": "駅前のマンションに住んでいます。"
-  },
-  {
-    "termA": "ナンバー (nanbaa)",
-    "termB": "number (English)",
-    "explanation": "Can mean ranking position in Japanese usage. (Set 3)",
-    "example": "彼はチームのナンバー1だ。"
-  }
+  "termA": "ペットボトル (petto botoru)",
+  "termB": "PET bottle",
+  "explanation": "Common term for plastic drink bottle. (Set 5)",
+  "example": "ペットボトルは分別して捨てる。"
+}
 ]
