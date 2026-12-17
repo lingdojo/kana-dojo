@@ -25,6 +25,7 @@ export type {
 // Components (page-level)
 export { default as ProgressTabs } from './components/ProgressTabs';
 export { default as SimpleProgress } from './components/SimpleProgress';
+export { SessionHistoryProgress } from './components/history';
 
 // Stats Components (new revamped stats page)
 export {
@@ -61,6 +62,8 @@ export {
   getTopMasteredCharacters,
 } from './hooks/useStatsAggregator';
 export type { StatsAggregatorState } from './hooks/useStatsAggregator';
+export { useSessionHistory } from './hooks/useSessionHistory';
+export type { UseSessionHistoryResult } from './hooks/useSessionHistory';
 
 // Types
 export type {
