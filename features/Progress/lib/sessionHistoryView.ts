@@ -1,4 +1,4 @@
-import type { DojoType } from '@/shared/utils/sessionHistory';
+import type { AttemptEvent, DojoType } from '@/shared/utils/sessionHistory';
 
 /**
  * View-model helpers for the session history page.
@@ -63,4 +63,41 @@ export function formatPercent(fraction: number): string {
 export function accuracyPercent(correct: number, wrong: number): number {
   const total = correct + wrong;
   return total === 0 ? 0 : Math.round((correct / total) * 100);
+}
+
+export interface QuestionGroup {
+  questionId: string;
+  prompt: string;
+  expectedAnswers: string[];
+  correct: number;
+  wrong: number;
+  attempts: AttemptEvent[];
+}
+
+/**
+ * Group a session's attempts by question, in first-seen order.
+ * Prompt and expected answers come from the question's first attempt.
+ */
+export function groupAttemptsByQuestion(
+  attempts: AttemptEvent[],
+): QuestionGroup[] {
+  const groups = new Map<string, QuestionGroup>();
+  for (const attempt of attempts) {
+    let group = groups.get(attempt.questionId);
+    if (!group) {
+      group = {
+        questionId: attempt.questionId,
+        prompt: attempt.questionPrompt,
+        expectedAnswers: attempt.expectedAnswers,
+        correct: 0,
+        wrong: 0,
+        attempts: [],
+      };
+      groups.set(attempt.questionId, group);
+    }
+    if (attempt.isCorrect) group.correct += 1;
+    else group.wrong += 1;
+    group.attempts.push(attempt);
+  }
+  return [...groups.values()];
 }

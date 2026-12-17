@@ -5,7 +5,9 @@ import {
   formatDuration,
   formatPercent,
   accuracyPercent,
+  groupAttemptsByQuestion,
 } from '../lib/sessionHistoryView';
+import type { AttemptEvent } from '@/shared/utils/sessionHistory';
 
 const NOW = new Date(2026, 5, 15, 12, 0, 0).getTime();
 const DAY = 24 * 60 * 60 * 1000;
@@ -122,5 +124,45 @@ describe('formatting', () => {
     expect(accuracyPercent(0, 0)).toBe(0);
     expect(accuracyPercent(3, 0)).toBe(100);
     expect(accuracyPercent(1, 2)).toBe(33);
+  });
+});
+
+const mkAttempt = (o: Partial<AttemptEvent>): AttemptEvent => ({
+  idx: 0,
+  ts: 0,
+  questionId: 'q1',
+  questionPrompt: 'あ',
+  expectedAnswers: ['a'],
+  userAnswer: 'a',
+  inputKind: 'pick',
+  isCorrect: true,
+  ...o,
+});
+
+describe('groupAttemptsByQuestion', () => {
+  it('preserves first-seen order and conserves totals', () => {
+    fc.assert(
+      fc.property(
+        fc.array(
+          fc.record({
+            questionId: fc.constantFrom('q1', 'q2', 'q3'),
+            isCorrect: fc.boolean(),
+          }),
+        ),
+        raw => {
+          const attempts = raw.map((r, i) => mkAttempt({ ...r, idx: i }));
+          const groups = groupAttemptsByQuestion(attempts);
+          const totalCorrect = groups.reduce((n, g) => n + g.correct, 0);
+          const totalWrong = groups.reduce((n, g) => n + g.wrong, 0);
+          expect(totalCorrect + totalWrong).toBe(attempts.length);
+          const firstSeen = [...new Set(raw.map(r => r.questionId))];
+          expect(groups.map(g => g.questionId)).toEqual(firstSeen);
+        },
+      ),
+    );
+  });
+
+  it('returns [] for no attempts', () => {
+    expect(groupAttemptsByQuestion([])).toEqual([]);
   });
 });
