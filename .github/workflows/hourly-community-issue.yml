@@ -13,6 +13,14 @@ on:
         description: 'Do not create an issue; only log selection'
         required: false
         type: boolean
+      persist_state_test:
+        description: 'With dry_run=true, persist only lastRun to test PR/direct state persistence'
+        required: false
+        type: boolean
+      scheduler_run_id:
+        description: 'Internal random-scheduler run identifier'
+        required: false
+        type: string
 
 permissions:
   actions: read
@@ -73,6 +81,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     if: github.repository == 'lingdojo/kana-dojo' && needs.backup-guard.outputs.should_run == 'true'
+    env:
+      # PR mode is the default. Set the repository Actions variable
+      # COMMUNITY_BACKLOG_STATE_USE_PR to "false" to use direct pushes instead.
+      COMMUNITY_BACKLOG_STATE_USE_PR: ${{ vars.COMMUNITY_BACKLOG_STATE_USE_PR || 'true' }}
 
     steps:
       - name: Checkout repository
@@ -95,6 +107,7 @@ jobs:
 
             const forceType = (context.payload.inputs && context.payload.inputs.force_type) ? String(context.payload.inputs.force_type).trim() : '';
             const dryRun = !!(context.payload.inputs && (context.payload.inputs.dry_run === true || context.payload.inputs.dry_run === 'true'));
+            const persistStateTest = !!(context.payload.inputs && (context.payload.inputs.persist_state_test === true || context.payload.inputs.persist_state_test === 'true'));
 
             function pickEmoji() {
               return emojiBank[Math.floor(Math.random() * emojiBank.length)];
@@ -189,6 +202,23 @@ jobs:
             const wallpaperUrlsSourcePath = 'community/content/community-wallpaper-urls.json';
 
             let state = JSON.parse(fs.readFileSync(statePath, 'utf8'));
+            if (persistStateTest) {
+              if (!dryRun) {
+                core.setFailed('persist_state_test requires dry_run=true; no issue will be created.');
+                return;
+              }
+
+              state.lastRun = new Date().toISOString();
+              fs.writeFileSync(statePath, JSON.stringify(state, null, 2));
+              core.setOutput('issue_created', 'false');
+              core.setOutput('reason', 'state_persistence_test');
+              core.setOutput('should_commit', 'true');
+              core.setOutput('consecutive_no_issue_runs', String(state.consecutiveNoIssueRuns || 0));
+              core.setOutput('notify_discord', 'false');
+              console.log('State persistence test: only automation-state.json.lastRun was updated; no issue was created.');
+              return;
+            }
+
             const themes = JSON.parse(fs.readFileSync(themeBacklogPath, 'utf8'));
             const facts = JSON.parse(fs.readFileSync(factsBacklogPath, 'utf8'));
             const proverbs = JSON.parse(fs.readFileSync(proverbsBacklogPath, 'utf8'));
@@ -1316,14 +1346,139 @@ jobs:
               console.log(`Welcome comment failed: ${e.message}`);
             }
 
+      - name: Open PR for backlog updates
+        id: create-backlog-pr
+        if: steps.create-issue.outputs.should_commit == 'true' && env.COMMUNITY_BACKLOG_STATE_USE_PR == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.AUTOMATION_PR_TOKEN }}
+          add-paths: community/backlog/
+          commit-message: 'chore(automation): update community backlog state'
+          branch: automation/community-backlog-state
+          title: 'chore(automation): update community backlog state'
+          body: |
+            Automated update to community backlog state.
+
+            Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          base: main
+          delete-branch: true
+
+      - name: Merge backlog state PR
+        id: merge-backlog-pr
+        if: steps.create-issue.outputs.should_commit == 'true' && env.COMMUNITY_BACKLOG_STATE_USE_PR == 'true'
+        uses: actions/github-script@v7
+        env:
+          PR_NUMBER: ${{ steps.create-backlog-pr.outputs.pull-request-number }}
+          ISSUE_CREATED: ${{ steps.create-issue.outputs.issue_created }}
+        with:
+          github-token: ${{ secrets.AUTOMATION_PR_TOKEN }}
+          script: |
+            const prNumber = Number(process.env.PR_NUMBER);
+
+            if (!prNumber) {
+              if (process.env.ISSUE_CREATED === 'true') {
+                core.setFailed('An issue was created but no backlog-state PR was produced.');
+                return;
+              }
+              console.log('No backlog diff produced a PR; nothing needs merging.');
+              core.setOutput('state_persisted', 'true');
+              return;
+            }
+
+            const branchName = 'automation/community-backlog-state';
+            const { data: automationUser } = await github.request('GET /user');
+            const { data: pr } = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+            });
+
+            if (pr.state === 'closed' && pr.merged) {
+              console.log(`Backlog-state PR #${prNumber} was already merged.`);
+              core.setOutput('state_persisted', 'true');
+              return;
+            }
+            if (pr.state !== 'open' ||
+                pr.base.ref !== 'main' ||
+                !pr.head ||
+                pr.head.ref !== branchName ||
+                !pr.head.repo ||
+                pr.head.repo.full_name.toLowerCase() !== context.payload.repository.full_name.toLowerCase() ||
+                pr.user.login.toLowerCase() !== automationUser.login.toLowerCase()) {
+              core.setFailed(`PR #${prNumber} did not match the expected automation backlog PR; refusing to merge.`);
+              return;
+            }
+
+            const files = await github.paginate(github.rest.pulls.listFiles, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+              per_page: 100,
+            });
+            if (files.length === 0 || files.some(function(file) {
+              return !file.filename.startsWith('community/backlog/');
+            })) {
+              core.setFailed(`PR #${prNumber} contains changes outside community/backlog/; refusing to merge.`);
+              return;
+            }
+
+            let mergeable = pr.mergeable;
+            for (let attempt = 0; mergeable === null && attempt < 8; attempt += 1) {
+              await new Promise(function(resolve) { setTimeout(resolve, 2000); });
+              const { data: refreshedPr } = await github.rest.pulls.get({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: prNumber,
+              });
+              if (refreshedPr.state !== 'open' ||
+                  !refreshedPr.head ||
+                  refreshedPr.head.sha !== pr.head.sha) {
+                core.setFailed(`PR #${prNumber} changed while GitHub calculated mergeability.`);
+                return;
+              }
+              mergeable = refreshedPr.mergeable;
+            }
+
+            if (mergeable !== true) {
+              core.setFailed(`Backlog-state PR #${prNumber} is conflicted or mergeability is unknown; leaving it open.`);
+              return;
+            }
+
+            const { data: mergeResult } = await github.rest.pulls.merge({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+              sha: pr.head.sha,
+              merge_method: 'squash',
+            });
+            if (!mergeResult.merged) {
+              core.setFailed(`GitHub did not merge backlog-state PR #${prNumber}: ${mergeResult.message || 'unknown reason'}`);
+              return;
+            }
+
+            try {
+              await github.rest.git.deleteRef({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                ref: `heads/${branchName}`,
+              });
+            } catch (error) {
+              console.log(`Could not delete merged state branch: ${error.message}`);
+            }
+
+            console.log(`Merged backlog-state PR #${prNumber}.`);
+            core.setOutput('state_persisted', 'true');
+
       - name: Commit backlog updates directly to main
-        if: steps.create-issue.outputs.should_commit == 'true'
+        id: persist-backlog-direct
+        if: steps.create-issue.outputs.should_commit == 'true' && env.COMMUNITY_BACKLOG_STATE_USE_PR != 'true'
         run: |
           git config user.name "てんとう虫"
           git config user.email "reservecrate@gmail.com"
           git add community/backlog/
           if git diff --cached --quiet; then
             echo "No backlog changes to commit"
+            echo "state_persisted=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           commit_msg="chore(automation): update community issue state"
@@ -1333,6 +1488,7 @@ jobs:
             git commit -m "$commit_msg"
             if git pull --rebase origin main && git push origin HEAD:main; then
               echo "Backlog push succeeded on attempt $attempt"
+              echo "state_persisted=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "Backlog push attempt $attempt failed; retrying..."
@@ -1342,12 +1498,57 @@ jobs:
             git add community/backlog/
             if git diff --cached --quiet; then
               echo "No backlog changes remain after sync"
+              echo "state_persisted=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             attempt=$((attempt + 1))
           done
           echo "Failed to push backlog updates after $max_attempts attempts"
           exit 1
+
+      - name: Report random scheduler outcome
+        if: always() && inputs.scheduler_run_id != '' && vars.COMMUNITY_ISSUE_SCHEDULER_CALLBACK_URL != ''
+        continue-on-error: true
+        env:
+          SCHEDULER_RUN_ID: ${{ inputs.scheduler_run_id }}
+          SCHEDULER_CALLBACK_URL: ${{ vars.COMMUNITY_ISSUE_SCHEDULER_CALLBACK_URL }}
+          SCHEDULER_CALLBACK_SECRET: ${{ secrets.COMMUNITY_ISSUE_SCHEDULER_CALLBACK_SECRET }}
+          ISSUE_CREATED: ${{ steps.create-issue.outputs.issue_created }}
+          ISSUE_REASON: ${{ steps.create-issue.outputs.reason }}
+          SHOULD_COMMIT: ${{ steps.create-issue.outputs.should_commit }}
+          PERSIST_MODE_IS_PR: ${{ env.COMMUNITY_BACKLOG_STATE_USE_PR == 'true' }}
+          PR_PERSISTED: ${{ steps.merge-backlog-pr.outputs.state_persisted }}
+          DIRECT_PERSISTED: ${{ steps.persist-backlog-direct.outputs.state_persisted }}
+        run: |
+          if [ -z "$SCHEDULER_CALLBACK_SECRET" ]; then
+            echo "Scheduler callback secret is not configured; the scheduler lease will expire and retry."
+            exit 0
+          fi
+
+          outcome=failed
+          if [ "$SHOULD_COMMIT" = "true" ] || [ "$ISSUE_CREATED" = "true" ]; then
+            if [ "$PERSIST_MODE_IS_PR" = "true" ]; then
+              persisted="$PR_PERSISTED"
+            else
+              persisted="$DIRECT_PERSISTED"
+            fi
+            if [ "$persisted" = "true" ]; then
+              if [ "$ISSUE_CREATED" = "true" ]; then
+                outcome=created
+              else
+                outcome=no_issue
+              fi
+            fi
+          elif [ "$ISSUE_REASON" = "no_available_items" ]; then
+            outcome=no_issue
+          fi
+
+          curl --fail-with-body --silent --show-error \
+            --max-time 10 \
+            -X POST "$SCHEDULER_CALLBACK_URL" \
+            -H "Authorization: Bearer $SCHEDULER_CALLBACK_SECRET" \
+            -H "Content-Type: application/json" \
+            --data "{\"runId\":\"$SCHEDULER_RUN_ID\",\"outcome\":\"$outcome\"}"
 
       - name: Notify Discord if no issues are being created
         if: steps.create-issue.outputs.notify_discord == 'true'
