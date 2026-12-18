@@ -494,4 +494,16 @@
     ],
     "correctIndex": 0
   }
+,
+{
+    "question": "Which season is associated with red maple leaves (momiji) in Japan? (Community variation 49)",
+    "difficulty": "easy",
+    "answers": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "correctIndex": 2
+  }
 ]
