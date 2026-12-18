@@ -91,6 +91,24 @@
       "notes": "Excellent for improving pronunciation through shadowing."
     },
     {
+      "id": "shadowsub",
+      "name": "ShadowSub",
+      "nameJa": "ShadowSub",
+      "description": "Shadowing and dictation on any Japanese YouTube video or podcast.",
+      "descriptionLong": "ShadowSub turns a Japanese YouTube video, podcast or your own audio file into line-by-line practice. Each line plays, then pauses so you can repeat it (shadowing) or type it (dictation), with furigana to help you read the kanji. Dual subtitles, tap a word to see what it means, and export lines to Anki. Runs in the browser, no sign-up.",
+      "category": "listening",
+      "subcategory": "shadowing",
+      "tags": ["shadowing", "dictation", "YouTube", "podcasts", "furigana"],
+      "difficulty": "all-levels",
+      "priceType": "freemium",
+      "priceDetails": "Free in the browser. Optional paid plan.",
+      "platforms": ["web", "browser-extension"],
+      "url": "https://shadowsub.com/shadowing/japanese",
+      "rating": 4.2,
+      "featured": false,
+      "notes": "Good for shadowing native content you already watch."
+    },
+    {
       "id": "jlpt-listening-practice",
       "name": "JLPT Listening Practice",
       "nameJa": "JLPT聴解練習",
