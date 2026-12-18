@@ -241,5 +241,14 @@
     "season": "Autumn",
     "kigo": "Harvest moon (meigetsu)",
     "notes": "Captures innocent longing through a domestic scene."
+  },
+  {
+    "japanese": "朝顔に\nつるべ取られて\nもらい水",
+    "romaji": "Asagao ni / tsurube torarete / morai mizu",
+    "english": "Morning glories took my well-bucket; I asked next door for water.",
+    "poet": "Kaga no Chiyo",
+    "season": "Summer",
+    "kigo": "Morning glory (asagao)",
+    "notes": "Famous for gentle empathy toward nature."
   }
-]
+  ]
