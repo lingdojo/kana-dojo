@@ -377,15 +377,21 @@ describe('Structured Data Completeness Properties', () => {
       expect(breadcrumb['itemListElement']).toBeDefined();
     });
 
-    it('has at least 3 items without verb', () => {
+    it('has Home and Verb Conjugator items when no verb is selected', () => {
       const breadcrumb = generateBreadcrumbSchema();
       const items = breadcrumb['itemListElement'] as Record<string, unknown>[];
 
-      expect(Array.isArray(items)).toBe(true);
-      expect(items.length).toBeGreaterThanOrEqual(3);
+      expect(items).toHaveLength(2);
+      expect(items.map(item => item['position'])).toEqual([1, 2]);
+      expect(
+        items.map(item => (item['item'] as Record<string, unknown>)['name']),
+      ).toEqual(['Home', 'Verb Conjugator']);
+      expect(
+        items.map(item => (item['item'] as Record<string, unknown>)['@id']),
+      ).toEqual(['https://kanadojo.com', 'https://kanadojo.com/conjugate']);
     });
 
-    it('has 4 items with verb', () => {
+    it('has ordered Home, Conjugator, and selected verb items with encoded URLs', () => {
       fc.assert(
         fc.property(fc.constantFrom(...SAMPLE_VERBS), verb => {
           const breadcrumb = generateBreadcrumbSchema(verb.dictionaryForm);
@@ -393,8 +399,22 @@ describe('Structured Data Completeness Properties', () => {
             string,
             unknown
           >[];
+          const itemData = items.map(
+            item => item['item'] as Record<string, unknown>,
+          );
 
-          expect(items.length).toBe(4);
+          expect(items).toHaveLength(3);
+          expect(items.map(item => item['position'])).toEqual([1, 2, 3]);
+          expect(itemData.map(item => item['name'])).toEqual([
+            'Home',
+            'Verb Conjugator',
+            `${verb.dictionaryForm} Conjugation`,
+          ]);
+          expect(itemData.map(item => item['@id'])).toEqual([
+            'https://kanadojo.com',
+            'https://kanadojo.com/conjugate',
+            `https://kanadojo.com/conjugate?verb=${encodeURIComponent(verb.dictionaryForm)}`,
+          ]);
         }),
         { numRuns: 100 },
       );
