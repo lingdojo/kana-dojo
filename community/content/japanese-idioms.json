@@ -462,21 +462,27 @@
     "meaning": "Wait eagerly. (Set 3)"
   },
   {
-  "japanese": "手に入れる",
-  "romaji": "Te ni ireru",
-  "english": "Put into one’s hand",
-  "meaning": "Obtain something. (Set 5)"
+    "japanese": "手に入れる",
+    "romaji": "Te ni ireru",
+    "english": "Put into one’s hand",
+    "meaning": "Obtain something. (Set 5)"
   },
   {
-  "japanese": "立つ鳥跡を濁さず",
-  "romaji": "Tatsu tori ato o nigosazu",
-  "english": "A bird leaves no mess",
-  "meaning": "Leave cleanly without trouble. (Set 6)"
-  }
+    "japanese": "立つ鳥跡を濁さず",
+    "romaji": "Tatsu tori ato o nigosazu",
+    "english": "A bird leaves no mess",
+    "meaning": "Leave cleanly without trouble. (Set 6)"
+  },
   {
-  "japanese": "猫の手も借りたい",
-  "romaji": "Neko no te mo karitai",
-  "english": "I'd even borrow a cat's paws",
-  "meaning": "Extremely busy and desperate for help. (Set 5)"
-}
+    "japanese": "猫の手も借りたい",
+    "romaji": "Neko no te mo karitai",
+    "english": "I'd even borrow a cat's paws",
+    "meaning": "Extremely busy and desperate for help. (Set 5)"
+  },
+  {
+    "japanese": "耳が早い",
+    "romaji": "Mimi ga hayai",
+    "english": "Fast ears",
+    "meaning": "Quick to hear news/gossip. (Set 4)"
+  }
 ]
