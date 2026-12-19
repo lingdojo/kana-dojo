@@ -2,9 +2,12 @@
 import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import clsx from 'clsx';
-import { kana } from '@/features/Kana/data/kana';
 import useKanaStore from '@/features/Kana/store/useKanaStore';
-import { Random } from 'random-js';
+import {
+  generateKanaTilesQuestion,
+  getKanaTilesPromptCount,
+  getUniqueKanaItems,
+} from '@/features/Kana/lib/kanaQuizOptions';
 import {
   useCorrect,
   useError,
@@ -35,7 +38,6 @@ import TilesModeGrid from '@/shared/ui-composite/Game/TilesModeGrid';
 import useClassicSessionStore from '@/shared/store/useClassicSessionStore';
 import { useTilesModeKeyboardSelection } from '@/shared/hooks/game/useTilesModeKeyboardSelection';
 
-const random = new Random();
 const adaptiveSelector = getGlobalAdaptiveSelector();
 
 // Helper function to determine if a kana character is hiragana or katakana
@@ -127,27 +129,15 @@ const KanaTilesMode = ({
 
   const kanaGroupIndices = useKanaStore(state => state.kanaGroupIndices);
 
-  // Get all available kana and romaji from selected groups
-  const { selectedKana, selectedRomaji, kanaToRomaji, romajiToKana } =
-    useMemo(() => {
-      const kanaChars = kanaGroupIndices.map(i => kana[i].kana).flat();
-      const romajiChars = kanaGroupIndices.map(i => kana[i].romanji).flat();
-
-      const k2r: Record<string, string> = {};
-      const r2k: Record<string, string> = {};
-
-      kanaChars.forEach((k, i) => {
-        k2r[k] = romajiChars[i];
-        r2k[romajiChars[i]] = k;
-      });
-
-      return {
-        selectedKana: kanaChars,
-        selectedRomaji: romajiChars,
-        kanaToRomaji: k2r,
-        romajiToKana: r2k,
-      };
-    }, [kanaGroupIndices]);
+  // Get unique structured kana items from selected groups without overwriting shared romaji
+  const selectedKanaItems = useMemo(
+    () => getUniqueKanaItems(kanaGroupIndices),
+    [kanaGroupIndices],
+  );
+  const availablePromptCount = useMemo(
+    () => getKanaTilesPromptCount(selectedKanaItems, isReverse),
+    [selectedKanaItems, isReverse],
+  );
 
   const {
     bottomBarState,
@@ -163,85 +153,17 @@ const KanaTilesMode = ({
     showTryAgain,
   } = useTilesModeState();
 
-  // Memoize dependencies for generateWord to reduce re-renders
-  const generateWordDeps = useMemo(
-    () => ({
-      isReverse,
-      selectedKana,
-      selectedRomaji,
-      wordLength,
-      kanaToRomaji,
-      romajiToKana,
-    }),
-    [
-      isReverse,
-      selectedKana,
-      selectedRomaji,
-      wordLength,
-      kanaToRomaji,
-      romajiToKana,
-    ],
-  );
-
   // Generate a word (array of characters) and distractors
-  const generateWord = useCallback(() => {
-    const {
-      isReverse,
-      selectedKana,
-      selectedRomaji,
-      wordLength,
-      kanaToRomaji,
-      romajiToKana,
-    } = generateWordDeps;
-    const sourceChars = isReverse ? selectedRomaji : selectedKana;
-    const questionShape = getKanaTilesQuestionShape({
-      wordLength,
-      availableCharacterCount: sourceChars.length,
-    });
-    if (!questionShape.canGenerate) {
-      return { wordChars: [], answerChars: [], allTiles: new Map() };
-    }
-    const totalTileCount = questionShape.tileCount;
-
-    const wordChars: string[] = [];
-    const usedChars = new Set<string>();
-    for (let i = 0; i < wordLength; i++) {
-      const available = sourceChars.filter(c => !usedChars.has(c));
-      if (available.length === 0) break;
-      const selected = adaptiveSelector.selectWeightedCharacter(available);
-      wordChars.push(selected);
-      usedChars.add(selected);
-      adaptiveSelector.markCharacterSeen(selected);
-    }
-
-    const answerChars = isReverse
-      ? wordChars.map(r => romajiToKana[r])
-      : wordChars.map(k => kanaToRomaji[k]);
-
-    const distractorCount = Math.max(0, totalTileCount - answerChars.length);
-    const distractorSource = isReverse ? selectedKana : selectedRomaji;
-    const distractors: string[] = [];
-    const usedAnswers = new Set(answerChars);
-    for (let i = 0; i < distractorCount; i++) {
-      const available = distractorSource.filter(
-        c => !usedAnswers.has(c) && !distractors.includes(c),
-      );
-      if (available.length === 0) break;
-      const selected = available[random.integer(0, available.length - 1)];
-      distractors.push(selected);
-    }
-
-    const sortedTiles = [...answerChars, ...distractors].sort(
-      () => random.real(0, 1) - 0.5,
-    );
-
-    const allTiles = new Map<number, string>();
-    sortedTiles.forEach((char, i) => {
-      allTiles.set(i, char);
-    });
-
-    return { wordChars, answerChars, allTiles };
-  }, [generateWordDeps]);
+  const generateWord = useCallback(
+    () =>
+      generateKanaTilesQuestion({
+        items: selectedKanaItems,
+        isReverse,
+        wordLength,
+        selector: adaptiveSelector,
+      }),
+    [selectedKanaItems, isReverse, wordLength],
+  );
 
   const [wordData, setWordData] = useState(() => generateWord());
   const hasInitializedResetRef = useRef(false);
@@ -492,7 +414,7 @@ const KanaTilesMode = ({
   // Not enough characters for tiles mode
   const questionShape = getKanaTilesQuestionShape({
     wordLength,
-    availableCharacterCount: selectedKana.length,
+    availableCharacterCount: availablePromptCount,
   });
   if (!questionShape.canGenerate || wordData.wordChars.length === 0) {
     return null;
