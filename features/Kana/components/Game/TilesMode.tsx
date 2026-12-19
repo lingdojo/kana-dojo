@@ -21,6 +21,12 @@ import { useGameStats } from '@/shared/hooks/game/useGameStats';
 import { useTilesModeHandlers } from '@/shared/hooks/game/useTilesModeHandlers';
 import { useTilesModeState } from '@/shared/hooks/game/useTilesModeState';
 import { getKanaTilesQuestionShape } from '@/features/Kana/lib/getKanaTilesQuestionShape';
+import {
+  getKanaTilesDistractors,
+  isKanaTilesAnswerCorrect,
+  isKanaTilesSlotMatch,
+} from '@/features/Kana/lib/isKanaTilesAnswerCorrect';
+import { shuffle } from '@/shared/utils/shuffle';
 
 import { GameBottomBar } from '@/shared/ui-composite/Game/GameBottomBar';
 import { cn } from '@/shared/utils/utils';
@@ -128,26 +134,40 @@ const KanaTilesMode = ({
   const kanaGroupIndices = useKanaStore(state => state.kanaGroupIndices);
 
   // Get all available kana and romaji from selected groups
-  const { selectedKana, selectedRomaji, kanaToRomaji, romajiToKana } =
-    useMemo(() => {
-      const kanaChars = kanaGroupIndices.map(i => kana[i].kana).flat();
-      const romajiChars = kanaGroupIndices.map(i => kana[i].romanji).flat();
+  const {
+    selectedKana,
+    selectedRomaji,
+    uniqueSelectedKana,
+    uniqueSelectedRomaji,
+    kanaToRomaji,
+    romajiToKanas,
+  } = useMemo(() => {
+    const kanaChars = kanaGroupIndices.flatMap(i => kana[i]?.kana ?? []);
+    const romajiChars = kanaGroupIndices.flatMap(i => kana[i]?.romanji ?? []);
 
-      const k2r: Record<string, string> = {};
-      const r2k: Record<string, string> = {};
+    const k2r: Record<string, string> = {};
+    const r2ks: Record<string, string[]> = {};
 
-      kanaChars.forEach((k, i) => {
-        k2r[k] = romajiChars[i];
-        r2k[romajiChars[i]] = k;
-      });
+    kanaChars.forEach((k, i) => {
+      const romaji = romajiChars[i];
+      if (!romaji) return;
+      k2r[k] = romaji;
+      if (!r2ks[romaji]) {
+        r2ks[romaji] = [k];
+      } else if (!r2ks[romaji].includes(k)) {
+        r2ks[romaji].push(k);
+      }
+    });
 
-      return {
-        selectedKana: kanaChars,
-        selectedRomaji: romajiChars,
-        kanaToRomaji: k2r,
-        romajiToKana: r2k,
-      };
-    }, [kanaGroupIndices]);
+    return {
+      selectedKana: kanaChars,
+      selectedRomaji: romajiChars,
+      uniqueSelectedKana: Array.from(new Set(kanaChars)),
+      uniqueSelectedRomaji: Array.from(new Set(romajiChars)),
+      kanaToRomaji: k2r,
+      romajiToKanas: r2ks,
+    };
+  }, [kanaGroupIndices]);
 
   const {
     bottomBarState,
@@ -169,17 +189,21 @@ const KanaTilesMode = ({
       isReverse,
       selectedKana,
       selectedRomaji,
+      uniqueSelectedKana,
+      uniqueSelectedRomaji,
       wordLength,
       kanaToRomaji,
-      romajiToKana,
+      romajiToKanas,
     }),
     [
       isReverse,
       selectedKana,
       selectedRomaji,
+      uniqueSelectedKana,
+      uniqueSelectedRomaji,
       wordLength,
       kanaToRomaji,
-      romajiToKana,
+      romajiToKanas,
     ],
   );
 
@@ -189,11 +213,13 @@ const KanaTilesMode = ({
       isReverse,
       selectedKana,
       selectedRomaji,
+      uniqueSelectedKana,
+      uniqueSelectedRomaji,
       wordLength,
       kanaToRomaji,
-      romajiToKana,
+      romajiToKanas,
     } = generateWordDeps;
-    const sourceChars = isReverse ? selectedRomaji : selectedKana;
+    const sourceChars = isReverse ? uniqueSelectedRomaji : uniqueSelectedKana;
     const questionShape = getKanaTilesQuestionShape({
       wordLength,
       availableCharacterCount: sourceChars.length,
@@ -215,25 +241,26 @@ const KanaTilesMode = ({
     }
 
     const answerChars = isReverse
-      ? wordChars.map(r => romajiToKana[r])
+      ? wordChars.map(r => {
+          const candidates = romajiToKanas[r] ?? [];
+          if (candidates.length === 0) return '';
+          if (candidates.length === 1) return candidates[0];
+          return candidates[random.integer(0, candidates.length - 1)];
+        })
       : wordChars.map(k => kanaToRomaji[k]);
 
     const distractorCount = Math.max(0, totalTileCount - answerChars.length);
     const distractorSource = isReverse ? selectedKana : selectedRomaji;
-    const distractors: string[] = [];
-    const usedAnswers = new Set(answerChars);
-    for (let i = 0; i < distractorCount; i++) {
-      const available = distractorSource.filter(
-        c => !usedAnswers.has(c) && !distractors.includes(c),
-      );
-      if (available.length === 0) break;
-      const selected = available[random.integer(0, available.length - 1)];
-      distractors.push(selected);
-    }
+    const distractors = getKanaTilesDistractors({
+      candidates: shuffle(distractorSource),
+      answerChars,
+      wordChars,
+      isReverse,
+      count: distractorCount,
+      kanaToRomaji,
+    });
 
-    const sortedTiles = [...answerChars, ...distractors].sort(
-      () => random.real(0, 1) - 0.5,
-    );
+    const sortedTiles = shuffle([...answerChars, ...distractors]);
 
     const allTiles = new Map<number, string>();
     sortedTiles.forEach((char, i) => {
@@ -333,16 +360,16 @@ const KanaTilesMode = ({
     playClick();
     setIsChecking(true);
 
-    let isCorrect = false;
-
-    if (placedTileIds.length === wordData.answerChars.length) {
-      const placedArray = placedTileIds.map(
-        id => wordData.allTiles.get(id) ?? '',
-      );
-      isCorrect = placedArray.every(
-        (tile, i) => tile === wordData.answerChars[i],
-      );
-    }
+    const placedArray = placedTileIds.map(
+      id => wordData.allTiles.get(id) ?? '',
+    );
+    const isCorrect = isKanaTilesAnswerCorrect({
+      placedTiles: placedArray,
+      answerChars: wordData.answerChars,
+      wordChars: wordData.wordChars,
+      isReverse,
+      kanaToRomaji,
+    });
 
     if (isCorrect) {
       // Record answer time for speed achievements
@@ -371,13 +398,13 @@ const KanaTilesMode = ({
       setBottomBarState('correct');
       setIsCelebrating(true);
 
+      const expectedAnswer = wordData.answerChars.join('');
+      const placedAnswer = placedArray.join('');
       logAttempt({
         questionId: wordData.wordChars.join(''),
         questionPrompt: wordData.wordChars.join(''),
-        expectedAnswers: [wordData.answerChars.join('')],
-        userAnswer: placedTileIds
-          .map(id => wordData.allTiles.get(id) ?? '')
-          .join(''),
+        expectedAnswers: Array.from(new Set([expectedAnswer, placedAnswer])),
+        userAnswer: placedAnswer,
         inputKind: 'word_building',
         isCorrect: true,
         timeTakenMs: answerTimeMs,
@@ -391,14 +418,17 @@ const KanaTilesMode = ({
       incrementWrongStreak();
       incrementWrongAnswers();
 
-      const placedArray = placedTileIds.map(
-        id => wordData.allTiles.get(id) ?? '',
-      );
       wordData.wordChars.forEach((char, index) => {
         incrementCharacterScore(char, 'wrong');
         adaptiveSelector.updateCharacterWeight(
           char,
-          placedArray[index] === wordData.answerChars[index],
+          isKanaTilesSlotMatch({
+            placedTile: placedArray[index] ?? '',
+            expectedAnswer: wordData.answerChars[index] ?? '',
+            expectedPrompt: char,
+            isReverse,
+            kanaToRomaji,
+          }),
         );
       });
 
@@ -458,6 +488,7 @@ const KanaTilesMode = ({
     recordTilesProgressionWrong,
     logAttempt,
     isReverse,
+    kanaToRomaji,
     wordLength,
     isWordLengthControlled,
     addCorrectAnswerTime,
@@ -492,7 +523,9 @@ const KanaTilesMode = ({
   // Not enough characters for tiles mode
   const questionShape = getKanaTilesQuestionShape({
     wordLength,
-    availableCharacterCount: selectedKana.length,
+    availableCharacterCount: isReverse
+      ? uniqueSelectedRomaji.length
+      : uniqueSelectedKana.length,
   });
   if (!questionShape.canGenerate || wordData.wordChars.length === 0) {
     return null;
