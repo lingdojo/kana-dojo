@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "home": "Главная",
+    "kana": "Кана",
+    "kanji": "Кандзи",
+    "vocabulary": "Лексика",
+    "academy": "Академия",
+    "achievements": "Достижения",
+    "statistics": "Статистика",
+    "progress": "Прогресс",
+    "settings": "Настройки",
+    "preferences": "Параметры",
+    "about": "О проекте",
+    "help": "Помощь",
+    "logout": "Выход"
+  },
+  "breadcrumbs": {
+    "home": "Главная",
+    "back": "Назад: {{name}}"
+  },
+  "footer": {
+    "copyright": "© {{year}} KanaDojo. Все права защищены.",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "contact": "Контакты"
+  }
+}
