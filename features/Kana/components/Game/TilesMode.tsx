@@ -354,16 +354,24 @@ const KanaTilesMode = ({
       triggerCrazyMode();
       resetWrongStreak();
 
-      wordData.wordChars.forEach(char => {
+      // In reverse mode the prompt is romaji and the answer is kana, so stats
+      // must be attributed to the kana the learner actually practiced.
+      const masteryChars = isReverse
+        ? wordData.answerChars
+        : wordData.wordChars;
+      masteryChars.forEach(char => {
         addCharacterToHistory(char);
         incrementCharacterScore(char, 'correct');
-        adaptiveSelector.updateCharacterWeight(char, true);
 
         if (isHiragana(char)) {
           incrementHiraganaCorrect();
         } else if (isKatakana(char)) {
           incrementKatakanaCorrect();
         }
+      });
+
+      wordData.wordChars.forEach(char => {
+        adaptiveSelector.updateCharacterWeight(char, true);
       });
 
       incrementCorrectAnswers();
@@ -395,7 +403,10 @@ const KanaTilesMode = ({
         id => wordData.allTiles.get(id) ?? '',
       );
       wordData.wordChars.forEach((char, index) => {
-        incrementCharacterScore(char, 'wrong');
+        const masteryChar = isReverse
+          ? (wordData.answerChars[index] ?? char)
+          : char;
+        incrementCharacterScore(masteryChar, 'wrong');
         adaptiveSelector.updateCharacterWeight(
           char,
           placedArray[index] === wordData.answerChars[index],
