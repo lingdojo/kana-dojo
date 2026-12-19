@@ -7,6 +7,7 @@ import { cn } from '@/shared/utils/utils';
 import { ActionButton } from '@/shared/ui/components/ActionButton';
 
 import useTranslatorStore from '../store/useTranslatorStore';
+import { useOnlineStatus } from '../hooks/useOnlineStatus';
 import TranslatorInput from './TranslatorInput';
 import TranslatorOutput from './TranslatorOutput';
 import TranslationHistory from './TranslationHistory';
@@ -105,7 +106,6 @@ function TranslatorPageContent({ locale: _locale = 'en' }: TranslatorPageProps) 
     romanization,
     isLoading,
     error,
-    isOffline,
     verificationRequired,
     history,
     setSourceText,
@@ -119,6 +119,10 @@ function TranslatorPageContent({ locale: _locale = 'en' }: TranslatorPageProps) 
     restoreFromHistory,
     initFromUrlParams,
   } = useTranslatorStore();
+
+  // Online status is read after hydration so the server HTML (always online)
+  // matches the first client render, avoiding a hydration mismatch.
+  const isOffline = !useOnlineStatus();
 
   // Load history on mount
   useEffect(() => {
