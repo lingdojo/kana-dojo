@@ -201,3 +201,23 @@ export async function finalizeSession(params: {
   return record;
 }
 
+/**
+ * Read every finalized session, newest first.
+ *
+ * Unlike the write path (which silently falls back), a storage read error
+ * here propagates so callers can distinguish "no history" from "could not
+ * read history". An absent or structurally invalid store reads as empty.
+ */
+export async function getAllSessions(): Promise<SessionRecord[]> {
+  const store = await localforage.getItem<SessionHistoryStore>(STORAGE_KEY);
+  if (!store || store.version !== 1) return [];
+  if (!Array.isArray(store.sessionOrder) || !store.sessionsById) return [];
+  return store.sessionOrder
+    .filter(id => typeof id === 'string' && Object.hasOwn(store.sessionsById, id))
+    .map(id => store.sessionsById[id])
+    .filter(
+      (session): session is SessionRecord =>
+        typeof session === 'object' && session !== null,
+    );
+}
+
