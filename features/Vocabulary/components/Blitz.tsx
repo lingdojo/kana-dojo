@@ -10,6 +10,7 @@ import FuriganaText from '@/shared/ui-composite/text/FuriganaText';
 import { getSelectionLabels } from '@/shared/utils/selectionFormatting';
 import { shuffle, pickOne } from '@/shared/utils/shuffle';
 import { isVocabularyMeaningAnswerCorrect } from '@/features/Vocabulary/lib/isVocabularyMeaningAnswerCorrect';
+import { getVocabularyDistractors } from '@/features/Vocabulary/lib/getVocabularyDistractors';
 
 export default function BlitzVocab() {
   const selectedVocabObjs = useVocabStore(state => state.selectedVocabObjs);
@@ -57,24 +58,20 @@ export default function BlitzVocab() {
       isReverse ? question.word : question.meanings[0],
     // Pick mode support with reverse mode
     generateOptions: (question, items, count, isReverse) => {
+      const distractors = getVocabularyDistractors(
+        question,
+        shuffle(items),
+        count - 1,
+      );
       if (isReverse) {
         // Reverse: options are Japanese words
-        const correctAnswer = question.word;
-        const incorrectOptions = shuffle(
-          items.filter(item => item.word !== question.word),
-        )
-          .slice(0, count - 1)
-          .map(item => item.word);
-        return [correctAnswer, ...incorrectOptions];
+        return [question.word, ...distractors.map(item => item.word)];
       }
       // Normal: options are meanings
-      const correctAnswer = question.meanings[0];
-      const incorrectOptions = shuffle(
-        items.filter(item => item.word !== question.word),
-      )
-        .slice(0, count - 1)
-        .map(item => item.meanings[0]);
-      return [correctAnswer, ...incorrectOptions];
+      return [
+        question.meanings[0],
+        ...distractors.map(item => item.meanings[0]),
+      ];
     },
     getCorrectOption: (question, isReverse) =>
       isReverse ? question.word : question.meanings[0],

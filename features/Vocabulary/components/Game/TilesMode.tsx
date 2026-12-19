@@ -3,6 +3,7 @@ import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import clsx from 'clsx';
 import type { IVocabObj } from '@/features/Vocabulary/store/useVocabStore';
+import { getVocabularyDistractors } from '@/features/Vocabulary/lib/getVocabularyDistractors';
 import { Random } from 'random-js';
 import {
   useCorrect,
@@ -217,18 +218,19 @@ const VocabTilesMode = ({
           .map(obj => obj.reading);
       } else {
         // Meaning quiz
+        const distractorWordObjs = getVocabularyDistractors(
+          selectedWordObj,
+          [...selectedWordObjs].sort(() => random.real(0, 1) - 0.5),
+          distractorCount,
+        );
         if (isReverse) {
           // Reverse: show meaning, answer is word
           correctAnswerRaw = selectedWord;
-          distractorSourceRaw = selectedWordObjs
-            .filter(obj => obj.word !== selectedWord)
-            .map(obj => obj.word);
+          distractorSourceRaw = distractorWordObjs.map(obj => obj.word);
         } else {
           // Normal: show word, answer is meaning
           correctAnswerRaw = selectedWordObj.meanings[0];
-          distractorSourceRaw = selectedWordObjs
-            .filter(obj => obj.word !== selectedWord)
-            .map(obj => obj.meanings[0]);
+          distractorSourceRaw = distractorWordObjs.map(obj => obj.meanings[0]);
         }
       }
 
