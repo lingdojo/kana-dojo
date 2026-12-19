@@ -57,6 +57,9 @@ const normalizeOption = (value: string | undefined | null): string | null => {
   return trimmed.length > 0 ? trimmed : null;
 };
 
+const sharesMeaning = (a: IVocabObj, b: IVocabObj) =>
+  a.meanings.some(m => b.meanings.includes(m));
+
 interface VocabTilesModeProps {
   selectedWordObjs: IVocabObj[];
   isHidden: boolean;
@@ -221,7 +224,7 @@ const VocabTilesMode = ({
           // Reverse: show meaning, answer is word
           correctAnswerRaw = selectedWord;
           distractorSourceRaw = selectedWordObjs
-            .filter(obj => obj.word !== selectedWord)
+            .filter(obj => obj.word !== selectedWord && !sharesMeaning(obj, selectedWordObj))
             .map(obj => obj.word);
         } else {
           // Normal: show word, answer is meaning
