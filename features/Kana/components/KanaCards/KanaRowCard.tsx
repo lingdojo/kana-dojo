@@ -1,5 +1,6 @@
 'use client';
 
+import { Fragment } from 'react';
 import clsx from 'clsx';
 import { Circle, CircleCheck } from 'lucide-react';
 import { type KanaGroup } from '@/features/Kana/data/kana';
@@ -16,18 +17,6 @@ interface KanaRowCardProps {
   kanaGroup: KanaGroup;
   globalIndex: number;
 }
-
-const renderSeparatedText = (items: string[], separatorClassName: string) =>
-  items.map((item, index) => (
-    <span key={`${item}-${index}`}>
-      {item}
-      {index < items.length - 1 && (
-        <span aria-hidden='true' className={separatorClassName}>
-          ・
-        </span>
-      )}
-    </span>
-  ));
 
 const KanaRowCard = ({ kanaGroup, globalIndex }: KanaRowCardProps) => {
   const { playClick } = useClick();
@@ -95,16 +84,38 @@ const KanaRowCard = ({ kanaGroup, globalIndex }: KanaRowCardProps) => {
       </button>
 
       {/* Kana row (large) + Romaji row (smaller) */}
-      <div className='flex w-full flex-col items-start gap-1'>
-        <div
-          className='text-[2.1rem] font-normal tracking-wide text-(--main-color) sm:text-[2.5rem]'
-          lang='ja'
-        >
-          {renderSeparatedText(kanaGroup.kana, 'text-(--border-color)')}
-        </div>
-        <div className='text-[1.6rem] font-normal tracking-wide text-(--secondary-color)'>
-          {renderSeparatedText(kanaGroup.romanji, 'text-(--border-color)')}
-        </div>
+      <div className='flex w-full flex-wrap items-start justify-start gap-y-2'>
+        {kanaGroup.kana.map((char, index) => {
+          const romaji = kanaGroup.romanji[index] ?? '';
+          return (
+            <Fragment key={`${char}-${index}`}>
+              <div className='flex flex-col items-center gap-1'>
+                <span
+                  className='text-[2.1rem] leading-tight font-normal tracking-wide text-(--main-color) sm:text-[2.5rem]'
+                  lang='ja'
+                >
+                  {char}
+                </span>
+                <span className='text-[1.6rem] leading-tight font-normal tracking-wide text-(--secondary-color)'>
+                  {romaji}
+                </span>
+              </div>
+              {index < kanaGroup.kana.length - 1 && (
+                <div
+                  aria-hidden='true'
+                  className='flex flex-col items-center gap-1 text-(--border-color)'
+                >
+                  <span className='inline-flex h-[2.625rem] items-center justify-center text-[1.35rem] leading-none font-normal sm:h-[3.125rem] sm:text-[1.6rem]'>
+                    ・
+                  </span>
+                  <span className='inline-flex h-[2rem] items-center justify-center text-[1.35rem] leading-none font-normal sm:text-[1.6rem]'>
+                    ・
+                  </span>
+                </div>
+              )}
+            </Fragment>
+          );
+        })}
       </div>
     </div>
   );
