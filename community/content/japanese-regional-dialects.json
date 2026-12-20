@@ -467,5 +467,12 @@
     "english": "really",
     "region": "Kansai",
     "note": "Very common in Osaka/Kyoto speech. (Set 3)"
+  },
+  {
+    "dialect": "〜ばい",
+    "standardJapanese": "〜だよ",
+    "english": "sentence ending",
+    "region": "Fukuoka",
+    "note": "Assertive friendly ending. (Set 2)"
   }
 ]
