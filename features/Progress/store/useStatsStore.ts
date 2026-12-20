@@ -4,6 +4,7 @@ import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import useSetProgressStore from '@/features/Progress/store/useSetProgressStore';
 import useAutoLearningStore from '@/features/Progress/store/useAutoLearningStore';
+import { formatDate } from '../lib/streakCalculations';
 
 // Types
 interface CharacterScore {
@@ -476,7 +477,7 @@ const useStatsStore = create<IStatsState>()(
         const sessionHour = new Date().getHours();
 
         set(s => {
-          const today = new Date().toISOString().split('T')[0];
+          const today = formatDate(new Date());
           const trainingDays = s.allTimeStats.trainingDays.includes(today)
             ? s.allTimeStats.trainingDays
             : capArray(
@@ -744,7 +745,7 @@ const useStatsStore = create<IStatsState>()(
       // Day tracking actions (Requirements 8.4-8.7)
       recordTrainingDay: () =>
         set(s => {
-          const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD format
+          const today = formatDate(new Date()); // YYYY-MM-DD format
           if (s.allTimeStats.trainingDays.includes(today)) {
             return s; // Already recorded today
           }
