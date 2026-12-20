@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { useKanaSelection } from '@/features/Kana';
 import { useKanjiSelection } from '@/features/Kanji';
@@ -14,7 +14,11 @@ import ModeSetupMenu from '@/shared/ui-composite/Menu/ModeSetupMenu';
 // Gauntlet components with onCancel prop support
 import { cn } from '@/shared/utils/utils';
 import { useScrollVisibility } from '@/shared/hooks/generic/useScrollVisibility';
-import { useAutoLearningStore } from '@/features/Progress';
+import { useRouter } from '@/core/i18n/routing';
+import {
+  clearAutoLearningHandoff,
+  useAutoLearningStore,
+} from '@/features/Progress';
 
 const TRAINING_ACTION_CLASSIC_FLOAT_CLASSES = '';
 // 'motion-safe:animate-float [--float-distance:-3px] delay-200ms';
@@ -67,13 +71,13 @@ const TrainingActionBar: React.FC<ITopBarProps> = ({
           ? selectedVocabSets.length > 0 || selectedWordObjs.length > 0
           : false;
 
+  const router = useRouter();
   const buttonRef = useRef<HTMLButtonElement | null>(null);
 
-  const startAutoLearning = () => {
-    document
-      .querySelector<HTMLButtonElement>('[data-auto-learning-dojo]')
-      ?.click();
-  };
+  const startSelectedTraining = useCallback(() => {
+    clearAutoLearningHandoff();
+    router.push(`/${currentDojo}/train`);
+  }, [currentDojo, router]);
 
   useEffect(() => {
     if (!hotkeysOn) return;
@@ -91,7 +95,7 @@ const TrainingActionBar: React.FC<ITopBarProps> = ({
         if (showExperimentalModes) {
           setShowGameModesModal(true);
         } else {
-          startAutoLearning();
+          startSelectedTraining();
         }
       }
     };
@@ -100,7 +104,7 @@ const TrainingActionBar: React.FC<ITopBarProps> = ({
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [hotkeysOn, isFilled, showExperimentalModes]);
+  }, [hotkeysOn, isFilled, showExperimentalModes, startSelectedTraining]);
 
   const showBlitz =
     currentDojo === 'kana' ||
@@ -355,7 +359,7 @@ const TrainingActionBar: React.FC<ITopBarProps> = ({
                   return;
                 }
 
-                startAutoLearning();
+                startSelectedTraining();
               },
               ref: buttonRef,
             },
