@@ -433,6 +433,10 @@
     "wrong": "私はお金がありませんです。",
     "correct": "私はお金がありません。",
     "explanation": "Negative polite form already complete. (Pattern set 1)"
+  },
+  {
+    "wrong": "会議は三時からで始まります。",
+    "correct": "会議は三時から始まります。",
+    "explanation": "Remove unnecessary particle after から. (Pattern set 4)"
   }
 ]
-
