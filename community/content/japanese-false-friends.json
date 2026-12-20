@@ -478,5 +478,11 @@
   "termB": "PET bottle",
   "explanation": "Common term for plastic drink bottle. (Set 5)",
   "example": "ペットボトルは分別して捨てる。"
-}
+  },
+  {
+  "termA": "コンセント (konsento)",
+  "termB": "consent (English)",
+  "explanation": "コンセント means electrical outlet. (Set 5)",
+  "example": "コンセントが足りないので延長コードを使います。"
+  }
 ]
