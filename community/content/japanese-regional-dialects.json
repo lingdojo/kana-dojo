@@ -467,5 +467,12 @@
     "english": "really",
     "region": "Kansai",
     "note": "Very common in Osaka/Kyoto speech. (Set 3)"
-  }
+  },
+  {
+  "dialect": "〜けん",
+  "standardJapanese": "〜から",
+  "english": "because",
+  "region": "Kyushu",
+  "note": "Reason marker in Kyushu. (Set 3)"
+}
 ]
