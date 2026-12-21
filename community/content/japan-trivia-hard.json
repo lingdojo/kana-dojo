@@ -99,12 +99,6 @@
     "correctIndex": 0
   },
   {
-    "question": "Which Japanese city is known for its historic wooden district, Gion?",
-    "difficulty": "medium",
-    "answers": ["Kyoto", "Yokohama", "Nagoya", "Sendai"],
-    "correctIndex": 0
-  },
-  {
     "question": "What is the Japanese name for the autumn moon-viewing festival?",
     "difficulty": "hard",
     "answers": ["Tanabata", "Tsukimi", "Shogatsu", "Hina Matsuri"],
@@ -219,38 +213,5 @@
       "* Iaido (The art of drawing and cutting with the sword)"
     ],
     "correctIndex": 0
-  },
-{
-  "question": "Which Japanese city is famous for its street food district, Dotonbori? (Community variation 22)",
-  "difficulty": "hard",
-  "answers": [
-    "Osaka",
-    "Niigata",
-    "Kagoshima",
-    "Takayama"
-  ],
-  "correctIndex": 0
-},
-  {
-    "question": "Which Japanese island chain is known for tropical beaches and coral reefs? (Community variation 27)",
-    "difficulty": "hard",
-    "answers": [
-      "Okinawa",
-      "Sado",
-      "Awaji",
-      "Oki"
-    ],
-    "correctIndex": 0
-     },
-{
-  "question": "Which Japanese city is famous for its street food district, Dotonbori?",
-  "difficulty": "hard",
-  "answers": [
-    "Osaka",
-    "Niigata",
-    "Kagoshima",
-    "Takayama"
-  ],
-  "correctIndex": 0
-}
+  }
 ]
