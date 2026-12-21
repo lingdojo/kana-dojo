@@ -484,5 +484,11 @@
   "termB": "consent (English)",
   "explanation": "コンセント means electrical outlet. (Set 5)",
   "example": "コンセントが足りないので延長コードを使います。"
+  },
+  {
+    "termA": "アニメ (anime)",
+    "termB": "anime (English usage)",
+    "explanation": "In Japanese it can refer to animation in general. (Set 2)",
+    "example": "子どものころからアニメが好きだ。"
   }
 ]
