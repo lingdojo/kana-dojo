@@ -282,6 +282,21 @@
       "url": "https://japaneseskills.com/en/",
       "featured": false,
       "notes": "Practice questions are original, not past JLPT papers. Not affiliated with the JLPT organisers."
+    },
+    {
+      "id": "daruma-jlpt-n5",
+      "name": "Daruma JLPT N5 Practice Test",
+      "description": "Free full JLPT N5 mock exam that runs in the browser.",
+      "descriptionLong": "A free, full JLPT N5 mock exam that runs in the browser. It has 64 questions on vocabulary, grammar, reading and listening (with audio), timed like the real test. At the end it estimates a score out of 180 against the official pass marks, shows which parts need work and explains every answer. No sign-up.",
+      "category": "jlpt",
+      "subcategory": "n5",
+      "tags": ["practice-tests", "mock-exam", "listening", "n5", "free"],
+      "difficulty": "beginner",
+      "priceType": "free",
+      "platforms": ["web"],
+      "url": "https://jlptdaruma.app/jlpt-n5-practice-test",
+      "featured": false,
+      "notes": "An independent practice test in the N5 format, not an official one. Not affiliated with the JLPT organisers."
     }
   ]
 }
