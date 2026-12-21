@@ -107,7 +107,6 @@ module.exports = {
       checks: [
         'Changed files are in the allowed location',
         'Changed JSON files parse successfully',
-        'Related issue found',
       ],
       autoDetectedIssue:
         '📎 **Auto-detected issue:** #{issue} will be closed when this PR is merged.',
