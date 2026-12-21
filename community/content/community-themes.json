@@ -562,5 +562,17 @@
     "backgroundColor": "oklch(14.0% 0.010 260.0 / 1)",
     "mainColor": "oklch(90.0% 0.015 95.0 / 1)",
     "secondaryColor": "oklch(58.0% 0.060 260.0 / 1)"
+  },
+  {
+    "id": "sakura-storm",
+    "backgroundColor": "oklch(90.0% 0.032 340.0 / 1)",
+    "mainColor": "oklch(70.0% 0.185 345.0 / 1)",
+    "secondaryColor": "oklch(55.0% 0.145 350.0 / 1)"
+  },
+  {
+    "id": "volcanic-ash",
+    "backgroundColor": "oklch(20.0% 0.018 270.0 / 1)",
+    "mainColor": "oklch(70.0% 0.155 25.0 / 1)",
+    "secondaryColor": "oklch(55.0% 0.045 260.0 / 1)"
   }
 ]
