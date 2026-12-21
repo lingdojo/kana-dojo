@@ -81,6 +81,7 @@ jobs:
             const prBody = context.payload.pull_request.body || '';
             const prNumber = context.payload.pull_request.number;
             const prAuthor = context.payload.pull_request.user.login;
+            const headSha = context.payload.pull_request.head.sha;
 
             const errors = [];
             const warnings = [];
@@ -105,6 +106,58 @@ jobs:
                 page += 1;
               }
               return files;
+            }
+
+            async function getWelcomeStatus() {
+              const automationLogins = new Set(['github-actions[bot]']);
+              try {
+                const { data: automationUser } = await github.request('GET /user');
+                if (automationUser && automationUser.login) {
+                  automationLogins.add(automationUser.login.toLowerCase());
+                }
+              } catch (error) {
+                warnings.push(`Could not identify the welcome-comment account: ${error.message}`);
+              }
+
+              const firstTimeMarker = '<!-- kanadojo:pr-welcome:first-time:v1 -->';
+              const firstTimeMessage = "This appears to be your first contribution—that's awesome!";
+              const welcomeGreeting = 'Thanks for your Pull Request';
+
+              for (let attempt = 0; attempt < 20; attempt += 1) {
+                let comments;
+                try {
+                  comments = await github.paginate(github.rest.issues.listComments, {
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: prNumber,
+                    per_page: 100,
+                  });
+                } catch (error) {
+                  warnings.push(`Could not check the welcome comment: ${error.message}`);
+                  return { found: false, isFirstTime: false };
+                }
+
+                const welcomeComments = comments.filter(function(comment) {
+                  return comment.user &&
+                    automationLogins.has(comment.user.login.toLowerCase()) &&
+                    typeof comment.body === 'string' &&
+                    comment.body.includes(welcomeGreeting);
+                });
+                if (welcomeComments.length > 0) {
+                  const isFirstTime = welcomeComments.some(function(comment) {
+                    return comment.body.includes(firstTimeMarker) ||
+                      comment.body.includes(firstTimeMessage);
+                  });
+                  return { found: true, isFirstTime };
+                }
+
+                if (attempt < 19) {
+                  await new Promise(function(resolve) { setTimeout(resolve, 3000); });
+                }
+              }
+
+              warnings.push('The Welcome PR Authors comment was not found; requiring an issue link but skipping automatic closure.');
+              return { found: false, isFirstTime: false };
             }
 
             function classifyTitle(titleLower) {
@@ -255,7 +308,7 @@ jobs:
               return file.startsWith('community/content/');
             });
 
-            if (changedPaths.length === 0) {
+            if (changedPaths.length === 0 && errors.length === 0) {
               console.log('No relevant files changed');
               return;
             }
@@ -315,6 +368,9 @@ jobs:
               }
             }
 
+            const welcomeStatus = await getWelcomeStatus();
+            const issueRequired = !welcomeStatus.isFirstTime;
+
             try {
               foundIssue = await findMatchingIssue(validationType);
             } catch (e) {
@@ -322,9 +378,8 @@ jobs:
             }
 
             const targetIssue = linkedIssue || foundIssue;
-            if (!targetIssue) {
-              errors.push('Could not find a linked or matching issue for this contribution');
-            } else {
+            let verifiedIssue = null;
+            if (targetIssue) {
               try {
                 const { data: issue } = await github.rest.issues.get({
                   owner: context.repo.owner,
@@ -332,16 +387,41 @@ jobs:
                   issue_number: targetIssue,
                 });
                 if (issue.pull_request) {
-                  errors.push(`#${targetIssue} is a pull request, not an issue`);
+                  const message = `#${targetIssue} is a pull request, not an issue`;
+                  if (issueRequired) {
+                    errors.push(message);
+                  } else {
+                    warnings.push(`${message}; proceeding without an issue link`);
+                  }
+                } else {
+                  verifiedIssue = issue;
                 }
               } catch (e) {
-                errors.push(`Could not verify related issue #${targetIssue}: ${e.message}`);
+                const message = `Could not verify related issue #${targetIssue}: ${e.message}`;
+                if (issueRequired) {
+                  errors.push(message);
+                } else {
+                  warnings.push(`${message}; proceeding without an issue link`);
+                }
               }
             }
 
-            const isValid = errors.length === 0;
+            if (issueRequired && !targetIssue) {
+              errors.push('Could not find a linked or matching issue for this contribution');
+            }
 
-            if (foundIssue && !linkedIssue) {
+            const isValid = errors.length === 0;
+            const issueLabels = new Set((verifiedIssue && verifiedIssue.labels || []).map(function(label) {
+              return typeof label === 'string' ? label : label.name;
+            }));
+            const isCommunityGoodFirstIssue = issueLabels.has('community') &&
+              (issueLabels.has('good first issue') || issueLabels.has('good-first-issue'));
+            const shouldAutoClose = !welcomeStatus.isFirstTime &&
+              welcomeStatus.found &&
+              isCommunityGoodFirstIssue &&
+              !isValid;
+
+            if (foundIssue && !linkedIssue && verifiedIssue) {
               const autoLinkLine = `🤖 **Auto-linked:** Closes #${foundIssue}`;
               const newBody = prBody.includes(autoLinkLine)
                 ? prBody
@@ -362,18 +442,40 @@ jobs:
             let commentBody;
             if (isValid) {
               let issueNote = '';
-              if (foundIssue && !linkedIssue) {
+              if (foundIssue && !linkedIssue && verifiedIssue) {
                 issueNote = '\n\n' + t.passed.autoDetectedIssue.replace('{issue}', foundIssue);
-              } else if (linkedIssue) {
+              } else if (linkedIssue && verifiedIssue) {
                 issueNote = '\n\n' + t.passed.linkedIssue.replace('{issue}', linkedIssue);
               }
 
-              const checks = t.passed.checks.map(function(c) { return '- ✅ ' + c; }).join('\n');
+              const passedChecks = t.passed.checks.slice();
+              if (verifiedIssue && !passedChecks.includes('Related issue found')) {
+                passedChecks.push('Related issue found');
+              }
+              const checks = passedChecks
+                .filter(function(check) { return check !== 'Related issue found' || !!verifiedIssue; })
+                .map(function(c) { return '- ✅ ' + c; })
+                .join('\n');
               commentBody = `${t.passed.title}\n\n${t.passed.body.replace('{type}', validationType)}\n\n**Checks passed:**\n${checks}${issueNote}${warningList}\n\n${t.passed.footer}`;
-              commentBody += `\n\n<!-- kanadojo:community-review:passed:${context.payload.pull_request.head.sha} -->`;
+              commentBody += `\n\n<!-- kanadojo:community-review:passed:${headSha} -->`;
             } else {
               const errorList = errors.map(function(e) { return '- ❌ ' + e; }).join('\n');
-              commentBody = `${t.failed.title}\n\n${t.failed.body.replace('{type}', validationType)}\n\n${errorList}${warningList}\n\n${t.failed.footer}`;
+              const closeNotice = shouldAutoClose
+                ? '\n\nThis PR is being automatically closed because it failed validation for a community good-first issue. Fix the issues and reopen the PR or submit a corrected one.'
+                : '';
+              commentBody = `${t.failed.title}\n\n${t.failed.body.replace('{type}', validationType)}\n\n${errorList}${warningList}\n\n${t.failed.footer}${closeNotice}`;
+            }
+
+            const { data: latestPr } = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: prNumber,
+            });
+            if (latestPr.state !== 'open' ||
+                !latestPr.head ||
+                latestPr.head.sha !== headSha) {
+              console.log(`PR #${prNumber} changed state or head SHA during review; not posting a stale result.`);
+              return;
             }
 
             await github.rest.issues.createComment({
@@ -384,6 +486,26 @@ jobs:
             });
 
             if (!isValid) {
+              if (shouldAutoClose) {
+                const { data: prToClose } = await github.rest.pulls.get({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  pull_number: prNumber,
+                });
+                if (prToClose.state === 'open' &&
+                    prToClose.head &&
+                    prToClose.head.sha === headSha) {
+                  await github.rest.pulls.update({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    pull_number: prNumber,
+                    state: 'closed',
+                  });
+                  console.log(`Closed failed community good-first issue PR #${prNumber} for non-first-time contributor @${prAuthor}.`);
+                } else {
+                  console.log(`PR #${prNumber} changed after validation; leaving its current state untouched.`);
+                }
+              }
               return;
             }
 
