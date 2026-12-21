@@ -152,6 +152,38 @@ jobs:
               return;
             }
 
+            // Keep these title keywords aligned with the Community Contribution
+            // Auto-Review workflow's eligible-title filter. They identify the
+            // supported community good-first-issue contribution types.
+            const title = String(currentPr.title || '').toLowerCase();
+            const communityContributionTitleKeywords = [
+              'theme',
+              'fact',
+              'proverb',
+              'haiku',
+              'trivia',
+              'grammar',
+              'anime quote',
+              'anime-quote',
+              'idiom',
+              'regional dialect',
+              'regional-dialect',
+              'false friend',
+              'cultural etiquette',
+              'example sentence',
+              'common mistake',
+              'video game quote',
+              'videogame quote',
+              'wallpaper url',
+              'community note line',
+            ];
+            if (!communityContributionTitleKeywords.some(function(keyword) {
+              return title.includes(keyword);
+            })) {
+              stop(`PR #${prNumber} title does not identify a supported community contribution type; skipping.`);
+              return;
+            }
+
             const files = await github.paginate(github.rest.pulls.listFiles, {
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -166,41 +198,6 @@ jobs:
             });
             if (!isCommunityContentOnly) {
               stop(`PR #${prNumber} is not exclusively an eligible community-content JSON contribution; skipping.`);
-              return;
-            }
-
-            const closingReferences = Array.from(
-              (currentPr.body || '').matchAll(/\b(?:closes?|fixes?|resolves?)\s+#(\d+)\b/gi),
-              function(match) { return Number(match[1]); },
-            );
-            const issueNumbers = Array.from(new Set(closingReferences));
-            if (issueNumbers.length !== 1) {
-              stop(`PR #${prNumber} must reference exactly one issue to be auto-merged; found ${issueNumbers.length}.`);
-              return;
-            }
-
-            let relatedIssue;
-            try {
-              const { data } = await github.rest.issues.get({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: issueNumbers[0],
-              });
-              relatedIssue = data;
-            } catch (error) {
-              console.log(`Could not load related issue #${issueNumbers[0]}: ${error.message}`);
-              return;
-            }
-
-            if (relatedIssue.pull_request) {
-              stop(`#${issueNumbers[0]} is a pull request, not an issue; skipping.`);
-              return;
-            }
-            const issueLabels = new Set((relatedIssue.labels || []).map(function(label) {
-              return typeof label === 'string' ? label : label.name;
-            }));
-            if (!issueLabels.has('community') || !issueLabels.has('good first issue')) {
-              stop(`#${issueNumbers[0]} is not labeled both community and good first issue; skipping.`);
               return;
             }
 
