@@ -462,16 +462,24 @@
     "character": "Light Yagami"
   },
   {
-  "japanese": "運命石の扉の選択である",
-  "romaji": "Shutainguzu Geeto no sentaku de aru",
-  "english": "This is the choice of Steins;Gate.",
-  "anime": "Steins;Gate",
-  "character": "Rintaro Okabe"
-}]
+    "japanese": "運命石の扉の選択である",
+    "romaji": "Shutainguzu Geeto no sentaku de aru",
+    "english": "This is the choice of Steins;Gate.",
+    "anime": "Steins;Gate",
+    "character": "Rintaro Okabe"
+  },
+  {
     "japanese": "逃げるのも勇気だぞ",
     "romaji": "Nigeru no mo yuuki da zo",
     "english": "Running away can take courage too.",
     "anime": "Mob Psycho 100",
     "character": "Arataka Reigen"
+  },
+  {
+    "japanese": "だが…それがいい。",
+    "romaji": "Daga... sore ga ii.",
+    "english": "But... that's what I like.",
+    "anime": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+    "character": "Yoshikage Kira"
   }
 ]
