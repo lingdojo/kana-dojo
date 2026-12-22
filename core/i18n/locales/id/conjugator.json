@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "title": "Konjugator Kata Kerja Jepang - Alat Online Gratis | KanaDojo",
+    "titleWithVerb": "Konjugasi {verb} ({romaji}) - Semua Bentuk Kata Kerja Jepang | KanaDojo",
+    "description": "Konjugator kata kerja Jepang gratis dengan semua bentuk konjugasi. Konjugasikan kata kerja Jepang apa pun secara instan - Godan, Ichidan, kata kerja tak beraturan. Dapatkan bentuk te, bentuk masu, potensial, pasif, kausatif, dan lainnya.",
+    "descriptionWithVerb": "Konjugasi lengkap {verb} ({romaji}). Lihat semua bentuk termasuk bentuk te, bentuk masu, potensial, pasif, kausatif, dan lainnya. Konjugator kata kerja Jepang gratis."
+  },
+  "header": {
+    "title": "Konjugator Kata Kerja Jepang",
+    "subtitle": "Konjugasikan kata kerja Jepang apa pun secara instan. Dapatkan semua bentuk termasuk bentuk te, bentuk masu, potensial, pasif, kausatif, dan lainnya."
+  },
+  "input": {
+    "title": "Masukkan Kata Kerja Jepang",
+    "hint": "Bentuk kamus (mis., 食べる, 行く, する)",
+    "placeholder": "日本語の動詞を入力...",
+    "conjugateButton": "Konjugasikan",
+    "conjugating": "Mengonjugasikan...",
+    "clearButton": "Kosongkan kolom input",
+    "keyboardHint": "Tekan {enter} untuk mengonjugasikan, {escape} untuk mengosongkan"
+  },
+  "results": {
+    "loading": "Mengonjugasikan kata kerja...",
+    "empty": {
+      "title": "Masukkan kata kerja untuk melihat konjugasi",
+      "hint": "Coba kata kerja seperti 食べる, 行く, atau する"
+    },
+    "statusMessage": "Konjugasi selesai untuk {verb}. {formCount} bentuk tersedia dalam {categoryCount} kategori.",
+    "expandAll": "Bentangkan Semua",
+    "collapseAll": "Ciutkan Semua",
+    "copyAll": "Salin Semua",
+    "copied": "Tersalin!",
+    "copiedMessage": "Semua bentuk konjugasi disalin ke papan klip.",
+    "formCount": "{count} bentuk konjugasi dalam {categories} kategori"
+  },
+  "verbInfo": {
+    "type": "Jenis",
+    "stem": "Dasar (stem)",
+    "ending": "Akhiran",
+    "compoundPrefix": "Kata kerja majemuk dengan prefiks:",
+    "conjugationRules": "Aturan Konjugasi"
+  },
+  "verbTypes": {
+    "godan": {
+      "label": "Godan (五段)",
+      "description": "Kata kerja Godan (juga disebut kata kerja-u atau kata kerja Golongan I) berkonjugasi melintasi lima bunyi vokal. Kana terakhir berubah sesuai bentuk konjugasinya.",
+      "rules": [
+        "Dasar berubah sesuai tingkatan vokal (a, i, u, e, o)",
+        "Bentuk te mengalami perubahan bunyi berdasarkan akhirannya (って, んで, いて, dll.)",
+        "Bentuk negatif menggunakan dasar tingkat-a + ない",
+        "Bentuk masu menggunakan dasar tingkat-i + ます"
+      ]
+    },
+    "ichidan": {
+      "label": "Ichidan (一段)",
+      "description": "Kata kerja Ichidan (juga disebut kata kerja-ru atau kata kerja Golongan II) memiliki pola konjugasi yang lebih sederhana. Akhiran る diganti dengan sufiks yang sesuai.",
+      "rules": [
+        "Hapus る dan tambahkan sufiks konjugasi",
+        "Bentuk te: dasar + て",
+        "Bentuk negatif: dasar + ない",
+        "Bentuk masu: dasar + ます",
+        "Bentuk potensial memiliki bentuk tradisional (-られる) dan percakapan (-れる)"
+      ]
+    },
+    "irregular": {
+      "label": "Tak Beraturan",
+      "description": "Kata kerja ini memiliki pola konjugasi tak beraturan yang harus dihafal.",
+      "rules": ["Pola konjugasinya tidak mengikuti aturan standar"]
+    },
+    "suru": {
+      "label": "kata kerja する",
+      "description": "する (melakukan) adalah salah satu dari dua kata kerja tak beraturan utama dalam bahasa Jepang. Ia memiliki pola konjugasi yang unik.",
+      "rules": [
+        "Bentuk te: して",
+        "Negatif: しない",
+        "Bentuk masu: します",
+        "Potensial: できる (kata kerja terpisah)",
+        "Pasif: される",
+        "Kausatif: させる"
+      ]
+    },
+    "kuru": {
+      "label": "kata kerja 来る",
+      "description": "来る (datang) adalah salah satu dari dua kata kerja tak beraturan utama. Bacaannya berubah antara く dan こ tergantung bentuknya.",
+      "rules": [
+        "Bentuk te: 来て (きて)",
+        "Negatif: 来ない (こない)",
+        "Bentuk masu: 来ます (きます)",
+        "Potensial: 来られる (こられる)",
+        "Lampau: 来た (きた)"
+      ]
+    },
+    "aru": {
+      "label": "kata kerja ある",
+      "description": "ある (ada/berada, untuk benda mati) memiliki bentuk negatif yang unik.",
+      "rules": [
+        "Negatif: ない (bukan あらない)",
+        "Bentuk lainnya mengikuti pola Godan",
+        "Bentuk te: あって",
+        "Lampau: あった"
+      ]
+    },
+    "iku": {
+      "label": "kata kerja 行く",
+      "description": "行く (pergi) sebagian besar beraturan tetapi memiliki bentuk te yang tak beraturan.",
+      "rules": [
+        "Bentuk te: 行って (bukan 行いて)",
+        "Bentuk ta: 行った (bukan 行いた)",
+        "Bentuk lainnya mengikuti pola Godan yang beraturan"
+      ]
+    },
+    "honorific": {
+      "label": "Hormat",
+      "description": "Kata kerja hormat (くださる, なさる, いらっしゃる, おっしゃる, ござる) memiliki bentuk masu yang tak beraturan.",
+      "rules": [
+        "Bentuk masu menggunakan ます alih-alih ります",
+        "Contoh: くださる → くださいます (bukan くださります)",
+        "Bentuk lainnya mengikuti pola Godan"
+      ]
+    },
+    "unknown": {
+      "label": "Tidak Diketahui",
+      "description": "Tidak dapat menentukan jenis kata kerja.",
+      "rules": []
+    }
+  },
+  "categories": {
+    "basic": {
+      "name": "Bentuk Dasar",
+      "nameJa": "基本形"
+    },
+    "polite": {
+      "name": "Bentuk Sopan",
+      "nameJa": "丁寧形"
+    },
+    "negative": {
+      "name": "Bentuk Negatif",
+      "nameJa": "否定形"
+    },
+    "past": {
+      "name": "Bentuk Lampau",
+      "nameJa": "過去形"
+    },
+    "volitional": {
+      "name": "Bentuk Volisional",
+      "nameJa": "意向形"
+    },
+    "potential": {
+      "name": "Bentuk Potensial",
+      "nameJa": "可能形"
+    },
+    "passive": {
+      "name": "Bentuk Pasif",
+      "nameJa": "受身形"
+    },
+    "causative": {
+      "name": "Bentuk Kausatif",
+      "nameJa": "使役形"
+    },
+    "causative-passive": {
+      "name": "Kausatif-Pasif",
+      "nameJa": "使役受身形"
+    },
+    "imperative": {
+      "name": "Bentuk Imperatif",
+      "nameJa": "命令形"
+    },
+    "conditional": {
+      "name": "Bentuk Kondisional",
+      "nameJa": "条件形"
+    },
+    "tai-form": {
+      "name": "Bentuk Keinginan",
+      "nameJa": "たい形"
+    },
+    "progressive": {
+      "name": "Bentuk Progresif",
+      "nameJa": "進行形"
+    },
+    "honorific": {
+      "name": "Bentuk Hormat",
+      "nameJa": "敬語"
+    }
+  },
+  "forms": {
+    "polite": "Sopan",
+    "form": "bentuk",
+    "forms": "bentuk",
+    "reading": "Bacaan",
+    "romaji": "Romaji",
+    "expand": "Bentangkan",
+    "collapse": "Ciutkan",
+    "copy": "Salin",
+    "copyForm": "Salin {form}: {kanji}"
+  },
+  "history": {
+    "title": "Kata Kerja Terbaru",
+    "empty": {
+      "title": "Belum ada riwayat",
+      "hint": "Kata kerja yang Anda konjugasikan akan muncul di sini"
+    },
+    "verbCount": "{count} kata kerja dalam riwayat",
+    "verbCountPlural": "{count} kata kerja dalam riwayat",
+    "clearButton": "Hapus",
+    "clearDialog": {
+      "title": "Hapus Riwayat?",
+      "description": "Tindakan ini akan menghapus seluruh riwayat konjugasi Anda secara permanen. Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus Semua"
+    },
+    "removeEntry": "Hapus {verb} dari riwayat",
+    "timeAgo": {
+      "now": "baru saja",
+      "minutes": "{count} mnt",
+      "hours": "{count} jam",
+      "days": "{count} hr"
+    }
+  },
+  "share": {
+    "button": "Bagikan",
+    "copied": "Tersalin!",
+    "error": "Gagal menyalin",
+    "title": "Konjugasi {verb} - KanaDojo",
+    "text": "Lihat konjugasi {verb} ({romaji})"
+  },
+  "errors": {
+    "emptyInput": "Silakan masukkan kata kerja Jepang",
+    "invalidCharacters": "Silakan masukkan kata kerja Jepang yang valid menggunakan hiragana, katakana, atau kanji",
+    "unknownVerb": "Kata kerja ini tidak dikenali. Periksa ejaannya atau coba bentuk kamus",
+    "ambiguousVerb": "Input ini bisa berarti beberapa kata kerja. Mohon lebih spesifik",
+    "conjugationFailed": "Terjadi kesalahan tak terduga"
+  },
+  "accessibility": {
+    "mainRegion": "Konjugator kata kerja Jepang",
+    "inputRegion": "Input konjugasi kata kerja Jepang",
+    "resultsRegion": "Hasil konjugasi",
+    "historyRegion": "Riwayat konjugasi",
+    "historySidebar": "Bilah samping riwayat konjugasi",
+    "categoryToggle": "{category} ({categoryJa}), {count} bentuk. Klik untuk {action}",
+    "categoryTogglePlural": "{category} ({categoryJa}), {count} bentuk. Klik untuk {action}",
+    "categoryForms": "{count} bentuk {category}",
+    "verbInfoRegion": "Informasi kata kerja untuk {verb}",
+    "classificationDetails": "Detail klasifikasi kata kerja",
+    "rulesExplanation": "Penjelasan aturan konjugasi",
+    "showRules": "Tampilkan aturan konjugasi untuk kata kerja {verbType}",
+    "hideRules": "Sembunyikan aturan konjugasi untuk kata kerja {verbType}",
+    "resultActions": "Tindakan hasil konjugasi",
+    "keyboardShortcuts": "Pintasan papan tombol: Tekan Enter di kolom input untuk mengonjugasikan. Tekan Escape untuk mengosongkan input. Gunakan Tab untuk berpindah antar elemen."
+  },
+  "seo": {
+    "title": "Memahami Konjugasi Kata Kerja Jepang",
+    "intro": "Konjugasi kata kerja Jepang adalah aspek mendasar dari bahasa ini yang memungkinkan penutur menyatakan waktu, modus, kesopanan, dan berbagai hubungan gramatikal. Berbeda dengan bahasa Inggris, kata kerja Jepang berkonjugasi berdasarkan pola yang ditentukan oleh jenis kata kerjanya, sehingga memahami klasifikasi ini sangat penting.",
+    "verbIntro": "Kata kerja {verb} ({romaji}) diklasifikasikan sebagai {verbType}. Memahami pola konjugasinya akan membantu Anda menggunakannya dengan benar dalam berbagai konteks.",
+    "verbTypesTitle": "Jenis Kata Kerja Jepang",
+    "verbTypesGodan": {
+      "title": "Kata Kerja Godan (五段動詞)",
+      "description": "Juga disebut kata kerja-u atau kata kerja Golongan I. Kata kerja ini berkonjugasi melintasi lima bunyi vokal (a, i, u, e, o). Contohnya termasuk 書く (kaku), 読む (yomu), dan 話す (hanasu)."
+    },
+    "verbTypesIchidan": {
+      "title": "Kata Kerja Ichidan (一段動詞)",
+      "description": "Juga disebut kata kerja-ru atau kata kerja Golongan II. Kata kerja ini berakhiran -iru atau -eru dan berkonjugasi dengan menghapus る serta menambahkan sufiks. Contohnya termasuk 食べる (taberu) dan 見る (miru)."
+    },
+    "verbTypesIrregular": {
+      "title": "Kata Kerja Tak Beraturan (不規則動詞)",
+      "description": "Bahasa Jepang hanya memiliki dua kata kerja yang benar-benar tak beraturan: する (suru - melakukan) dan 来る (kuru - datang). Beberapa kata kerja seperti ある dan 行く memiliki ketakberaturan sebagian."
+    },
+    "commonFormsTitle": "Bentuk Konjugasi Umum",
+    "commonForms": {
+      "teForm": {
+        "name": "Bentuk te (て形)",
+        "description": "Bentuk penghubung yang digunakan untuk permintaan, tindakan yang sedang berlangsung, dan menyambungkan kalimat. Sangat penting untuk percakapan sehari-hari.",
+        "example": "食べる → 食べて (tabete)"
+      },
+      "masuForm": {
+        "name": "Bentuk masu (ます形)",
+        "description": "Bentuk sopan yang digunakan dalam situasi formal. Ini sering kali bentuk pertama yang diajarkan kepada pembelajar bahasa Jepang.",
+        "example": "食べる → 食べます (tabemasu)"
+      },
+      "potentialForm": {
+        "name": "Bentuk Potensial (可能形)",
+        "description": "Menyatakan kemampuan atau kemungkinan. Untuk kata kerja Ichidan, tersedia bentuk tradisional (-rareru) dan percakapan (-reru).",
+        "example": "食べる → 食べられる/食べれる (taberareru/tabereru)"
+      },
+      "passiveForm": {
+        "name": "Bentuk Pasif (受身形)",
+        "description": "Menunjukkan bahwa subjek menerima suatu tindakan. Dalam bahasa Jepang juga dapat menyatakan kesengsaraan atau penderitaan.",
+        "example": "食べる → 食べられる (taberareru)"
+      },
+      "causativeForm": {
+        "name": "Bentuk Kausatif (使役形)",
+        "description": "Menyatakan membuat atau membiarkan seseorang melakukan sesuatu. Penting untuk menyatakan izin atau paksaan.",
+        "example": "食べる → 食べさせる (tabesaseru)"
+      }
+    },
+    "tipsTitle": "Tips Mempelajari Konjugasi Kata Kerja Jepang",
+    "tips": [
+      {
+        "title": "Pelajari jenis kata kerja terlebih dahulu:",
+        "content": "Sebelum menghafal konjugasi, pahami apakah kata kerja itu Godan, Ichidan, atau tak beraturan. Ini menentukan semua pola konjugasi."
+      },
+      {
+        "title": "Kuasai bentuk te:",
+        "content": "Bentuk te adalah fondasi bagi banyak konstruksi lain, termasuk progresif (-ている), permintaan (-てください), serta kata kerja memberi/menerima."
+      },
+      {
+        "title": "Berlatih dengan kata kerja umum:",
+        "content": "Mulailah dengan kata kerja yang sering digunakan seperti する, 行く, 来る, 見る, 食べる, dan 書く untuk membangun pengenalan pola."
+      },
+      {
+        "title": "Gunakan konteks:",
+        "content": "Pelajari konjugasi dalam kalimat, bukan secara terpisah. Ini membantu Anda memahami kapan dan bagaimana menggunakan setiap bentuk secara alami."
+      },
+      {
+        "title": "Ulas secara rutin:",
+        "content": "Pola konjugasi menjadi otomatis dengan latihan yang konsisten. Gunakan alat seperti konjugator ini untuk memverifikasi pemahaman Anda."
+      }
+    ],
+    "aboutTool": "Konjugator Kata Kerja Jepang KanaDojo adalah alat edukasi gratis yang menghasilkan semua bentuk konjugasi untuk kata kerja Jepang apa pun. Alat ini mendukung kata kerja Godan, Ichidan, dan tak beraturan termasuk kata kerja majemuk. Konjugator ini menyediakan pelafalan romaji, pendeteksian jenis kata kerja, dan cakupan bentuk yang menyeluruh untuk persiapan JLPT dan pembelajaran bahasa Jepang."
+  },
+  "faq": {
+    "title": "Pertanyaan yang Sering Diajukan",
+    "expandAll": "Bentangkan Semua",
+    "collapseAll": "Ciutkan Semua",
+    "showMore": "Tampilkan {count} Pertanyaan Lainnya",
+    "showLess": "Tampilkan Lebih Sedikit",
+    "items": [
+      {
+        "question": "Apa itu konjugator kata kerja Jepang?",
+        "answer": "Konjugator kata kerja Jepang adalah alat yang mengubah kata kerja Jepang dari bentuk kamusnya menjadi berbagai bentuk gramatikal seperti bentuk lampau, negatif, potensial, pasif, dan lainnya. Konjugator gratis kami menangani semua jenis kata kerja termasuk Godan (kata kerja-u), Ichidan (kata kerja-ru), dan kata kerja tak beraturan seperti する dan 来る."
+      },
+      {
+        "question": "Bagaimana cara mengonjugasikan kata kerja Jepang?",
+        "answer": "Masukkan kata kerja Jepang apa pun dalam bentuk kamusnya (bentuk yang berakhiran -u) ke konjugator kami. Alat ini akan otomatis mendeteksi jenis kata kerja dan menghasilkan semua bentuk konjugasi termasuk bentuk te, bentuk masu, potensial, pasif, kausatif, kondisional, dan lainnya."
+      },
+      {
+        "question": "Apa itu kata kerja Godan (kata kerja-u)?",
+        "answer": "Kata kerja Godan, juga disebut kata kerja-u atau kata kerja Golongan 1, adalah kata kerja Jepang yang berkonjugasi melintasi lima bunyi vokal (a, i, u, e, o). Kata kerja ini berakhiran berbagai kombinasi konsonan + u seperti -ku, -gu, -su, -tsu, -nu, -bu, -mu, -ru, atau hanya -u. Contohnya termasuk 書く (kaku - menulis), 読む (yomu - membaca), dan 話す (hanasu - berbicara)."
+      },
+      {
+        "question": "Apa itu kata kerja Ichidan (kata kerja-ru)?",
+        "answer": "Kata kerja Ichidan, juga disebut kata kerja-ru atau kata kerja Golongan 2, adalah kata kerja Jepang yang berakhiran -iru atau -eru. Kata kerja ini berkonjugasi dengan hanya menghapus る di akhir dan menambahkan akhiran yang sesuai. Contohnya termasuk 食べる (taberu - makan), 見る (miru - melihat), dan 起きる (okiru - bangun)."
+      },
+      {
+        "question": "Apa itu kata kerja Jepang tak beraturan?",
+        "answer": "Bahasa Jepang hanya memiliki dua kata kerja yang benar-benar tak beraturan: する (suru - melakukan) dan 来る (kuru - datang). Selain itu, ある (aru - ada) memiliki bentuk negatif tak beraturan (ない alih-alih あらない), dan 行く (iku - pergi) memiliki bentuk te tak beraturan (行って alih-alih 行いて). Konjugator kami menangani semua pengecualian ini dengan benar."
+      },
+      {
+        "question": "Apa itu bentuk te dalam bahasa Jepang?",
+        "answer": "Bentuk te (て形) adalah bentuk kata kerja penghubung yang digunakan untuk membuat permintaan, menyatakan tindakan yang berlangsung (te-iru), menyambungkan kalimat, dan membentuk kata kerja majemuk. Untuk kata kerja Godan, bentuk te melibatkan perubahan bunyi berdasarkan akhiran kata kerja. Untuk kata kerja Ichidan, cukup ganti る dengan て."
+      },
+      {
+        "question": "Apa itu bentuk masu dalam bahasa Jepang?",
+        "answer": "Bentuk masu (ます形) adalah bentuk sopan kata kerja Jepang yang digunakan dalam situasi formal. Bentuk ini dibentuk dengan menambahkan ます pada dasar kata kerja. Untuk kata kerja Godan, ubah bunyi -u terakhir menjadi -i dan tambahkan ます. Untuk kata kerja Ichidan, hapus る dan tambahkan ます."
+      },
+      {
+        "question": "Apa itu bentuk potensial dalam bahasa Jepang?",
+        "answer": "Bentuk potensial menyatakan kemampuan atau kemungkinan (\"bisa melakukan\"). Untuk kata kerja Godan, ubah -u terakhir menjadi -eru. Untuk kata kerja Ichidan, ada dua bentuk: tradisional (-rareru) dan percakapan (-reru). Konjugator kami menampilkan kedua bentuk untuk kata kerja Ichidan."
+      },
+      {
+        "question": "Apa itu bentuk pasif dalam bahasa Jepang?",
+        "answer": "Bentuk pasif (受身形) menunjukkan bahwa subjek menerima suatu tindakan. Untuk kata kerja Godan, ubah -u terakhir menjadi -areru. Untuk kata kerja Ichidan, hapus る dan tambahkan られる. Bentuk pasif dalam bahasa Jepang juga dapat menyatakan penderitaan atau kesengsaraan."
+      },
+      {
+        "question": "Apa itu bentuk kausatif dalam bahasa Jepang?",
+        "answer": "Bentuk kausatif (使役形) menyatakan membuat atau membiarkan seseorang melakukan sesuatu. Untuk kata kerja Godan, ubah -u terakhir menjadi -aseru. Untuk kata kerja Ichidan, hapus る dan tambahkan させる. Bentuk ini penting untuk menyatakan izin atau paksaan."
+      },
+      {
+        "question": "Apakah konjugator kata kerja Jepang ini gratis?",
+        "answer": "Ya! Konjugator kata kerja Jepang kami sepenuhnya gratis digunakan tanpa perlu pendaftaran. Anda dapat mengonjugasikan kata kerja tanpa batas dan mengakses semua bentuk konjugasi tanpa biaya."
+      },
+      {
+        "question": "Bisakah saya menggunakan konjugator ini untuk persiapan JLPT?",
+        "answer": "Tentu saja! Memahami konjugasi kata kerja sangat penting untuk semua tingkat JLPT. Konjugator kami mencakup semua bentuk yang diuji dalam JLPT, dari bentuk masu dasar (N5) hingga bentuk kausatif-pasif yang kompleks (N3-N1). Gunakan bersama pelatihan Kanji dan Kosakata kami untuk persiapan JLPT yang menyeluruh."
+      },
+      {
+        "question": "Apa itu bentuk kondisional dalam bahasa Jepang?",
+        "answer": "Bahasa Jepang memiliki beberapa bentuk kondisional: bentuk ba (ば形) untuk kondisi hipotetis, bentuk tara (たら形) untuk peristiwa berurutan atau bersyarat, dan bentuk nara (なら形) untuk kondisi topikal. Konjugator kami menghasilkan ketiga bentuk kondisional tersebut."
+      },
+      {
+        "question": "Apa itu bentuk volisional dalam bahasa Jepang?",
+        "answer": "Bentuk volisional (意向形) menyatakan niat atau ajakan (\"mari lakukan\" atau \"saya akan melakukan\"). Volisional biasa berakhiran -ou/-you, sedangkan volisional sopan menggunakan ましょう. Bentuk ini umumnya digunakan untuk memberi saran atau menyatakan tekad."
+      },
+      {
+        "question": "Bagaimana cara kerja kata kerja majemuk dalam bahasa Jepang?",
+        "answer": "Kata kerja majemuk menggabungkan kata benda atau dasar kata kerja dengan する (melakukan) atau 来る (datang). Contohnya termasuk 勉強する (benkyou suru - belajar) dan 持ってくる (motte kuru - membawa). Konjugator kami menangani kata kerja majemuk dengan benar dengan mempertahankan prefiks sambil mengonjugasikan bagian する atau 来る."
+      },
+      {
+        "question": "Apa itu bentuk tai dalam bahasa Jepang?",
+        "answer": "Bentuk tai (たい形) menyatakan keinginan (\"ingin melakukan\"). Bentuk ini dibentuk dengan menambahkan たい pada dasar kata kerja. Bentuk tai berkonjugasi seperti kata sifat-i, sehingga memiliki bentuk seperti たくない (tidak ingin), たかった (ingin, lampau), dan たくなかった (tidak ingin, lampau)."
+      }
+    ]
+  },
+  "relatedFeatures": {
+    "title": "Lanjutkan Belajar Bahasa Jepang",
+    "subtitle": "Jelajahi lebih banyak alat dan sumber daya untuk meningkatkan perjalanan belajar bahasa Jepang Anda.",
+    "links": {
+      "kana": {
+        "title": "Praktik Kana",
+        "description": "Kuasai Hiragana dan Katakana dengan pelatihan interaktif"
+      },
+      "kanji": {
+        "title": "Belajar Kanji",
+        "description": "Pelajari karakter Kanji yang diorganisasi menurut tingkat JLPT"
+      },
+      "vocabulary": {
+        "title": "Latihan Kosakata",
+        "description": "Bangun kosakata Jepang Anda dengan kata-kata yang berfokus pada JLPT"
+      },
+      "translate": {
+        "title": "Penerjemah Bahasa Jepang",
+        "description": "Terjemahkan antara bahasa Inggris dan Jepang dengan romaji"
+      },
+      "academy": {
+        "title": "Akademi Bahasa Jepang",
+        "description": "Pelajaran terstruktur untuk pembelajaran bahasa Jepang yang menyeluruh"
+      }
+    },
+    "footer": "KanaDojo menawarkan rangkaian lengkap alat belajar bahasa Jepang. Dari menguasai dasar-dasar dengan praktik Hiragana dan Katakana, hingga membangun kosakata dan memahami Kanji, platform kami mendukung pembelajar di setiap tingkat. Gunakan konjugator kata kerja bersama sumber daya ini untuk pembelajaran bahasa Jepang yang menyeluruh."
+  }
+}
