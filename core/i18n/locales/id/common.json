@@ -1,0 +1,67 @@
+{
+  "buttons": {
+    "submit": "Kirim",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "delete": "Hapus",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "back": "Kembali",
+    "next": "Berikutnya",
+    "finish": "Selesai",
+    "start": "Mulai",
+    "pause": "Jeda",
+    "resume": "Lanjutkan",
+    "reset": "Atur Ulang",
+    "clear": "Bersihkan",
+    "apply": "Terapkan",
+    "done": "Selesai",
+    "ok": "OK",
+    "yes": "Ya",
+    "no": "Tidak"
+  },
+  "messages": {
+    "loading": "Memuat...",
+    "saving": "Menyimpan...",
+    "success": "Berhasil!",
+    "error": "Terjadi kesalahan",
+    "saved": "Berhasil disimpan",
+    "deleted": "Berhasil dihapus",
+    "updated": "Berhasil diperbarui",
+    "noData": "Data tidak tersedia",
+    "tryAgain": "Silakan coba lagi",
+    "confirmDelete": "Apakah Anda yakin ingin menghapus ini?"
+  },
+  "validation": {
+    "required": "Kolom ini wajib diisi",
+    "invalid": "Nilai tidak valid",
+    "tooShort": "Terlalu pendek",
+    "tooLong": "Terlalu panjang",
+    "email": "Alamat email tidak valid",
+    "number": "Harus berupa angka"
+  },
+  "time": {
+    "seconds": "detik",
+    "minutes": "menit",
+    "hours": "jam",
+    "days": "hari",
+    "second": "detik",
+    "minute": "menit",
+    "hour": "jam",
+    "day": "hari"
+  },
+  "actions": {
+    "edit": "Edit",
+    "view": "Lihat",
+    "download": "Unduh",
+    "upload": "Unggah",
+    "search": "Cari",
+    "filter": "Filter",
+    "sort": "Urutkan",
+    "refresh": "Segarkan",
+    "share": "Bagikan",
+    "copy": "Salin",
+    "paste": "Tempel",
+    "backToTop": "Kembali ke atas"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Pengaturan",
+  "description": "Sesuaikan pengalaman belajar Anda",
+  "general": {
+    "title": "Umum",
+    "language": "Bahasa",
+    "theme": "Tema",
+    "sound": "Efek Suara",
+    "notifications": "Notifikasi"
+  },
+  "appearance": {
+    "title": "Tampilan",
+    "colorTheme": "Tema Warna",
+    "font": "Font Jepang",
+    "fontSize": "Ukuran Font",
+    "darkMode": "Mode Gelap",
+    "customTheme": "Tema Kustom"
+  },
+  "game": {
+    "title": "Pengaturan Permainan",
+    "timeLimit": "Batas Waktu",
+    "questionsPerSession": "Pertanyaan per Sesi",
+    "difficulty": "Kesulitan",
+    "autoNext": "Otomatis ke Pertanyaan Berikutnya",
+    "showHints": "Tampilkan Petunjuk"
+  },
+  "audio": {
+    "title": "Audio",
+    "soundEffects": "Efek Suara",
+    "volume": "Volume",
+    "clickSound": "Suara Klik",
+    "correctSound": "Suara Jawaban Benar",
+    "incorrectSound": "Suara Jawaban Salah"
+  },
+  "preferences": {
+    "title": "Preferensi",
+    "showRomaji": "Tampilkan Romaji",
+    "showFurigana": "Tampilkan Furigana",
+    "inputMethod": "Metode Input",
+    "keyboardShortcuts": "Pintasan Papan Ketik"
+  },
+  "data": {
+    "title": "Data",
+    "exportData": "Ekspor Data",
+    "importData": "Impor Data",
+    "resetProgress": "Atur Ulang Kemajuan",
+    "clearCache": "Bersihkan Cache",
+    "confirmReset": "Apakah Anda yakin ingin mengatur ulang semua kemajuan? Tindakan ini tidak dapat dibatalkan."
+  },
+  "themes": {
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Sistem",
+    "custom": "Kustom",
+    "presets": "Preset Tema",
+    "createCustom": "Buat Tema Kustom"
+  }
+}
