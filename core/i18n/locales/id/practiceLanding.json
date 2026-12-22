@@ -1,0 +1,114 @@
+{
+  "hiragana": {
+    "title": "Latihan Hiragana",
+    "subtitle": "Belajar hiragana dengan latihan cepat dan fokus serta umpan balik instan.",
+    "ctaPrimary": "Mulai berlatih hiragana",
+    "ctaSecondary": "Buka kana dojo",
+    "sections": {
+      "what": {
+        "title": "Apa itu hiragana?",
+        "body": "Hiragana adalah salah satu dari tiga sistem tulisan Jepang. Hiragana digunakan untuk kata asli Jepang, tata bahasa, dan akhiran partikel. Menguasai hiragana adalah langkah besar pertama untuk membaca bahasa Jepang."
+      },
+      "how": {
+        "title": "Cara berlatih hiragana secara efektif",
+        "bullets": [
+          "Berlatih dalam sesi singkat setiap hari (5–15 menit).",
+          "Campurkan pengenalan (membaca) dengan mengingat kembali (mengetik/menjawab).",
+          "Tinjau kesalahanmu segera dan ulangi karakter yang masih lemah.",
+          "Hindari bergantung pada romaji setelah kamu menguasai dasar-dasarnya."
+        ]
+      },
+      "why": {
+        "title": "Mengapa menggunakan KanaDojo untuk latihan hiragana?",
+        "bullets": [
+          "Latihan interaktif dan mode yang menyerupai permainan.",
+          "Pelacakan kemajuan untuk melihat apa yang sudah kamu kuasai.",
+          "Berbagai mode: latihan, blitz, dan gauntlet.",
+          "Berjalan dengan baik di desktop maupun ponsel."
+        ]
+      }
+    },
+    "links": {
+      "kana": "Kana",
+      "train": "Latihan",
+      "blitz": "Blitz",
+      "gauntlet": "Gauntlet",
+      "faq": "Tanya Jawab"
+    }
+  },
+  "katakana": {
+    "title": "Latihan Katakana",
+    "subtitle": "Kuasai katakana dengan latihan cepat, umpan balik yang jelas, dan kemajuan yang stabil.",
+    "ctaPrimary": "Mulai berlatih katakana",
+    "ctaSecondary": "Buka kana dojo",
+    "sections": {
+      "what": {
+        "title": "Apa itu katakana?",
+        "body": "Katakana adalah salah satu dari tiga sistem tulisan Jepang. Katakana umumnya digunakan untuk kata serapan, nama asing, onomatope, dan penekanan. Katakana menjadi penting begitu kamu mulai membaca bahasa Jepang modern."
+      },
+      "how": {
+        "title": "Cara berlatih katakana secara efektif",
+        "bullets": [
+          "Fokus pada pasangan yang membingungkan (シ/ツ, ソ/ン, dll.).",
+          "Berlatih pengenalan dan mengingat kembali—jangan hanya membaca.",
+          "Tinjau kesalahan dan ulangi karakter yang lemah sampai konsisten.",
+          "Campurkan kana dasar, dakuon, dan kombinasi secara bertahap."
+        ]
+      },
+      "why": {
+        "title": "Mengapa menggunakan KanaDojo untuk latihan katakana?",
+        "bullets": [
+          "Latihan interaktif dan mode yang menyerupai permainan.",
+          "Pelacakan kemajuan untuk menargetkan apa yang sering kamu lewatkan.",
+          "Mode Blitz untuk melatih kecepatan.",
+          "Mode Gauntlet untuk memastikan cakupan menyeluruh."
+        ]
+      }
+    },
+    "links": {
+      "kana": "Kana",
+      "train": "Latihan",
+      "blitz": "Blitz",
+      "gauntlet": "Gauntlet",
+      "faq": "Tanya Jawab"
+    }
+  },
+  "kanji": {
+    "title": "Latihan Kanji",
+    "subtitle": "Berlatih kanji berdasarkan level JLPT dengan latihan cepat dan pelacakan kemajuan.",
+    "ctaPrimary": "Mulai berlatih kanji",
+    "ctaSecondary": "Buka kanji dojo",
+    "sections": {
+      "what": {
+        "title": "Apa itu kanji?",
+        "body": "Kanji adalah karakter yang digunakan dalam bahasa Jepang untuk mewakili makna dan konsep. Mempelajari kanji butuh waktu, tetapi belajar berdasarkan level (seperti JLPT N5 → N1) membuatnya lebih terkelola dan terukur."
+      },
+      "how": {
+        "title": "Cara berlatih kanji secara efektif",
+        "bullets": [
+          "Belajar berdasarkan level dan jaga pilihanmu tetap fokus.",
+          "Prioritaskan pengenalan terlebih dahulu, lalu perluas ke cara baca dan penggunaan.",
+          "Sering tinjau kanji yang terlewat (gaya repetisi berjarak).",
+          "Sesekali gunakan latihan berwaktu untuk meningkatkan kecepatan mengingat."
+        ]
+      },
+      "why": {
+        "title": "Mengapa menggunakan KanaDojo untuk latihan kanji?",
+        "bullets": [
+          "Pemilihan kanji yang tersusun berdasarkan JLPT.",
+          "Berbagai mode untuk tujuan yang berbeda.",
+          "Pelacakan kemajuan sehingga kamu bisa fokus pada kanji yang lemah.",
+          "Sangat cocok untuk latihan harian yang konsisten."
+        ]
+      }
+    },
+    "links": {
+      "kanji": "Kanji",
+      "train": "Latihan",
+      "blitz": "Blitz",
+      "gauntlet": "Gauntlet",
+      "jlpt": "Panduan JLPT",
+      "faq": "Tanya Jawab"
+    }
+  }
+}
