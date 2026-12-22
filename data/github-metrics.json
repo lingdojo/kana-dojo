@@ -5905,5 +5905,115 @@
       "forks": 6,
       "contributors": 29
     }
+  },
+  {
+    "collectedAt": "2026-12-17T12:00:50.146Z",
+    "stars": 4010,
+    "forks": 4175,
+    "contributors": 3943,
+    "diff": {
+      "stars": 3,
+      "forks": 6,
+      "contributors": 2
+    }
+  },
+  {
+    "collectedAt": "2026-12-18T00:00:55.419Z",
+    "stars": 4013,
+    "forks": 4182,
+    "contributors": 3946,
+    "diff": {
+      "stars": 3,
+      "forks": 7,
+      "contributors": 3
+    }
+  },
+  {
+    "collectedAt": "2026-12-18T12:00:53.657Z",
+    "stars": 4017,
+    "forks": 4181,
+    "contributors": 3947,
+    "diff": {
+      "stars": 4,
+      "forks": -1,
+      "contributors": 1
+    }
+  },
+  {
+    "collectedAt": "2026-12-19T00:00:51.854Z",
+    "stars": 4017,
+    "forks": 4181,
+    "contributors": 3949,
+    "diff": {
+      "stars": 0,
+      "forks": 0,
+      "contributors": 2
+    }
+  },
+  {
+    "collectedAt": "2026-12-19T12:00:54.609Z",
+    "stars": 4019,
+    "forks": 4184,
+    "contributors": 3949,
+    "diff": {
+      "stars": 2,
+      "forks": 3,
+      "contributors": 0
+    }
+  },
+  {
+    "collectedAt": "2026-12-20T00:01:01.498Z",
+    "stars": 4022,
+    "forks": 4187,
+    "contributors": 3954,
+    "diff": {
+      "stars": 3,
+      "forks": 3,
+      "contributors": 5
+    }
+  },
+  {
+    "collectedAt": "2026-12-20T12:00:51.730Z",
+    "stars": 4028,
+    "forks": 4190,
+    "contributors": 3957,
+    "diff": {
+      "stars": 6,
+      "forks": 3,
+      "contributors": 3
+    }
+  },
+  {
+    "collectedAt": "2026-12-21T00:00:52.949Z",
+    "stars": 4034,
+    "forks": 4193,
+    "contributors": 3960,
+    "diff": {
+      "stars": 6,
+      "forks": 3,
+      "contributors": 3
+    }
+  },
+  {
+    "collectedAt": "2026-12-21T12:00:51.812Z",
+    "stars": 4037,
+    "forks": 4197,
+    "contributors": 3964,
+    "diff": {
+      "stars": 3,
+      "forks": 4,
+      "contributors": 4
+    }
+  },
+  {
+    "collectedAt": "2026-12-22T00:00:55.821Z",
+    "stars": 4041,
+    "forks": 4202,
+    "contributors": 3976,
+    "diff": {
+      "stars": 4,
+      "forks": 5,
+      "contributors": 12
+    }
   }
 ]
