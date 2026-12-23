@@ -27,13 +27,22 @@ const CLICK_SOUND_PRELOAD_LIMIT = 3;
  * Get or create the shared AudioContext
  * AudioContext must be created after user interaction due to browser policies
  */
-const getAudioContext = (): AudioContext => {
+const getAudioContext = (): AudioContext | null => {
+  if (typeof window === 'undefined') return null;
+
   if (!audioContext || audioContext.state === 'closed') {
-    audioContext = new AudioContext();
+    const AudioContextCtor =
+      window.AudioContext ||
+      (window as Window & { webkitAudioContext?: typeof AudioContext })
+        .webkitAudioContext;
+    if (!AudioContextCtor) return null;
+    audioContext = new AudioContextCtor();
   }
   // Resume if suspended (browsers suspend AudioContext until user interaction)
   if (audioContext.state === 'suspended') {
-    audioContext.resume();
+    void audioContext.resume().catch(() => {
+      // Ignore resume errors (e.g., blocked before user gesture)
+    });
   }
   return audioContext;
 };
@@ -52,6 +61,7 @@ const loadAudioBuffer = async (url: string): Promise<AudioBuffer | null> => {
   const loadPromise = (async () => {
     try {
       const ctx = getAudioContext();
+      if (!ctx) return null;
       const response = await fetch(url, { cache: 'force-cache' });
       if (!response.ok) throw new Error(`Failed to fetch ${url}`);
 
@@ -78,6 +88,7 @@ const loadAudioBuffer = async (url: string): Promise<AudioBuffer | null> => {
  */
 const playBuffer = (buffer: AudioBuffer, volume: number = 1): void => {
   const ctx = getAudioContext();
+  if (!ctx) return;
 
   const source = ctx.createBufferSource();
   const gainNode = ctx.createGain();
@@ -120,41 +131,19 @@ const createAudioPool = (url: string, volume: number = 1) => {
 };
 
 // =============================================================================
-// Opus Format Detection (Issue #9)
+// Audio URL Resolution (Issue #9)
 // =============================================================================
 
-let opusSupported: boolean | null = null;
-
 /**
- * Check if the browser supports Opus audio format
- */
-const canPlayOpus = (): boolean => {
-  if (opusSupported !== null) return opusSupported;
-
-  if (typeof Audio === 'undefined') {
-    opusSupported = false;
-    return false;
-  }
-
-  const audio = new Audio();
-  // Check both Ogg Opus and WebM Opus containers
-  opusSupported = !!(
-    audio.canPlayType('audio/ogg; codecs="opus"') ||
-    audio.canPlayType('audio/webm; codecs="opus"')
-  );
-
-  return opusSupported;
-};
-
-/**
- * Get the best audio URL based on format support
- * Prefers Opus, falls back to WAV
+ * Get the best audio URL for a sound asset.
+ * Only `.opus` assets currently exist under `public/sounds/`, so avoid
+ * falling back to missing `.wav` URLs that always 404 when `canPlayOpus()`
+ * reports an empty string in some WebKit/WebView environments.
  */
 const getAudioUrl = (basePath: string, hasOpus: boolean = true): string => {
-  if (hasOpus && canPlayOpus()) {
+  if (hasOpus) {
     return `${basePath}.opus`;
   }
-  // Fallback to WAV (will be converted to Opus, but keep WAV as ultimate fallback)
   return `${basePath}.wav`;
 };
 

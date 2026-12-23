@@ -173,7 +173,12 @@ export const useJapaneseTTS = () => {
         voice?: JapaneseVoice;
       },
     ) => {
-      if (!isClient || !pronunciationEnabled) {
+      if (
+        !isClient ||
+        !pronunciationEnabled ||
+        typeof window === 'undefined' ||
+        !('speechSynthesis' in window)
+      ) {
         return Promise.resolve();
       }
 
@@ -182,11 +187,8 @@ export const useJapaneseTTS = () => {
       return new Promise<void>(resolve => {
         const requestId = ++speakRequestIdRef.current;
 
-        const stopCurrentSpeech = () => {
-          if (speechSynthesis.speaking || speechSynthesis.pending) {
-            speechSynthesis.cancel();
-          }
-        };
+        const hasActiveSpeech = () =>
+          speechSynthesis.speaking || speechSynthesis.pending;
 
         // Firefox needs voices to be loaded before creating utterance
         const attemptSpeak = (retries = 0) => {
@@ -330,15 +332,24 @@ export const useJapaneseTTS = () => {
 
             // Speak only if we have a voice set
             if (utterance.voice) {
-              stopCurrentSpeech();
-              setTimeout(() => {
-                if (requestId !== speakRequestIdRef.current) {
-                  resolve();
-                  return;
-                }
+              if (speechSynthesis.paused) {
+                speechSynthesis.resume();
+              }
 
+              if (hasActiveSpeech()) {
+                speechSynthesis.cancel();
+                setTimeout(() => {
+                  if (requestId !== speakRequestIdRef.current) {
+                    resolve();
+                    return;
+                  }
+
+                  speechSynthesis.speak(utterance);
+                }, 50);
+              } else {
+                // Call speak() synchronously to preserve user-gesture activation
                 speechSynthesis.speak(utterance);
-              }, 50);
+              }
             } else {
               console.warn('Could not set voice for speech synthesis');
               setState((prev: TTSState) => ({ ...prev, isPlaying: false }));
@@ -359,7 +370,12 @@ export const useJapaneseTTS = () => {
   );
 
   const stop = useCallback(() => {
-    if (isClient && state.isSupported) {
+    if (
+      isClient &&
+      state.isSupported &&
+      typeof window !== 'undefined' &&
+      'speechSynthesis' in window
+    ) {
       speechSynthesis.cancel();
       setState((prev: TTSState) => ({ ...prev, isPlaying: false }));
     }
@@ -377,7 +393,13 @@ export const useJapaneseTTS = () => {
 
   // Method to refresh voices
   const refreshVoices = useCallback(() => {
-    if (!isClient) return;
+    if (
+      !isClient ||
+      typeof window === 'undefined' ||
+      !('speechSynthesis' in window)
+    ) {
+      return;
+    }
 
     const voices = speechSynthesis.getVoices();
 
