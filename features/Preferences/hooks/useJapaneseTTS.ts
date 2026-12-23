@@ -1,5 +1,11 @@
 'use client';
-import { useCallback, useState, useEffect, useRef } from 'react';
+import {
+  useCallback,
+  useState,
+  useEffect,
+  useRef,
+  useSyncExternalStore,
+} from 'react';
 import { useAudioPreferences } from '@/features/Preferences';
 
 interface JapaneseVoice {
@@ -40,11 +46,11 @@ export const useJapaneseTTS = () => {
   }, [state.currentVoice]);
 
   // SSR-safe check for browser environment
-  const [isClient, setIsClient] = useState(false);
-
-  useEffect(() => {
-    setIsClient(true);
-  }, []);
+  const isClient = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false,
+  );
 
   // Detect Firefox for special handling
   const isFirefox = useRef(false);
@@ -182,10 +188,12 @@ export const useJapaneseTTS = () => {
       return new Promise<void>(resolve => {
         const requestId = ++speakRequestIdRef.current;
 
-        const stopCurrentSpeech = () => {
+        const stopCurrentSpeech = (): boolean => {
           if (speechSynthesis.speaking || speechSynthesis.pending) {
             speechSynthesis.cancel();
+            return true;
           }
+          return false;
         };
 
         // Firefox needs voices to be loaded before creating utterance
@@ -200,20 +208,13 @@ export const useJapaneseTTS = () => {
             const voices = speechSynthesis.getVoices();
 
             // Firefox: voices might not be loaded yet, wait for them
-            if (voices.length === 0) {
-              if (retries < 10) {
-                // Wait for voices to load (Firefox can take time)
-                setTimeout(
-                  () => attemptSpeak(retries + 1),
-                  isFirefox.current ? 200 : 100,
-                );
-                return;
-              } else {
-                console.warn('No voices available after retries');
-                setState((prev: TTSState) => ({ ...prev, isPlaying: false }));
-                resolve();
-                return;
-              }
+            if (voices.length === 0 && retries < 10) {
+              // Wait for voices to load (Firefox can take time)
+              setTimeout(
+                () => attemptSpeak(retries + 1),
+                isFirefox.current ? 200 : 100,
+              );
+              return;
             }
 
             // Create utterance fresh each time (Firefox requirement)
@@ -328,17 +329,23 @@ export const useJapaneseTTS = () => {
               resolve();
             };
 
-            // Speak only if we have a voice set
-            if (utterance.voice) {
-              stopCurrentSpeech();
-              setTimeout(() => {
+            // Speak immediately when no active utterance needed canceling so user activation is preserved
+            if (utterance.voice || voices.length === 0) {
+              const canceledActiveSpeech = stopCurrentSpeech();
+              const startSpeech = () => {
                 if (requestId !== speakRequestIdRef.current) {
                   resolve();
                   return;
                 }
 
                 speechSynthesis.speak(utterance);
-              }, 50);
+              };
+
+              if (canceledActiveSpeech) {
+                setTimeout(startSpeech, 50);
+              } else {
+                startSpeech();
+              }
             } else {
               console.warn('Could not set voice for speech synthesis');
               setState((prev: TTSState) => ({ ...prev, isPlaying: false }));
