@@ -10,21 +10,21 @@ import {
 } from './setProgress';
 
 describe('setProgress', () => {
-  it('caps kanji progress at 10', () => {
-    expect(getCappedKanjiProgress(250)).toBe(10);
+  it('caps kanji progress at 8', () => {
+    expect(getCappedKanjiProgress(250)).toBe(8);
   });
 
-  it('caps vocabulary meaning progress at 5', () => {
-    expect(getCappedVocabularyMeaningProgress(150)).toBe(5);
+  it('caps vocabulary meaning progress at 4', () => {
+    expect(getCappedVocabularyMeaningProgress(150)).toBe(4);
   });
 
-  it('caps vocabulary reading progress at 5', () => {
-    expect(getCappedVocabularyReadingProgress(175)).toBe(5);
+  it('caps vocabulary reading progress at 4', () => {
+    expect(getCappedVocabularyReadingProgress(175)).toBe(4);
   });
 
   it('calculates partial kanji set progress from capped totals', () => {
     expect(calculateKanjiSetProgress([{ correct: 3 }, { correct: 5 }])).toBe(
-      0.4,
+      0.5,
     );
   });
 
@@ -34,7 +34,7 @@ describe('setProgress', () => {
         { meaningCorrect: 3, readingCorrect: 5 },
         { meaningCorrect: 5, readingCorrect: 2 },
       ]),
-    ).toBe(0.75);
+    ).toBe(0.8125);
   });
 
   it('returns 1 for a fully capped final short set', () => {
