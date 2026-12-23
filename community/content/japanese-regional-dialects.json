@@ -467,5 +467,12 @@
   "english": "really",
   "region": "Kansai",
   "note": "Very common in Osaka/Kyoto speech. (Set 3)"
-}  
+  },
+  {
+    "dialect": "〜だがや",
+    "standardJapanese": "〜だよ",
+    "english": "sentence ending",
+    "region": "Nagoya",
+    "note": "Strong Nagoya marker. (Set 3)"
+  }
 ]
