@@ -227,11 +227,17 @@ const precomputeStyles = async (
 interface InteractiveCharProps {
   style: CharacterStyle;
   onExplode: () => void;
+  onCharacterSelect?: (char: string) => void;
   intrinsicSize: number;
 }
 
 const InteractiveChar = memo(
-  ({ style, onExplode, intrinsicSize }: InteractiveCharProps) => {
+  ({
+    style,
+    onExplode,
+    onCharacterSelect,
+    intrinsicSize,
+  }: InteractiveCharProps) => {
     const [animState, setAnimState] = useState<AnimState>('idle');
     const isAnimating = useRef(false);
 
@@ -239,6 +245,7 @@ const InteractiveChar = memo(
       if (isAnimating.current) return;
       isAnimating.current = true;
       onExplode();
+      onCharacterSelect?.(style.char);
 
       setAnimState('exploding');
 
@@ -253,7 +260,7 @@ const InteractiveChar = memo(
           }, 500);
         }, 1500);
       }, 300);
-    }, [onExplode]);
+    }, [onExplode, onCharacterSelect, style.char]);
 
     const getAnimationStyle = (): React.CSSProperties => {
       switch (animState) {
@@ -336,6 +343,7 @@ interface DecorationsProps {
   dimmedOpacityClass?: string;
   forceShow?: boolean;
   interactive?: boolean;
+  onCharacterSelect?: (char: string) => void;
   context?: 'main-menu' | 'mode-setup' | 'streak-milestone';
 }
 
@@ -360,6 +368,7 @@ const DecorationsInner = ({
   dimmedOpacityClass = DIMMED_OPACITY_CLASS,
   forceShow = false,
   interactive = false,
+  onCharacterSelect,
 }: DecorationsProps) => {
   const [styles, setStyles] = useState<CharacterStyle[]>([]);
   const [visibleCount, setVisibleCount] = useState<number>(() =>
@@ -462,6 +471,7 @@ const DecorationsInner = ({
           key={index}
           style={style}
           onExplode={handleExplode}
+          onCharacterSelect={onCharacterSelect}
           intrinsicSize={layoutConfig.cellSize}
         />
       ));
@@ -475,7 +485,13 @@ const DecorationsInner = ({
         />
       ));
     }
-  }, [styles, interactive, handleExplode, layoutConfig.cellSize]);
+  }, [
+    styles,
+    interactive,
+    handleExplode,
+    onCharacterSelect,
+    layoutConfig.cellSize,
+  ]);
 
   if (styles.length === 0) return null;
 
