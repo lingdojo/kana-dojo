@@ -3,6 +3,7 @@
 import React from 'react';
 import { cn } from '@/shared/utils/utils';
 import type { Category, CategoryWithCount } from '../types';
+import { formatResourceCount } from '../lib/formatResourceCount';
 
 export interface CategoryHeaderProps {
   /** Category data (can be with or without count) */
@@ -29,10 +30,7 @@ export function CategoryHeader({
 
   return (
     <header
-      className={cn(
-        'mb-12 border-b border-(--border-color) pb-12',
-        className,
-      )}
+      className={cn('mb-12 border-b border-(--border-color) pb-12', className)}
       role='banner'
     >
       <div className='flex flex-col gap-6 md:flex-row md:items-end md:justify-between'>
@@ -41,11 +39,9 @@ export function CategoryHeader({
             <span className='text-[10px] font-bold tracking-[0.3em] text-(--secondary-color) uppercase opacity-40'>
               Category Collection
             </span>
-            {count > 0 && (
-              <span className='font-mono text-[10px] text-(--secondary-color) opacity-40'>
-                / {count} items
-              </span>
-            )}
+            <span className='font-mono text-[10px] text-(--secondary-color) opacity-40'>
+              / {formatResourceCount(count)}
+            </span>
           </div>
           <h1 className='text-5xl leading-none font-black tracking-tighter text-(--main-color) md:text-7xl'>
             {category.name}
@@ -73,4 +69,3 @@ export function CategoryHeader({
     </header>
   );
 }
-
