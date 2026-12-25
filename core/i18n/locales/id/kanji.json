@@ -1,0 +1,66 @@
+{
+  "title": "Latihan Kanji",
+  "description": "Kuasai karakter Kanji Jepang",
+  "selection": {
+    "title": "Pilih Kanji",
+    "byLevel": "Berdasarkan Level JLPT",
+    "byCategory": "Berdasarkan Kategori",
+    "selectAll": "Pilih Semua",
+    "deselectAll": "Batalkan Semua Pilihan",
+    "levels": {
+      "n5": "JLPT N5",
+      "n4": "JLPT N4",
+      "n3": "JLPT N3",
+      "n2": "JLPT N2",
+      "n1": "JLPT N1"
+    }
+  },
+  "game": {
+    "title": "Permainan Kanji",
+    "start": "Mulai Permainan",
+    "pause": "Jeda",
+    "resume": "Lanjutkan",
+    "finish": "Selesai",
+    "nextQuestion": "Soal Berikutnya",
+    "submit": "Kirim Jawaban",
+    "score": "Skor: {{points}}",
+    "timeLeft": "Waktu tersisa: {{seconds}} detik",
+    "streak": "Rentetan benar: {{count}}",
+    "correct": "Benar!",
+    "incorrect": "Salah",
+    "showAnswer": "Tampilkan Jawaban",
+    "hint": "Petunjuk"
+  },
+  "modes": {
+    "pick": "Mode Pilih",
+    "reversePick": "Pilih Terbalik",
+    "input": "Mode Input",
+    "reverseInput": "Input Terbalik",
+    "description": {
+      "pick": "Lihat kanji, pilih artinya",
+      "reversePick": "Lihat arti, pilih kanjinya",
+      "input": "Lihat kanji, ketik artinya",
+      "reverseInput": "Lihat arti, ketik kanjinya"
+    }
+  },
+  "results": {
+    "title": "Hasil",
+    "congratulations": "Selamat!",
+    "correct": "Benar: {{count}}",
+    "incorrect": "Salah: {{count}}",
+    "accuracy": "Akurasi: {{percentage}}%",
+    "timeSpent": "Waktu yang dihabiskan: {{time}}",
+    "playAgain": "Main Lagi",
+    "backToMenu": "Kembali ke Menu"
+  },
+  "details": {
+    "meaning": "Arti",
+    "readings": "Cara Baca",
+    "onyomi": "On'yomi",
+    "kunyomi": "Kun'yomi",
+    "examples": "Contoh",
+    "strokes": "Goresan",
+    "radical": "Radikal",
+    "jlptLevel": "Level JLPT"
+  }
+}
