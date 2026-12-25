@@ -17,6 +17,7 @@ import {
   getDayOfWeek,
   getMonthName,
   formatDate,
+  parseDate,
 } from '../lib/streakCalculations';
 
 // Constant empty week array to avoid recreating on every render
@@ -104,7 +105,7 @@ function getFullWeekDays(days: string[]): (string | null)[] {
   // Get the start of the week (Monday) from the first day in days
   if (days.length === 0) return [...EMPTY_WEEK];
 
-  const firstDay = new Date(days[0]);
+  const firstDay = parseDate(days[0]);
   const dayOfWeek = firstDay.getDay();
   const mondayOffset = dayOfWeek === 0 ? -6 : 1 - dayOfWeek;
   const monday = new Date(firstDay);
