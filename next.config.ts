@@ -47,6 +47,9 @@ const cspReportOnly = [
 ].join('; ');
 
 const nextConfig: NextConfig = {
+  // The production Dockerfile copies `.next/standalone`
+  output: process.env.BUILD_STANDALONE === 'true' ? 'standalone' : undefined,
+
   // Automatically memoize eligible React components and hooks.
   reactCompiler: true,
 
