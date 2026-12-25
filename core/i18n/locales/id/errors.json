@@ -1,0 +1,33 @@
+{
+  "general": {
+    "unknownError": "Terjadi kesalahan yang tidak diketahui",
+    "networkError": "Kesalahan jaringan. Periksa koneksi Anda.",
+    "serverError": "Kesalahan server. Silakan coba lagi nanti.",
+    "notFound": "Tidak ditemukan",
+    "unauthorized": "Akses tidak sah",
+    "forbidden": "Akses terlarang",
+    "timeout": "Permintaan waktu habis"
+  },
+  "validation": {
+    "required": "Kolom ini wajib diisi",
+    "invalidFormat": "Format tidak valid",
+    "tooShort": "Input terlalu pendek",
+    "tooLong": "Input terlalu panjang",
+    "invalidEmail": "Alamat email tidak valid",
+    "invalidNumber": "Harus berupa angka",
+    "outOfRange": "Nilai di luar jangkauan"
+  },
+  "game": {
+    "noSelection": "Silakan pilih setidaknya satu item untuk memulai",
+    "loadFailed": "Gagal memuat data permainan",
+    "saveFailed": "Gagal menyimpan kemajuan",
+    "invalidAnswer": "Format jawaban tidak valid"
+  },
+  "data": {
+    "loadFailed": "Gagal memuat data",
+    "saveFailed": "Gagal menyimpan data",
+    "exportFailed": "Gagal mengekspor data",
+    "importFailed": "Gagal mengimpor data",
+    "invalidData": "Format data tidak valid"
+  }
+}

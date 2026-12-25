@@ -1,0 +1,67 @@
+{
+  "title": "Selamat datang di KanaDojo!",
+  "subtitle": "Mari personalisasi pengalaman belajar Anda",
+  "steps": {
+    "welcome": {
+      "demoCta": "Mainkan demo singkat"
+    },
+    "behavior": {
+      "title": "Atur Perilaku",
+      "subtitle": "Atur preferensi tampilan dan suara Anda",
+      "displayLanguage": {
+        "title": "Bahasa Tampilan",
+        "description": "Di menu pemilihan karakter, untuk bacaan, tampilkan:",
+        "romaji": "Romaji, Terjemahan 🇺🇸",
+        "kana": "Kana, Kanji 🇯🇵"
+      },
+      "soundEffects": {
+        "title": "Efek Suara",
+        "description": "Putar efek suara UI dan umpan balik:",
+        "on": "Aktif",
+        "off": "Nonaktif"
+      }
+    },
+    "themes": {
+      "title": "Pilih Tema Anda",
+      "subtitle": "Pilih tema yang sesuai dengan gaya Anda",
+      "randomTheme": "Tema Acak",
+      "moreInfo": "Lebih banyak tema tersedia di",
+      "preferences": "Preferensi"
+    },
+    "fonts": {
+      "title": "Pilih Font Anda",
+      "subtitle": "Pilih font yang sempurna untuk karakter",
+      "randomFont": "Font Acak",
+      "default": "(bawaan)",
+      "moreInfo": "Lebih banyak font tersedia di",
+      "preferences": "Preferensi"
+    },
+    "complete": {
+      "title": "Semua Siap!",
+      "subtitle": "KanaDojo Anda kini telah dipersonalisasi",
+      "canChange": "Anda selalu dapat mengubah pengaturan ini nanti di Preferensi.",
+      "happyLearning": "Selamat belajar!"
+    }
+  },
+  "features": {
+    "behavior": {
+      "title": "Atur Perilaku",
+      "description": "Atur bahasa tampilan dan preferensi suara"
+    },
+    "theme": {
+      "title": "Pilih Tema Anda",
+      "description": "Pilih tema yang sesuai dengan gaya Anda"
+    },
+    "font": {
+      "title": "Pilih Font Anda",
+      "description": "Pilih font yang sempurna untuk karakter"
+    }
+  },
+  "navigation": {
+    "previous": "Sebelumnya",
+    "back": "Kembali",
+    "next": "Berikutnya",
+    "getStarted": "Mulai",
+    "finishSetup": "Selesaikan Pengaturan"
+  }
+}
