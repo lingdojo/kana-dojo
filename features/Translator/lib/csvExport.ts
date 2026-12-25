@@ -1,5 +1,7 @@
 import type { TranslationEntry } from '../types';
 
+const UTF8_BOM = '\uFEFF';
+
 /**
  * Convert translation history to CSV format
  */
@@ -41,11 +43,21 @@ export function translateHistoryToCSV(entries: TranslationEntry[]): string {
  * Escape CSV field (handle quotes and commas)
  */
 function escapeCSVField(field: string): string {
-  // If field contains comma, newline, or quote, wrap in quotes and escape existing quotes
-  if (field.includes(',') || field.includes('\n') || field.includes('"')) {
+  // If field contains comma, line break, or quote, wrap in quotes and escape existing quotes.
+  // A lone carriage return ends a row just as a newline does.
+  if (/[",\r\n]/.test(field)) {
     return `"${field.replace(/"/g, '""')}"`;
   }
   return field;
+}
+
+/**
+ * Prefix CSV content with a UTF-8 byte order mark.
+ * Excel reads a CSV without one in the system code page, which turns kana and
+ * kanji into garbled text.
+ */
+export function withUtf8Bom(csvContent: string): string {
+  return csvContent.startsWith(UTF8_BOM) ? csvContent : UTF8_BOM + csvContent;
 }
 
 /**
@@ -56,7 +68,9 @@ export function downloadCSV(
   filename: string = 'translation-history.csv',
 ): void {
   // Create blob
-  const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+  const blob = new Blob([withUtf8Bom(csvContent)], {
+    type: 'text/csv;charset=utf-8;',
+  });
 
   // Create download link
   const link = document.createElement('a');
