@@ -1,0 +1,34 @@
+{
+  "pageTitle": "Blog",
+  "pageDescription": "Jelajahi kumpulan artikel belajar bahasa Jepang kami yang mencakup Hiragana, Katakana, Kanji, kosakata, tata bahasa, dan budaya Jepang.",
+  "metaTitle": "Blog - Artikel Belajar Bahasa Jepang | KanaDojo",
+  "metaDescription": "Jelajahi kumpulan artikel belajar bahasa Jepang kami yang mencakup Hiragana, Katakana, Kanji, kosakata, tata bahasa, dan budaya Jepang. Konten edukasi gratis untuk semua tingkat.",
+  "categories": {
+    "all": "Semua",
+    "hiragana": "Hiragana",
+    "katakana": "Katakana",
+    "kanji": "Kanji",
+    "vocabulary": "Kosakata",
+    "grammar": "Tata Bahasa",
+    "culture": "Budaya"
+  },
+  "filter": {
+    "label": "Saring pos berdasarkan kategori",
+    "noResults": "Tidak ada pos yang ditemukan di kategori ini."
+  },
+  "card": {
+    "readMore": "Baca selengkapnya tentang {title}"
+  },
+  "post": {
+    "by": "Oleh {author}",
+    "updated": "Diperbarui: {date}",
+    "readingTime": "{minutes} menit baca",
+    "tableOfContents": "Di halaman ini",
+    "relatedPosts": "Pos Terkait"
+  },
+  "difficulty": {
+    "beginner": "Pemula",
+    "intermediate": "Menengah",
+    "advanced": "Lanjutan"
+  }
+}

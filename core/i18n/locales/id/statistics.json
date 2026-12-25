@@ -1,0 +1,47 @@
+{
+  "title": "Statistik",
+  "description": "Kemajuan belajar dan statistik Anda",
+  "overview": {
+    "title": "Ringkasan",
+    "totalStudyTime": "Total Waktu Belajar",
+    "questionsAnswered": "Pertanyaan Dijawab",
+    "accuracy": "Akurasi Keseluruhan",
+    "currentStreak": "Rentetan Saat Ini",
+    "longestStreak": "Rentetan Terpanjang"
+  },
+  "charts": {
+    "dailyActivity": "Aktivitas Harian",
+    "accuracyOverTime": "Akurasi dari Waktu ke Waktu",
+    "progressByLevel": "Kemajuan per Tingkat",
+    "timeByDojo": "Waktu per Dojo"
+  },
+  "kana": {
+    "title": "Statistik Kana",
+    "mastered": "Dikuasai",
+    "learning": "Sedang Dipelajari",
+    "notStarted": "Belum Dimulai",
+    "hiraganaProgress": "Kemajuan Hiragana",
+    "katakanaProgress": "Kemajuan Katakana"
+  },
+  "kanji": {
+    "title": "Statistik Kanji",
+    "mastered": "Dikuasai",
+    "learning": "Sedang Dipelajari",
+    "notStarted": "Belum Dimulai",
+    "byLevel": "Menurut Tingkat JLPT"
+  },
+  "vocabulary": {
+    "title": "Statistik Kosakata",
+    "wordsLearned": "Kata Dipelajari",
+    "mastered": "Dikuasai",
+    "learning": "Sedang Dipelajari",
+    "byLevel": "Menurut Tingkat JLPT"
+  },
+  "performance": {
+    "title": "Kinerja",
+    "bestAccuracy": "Akurasi Terbaik",
+    "fastestTime": "Waktu Tercepat",
+    "longestSession": "Sesi Terlama",
+    "mostImproved": "Paling Berkembang"
+  }
+}

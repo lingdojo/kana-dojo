@@ -1,0 +1,287 @@
+{
+  "home": {
+    "title": "KanaDojo - Belajar Bahasa Jepang Hiragana, Katakana, Kanji & Kosakata Online",
+    "titleShort": "KanaDojo - Belajar Bahasa Jepang Online",
+    "description": "Kuasai bahasa Jepang dengan KanaDojo - platform yang menyenangkan, estetis, dan minimalis untuk belajar Hiragana, Katakana, Kanji, dan Kosakata. Berlatih dengan permainan interaktif, lacak kemajuan, dan sesuaikan pengalaman belajar Anda dengan lebih dari 100 tema.",
+    "descriptionShort": "Kuasai Hiragana, Katakana, Kanji & Kosakata bahasa Jepang dengan permainan interaktif, pelacakan kemajuan, dan opsi penyesuaian yang indah.",
+    "keywords": "belajar bahasa jepang 2025, belajar hiragana online, belajar katakana gratis, belajar kana cepat, belajar kanji gratis, pembangun kosakata jepang, latihan hiragana online, latihan katakana gratis, aplikasi latihan kanji, aplikasi belajar bahasa jepang 2025, pelajaran bahasa jepang online gratis, sistem tulisan jepang, persiapan JLPT 2025, pembelajaran bahasa jepang, kana dojo, alat belajar bahasa jepang, pelajaran bahasa jepang gratis, cara belajar hiragana, cara belajar katakana, cara belajar kanji, aplikasi belajar bahasa jepang terbaik, bahasa jepang untuk pemula 2025, belajar bahasa jepang online gratis, latihan aksara jepang, tabel hiragana katakana, kartu hafalan jepang online, pelajaran bahasa jepang interaktif, belajar bahasa jepang bergamifikasi, belajar mandiri bahasa jepang, permainan latihan bahasa jepang"
+  },
+  "kana": {
+    "title": "Kana Dojo - Belajar Hiragana & Katakana Bahasa Jepang per Tingkat",
+    "titleShort": "Kana Dojo - Belajar Hiragana & Katakana",
+    "description": "Kuasai Hiragana dan Katakana dengan permainan, kuis, dan latihan interaktif. Berlatih karakter kana Jepang per tingkat dengan umpan balik instan, pelacakan kemajuan, dan alur belajar yang ramah pemula.",
+    "keywords": "belajar kana, tabel kana, tabel kana jepang, hiragana dan katakana, latihan hiragana online, latihan katakana online, latihan aksara jepang, kuis kana, kartu hafalan kana, latihan kana, pelatihan pengenalan kana, latihan membaca kana, tabel hiragana dengan pelafalan, tabel katakana dengan pelafalan, latihan suku kata jepang, sistem tulisan jepang untuk pemula"
+  },
+  "learnHiragana": {
+    "title": "Belajar Hiragana - Tabel Hiragana Lengkap, Latihan & Praktik | KanaDojo",
+    "titleShort": "Belajar Hiragana",
+    "description": "Belajar Hiragana dengan cepat melalui latihan interaktif, kartu kana yang dapat dipilih, dan praktik terbimbing. Kuasai tabel hiragana lengkap, dakuon, dan yoon dengan umpan balik instan dan belajar yang fokus pada retensi.",
+    "keywords": "belajar hiragana, tabel hiragana, daftar hiragana, latihan hiragana, praktik hiragana, kuis hiragana, kartu hafalan hiragana, aksara hiragana jepang, panduan pelafalan hiragana, latihan membaca hiragana, hiragana untuk pemula, dakuon hiragana, yoon hiragana, tabel hiragana lengkap, menghafal hiragana cepat"
+  },
+  "learnKatakana": {
+    "title": "Belajar Katakana - Tabel Katakana Lengkap, Latihan & Praktik | KanaDojo",
+    "titleShort": "Belajar Katakana",
+    "description": "Belajar Katakana dengan cepat melalui latihan interaktif, kartu kana yang dapat dipilih, dan praktik terbimbing. Kuasai tabel katakana lengkap, dakuon, yoon, dan bunyi asing dengan umpan balik instan.",
+    "keywords": "belajar katakana, tabel katakana, daftar katakana, praktik katakana, latihan katakana, kuis katakana, kartu hafalan katakana, aksara katakana jepang, panduan pelafalan katakana, latihan membaca katakana, katakana untuk pemula, dakuon katakana, yoon katakana, bunyi asing katakana, tabel katakana lengkap"
+  },
+  "kanaBlitz": {
+    "title": "Kana Blitz - Uji Kecepatan Hiragana & Katakana Anda",
+    "titleShort": "Kana Blitz - Uji Kecepatan Anda",
+    "description": "Uji kecepatan pengenalan kana Jepang Anda dengan Kana Blitz. Tantang diri Anda dengan latihan berwaktu dan lacak kemajuan Anda.",
+    "keywords": "tes kecepatan kana, kecepatan hiragana, kecepatan katakana, latihan kana jepang, kartu hafalan kana, membaca cepat kana, kuis kana berwaktu, mengingat hiragana cepat, pengenalan katakana cepat, latihan kana"
+  },
+  "kanaGauntlet": {
+    "title": "Kana Gauntlet - Kuasai Setiap Karakter",
+    "titleShort": "Kana Gauntlet - Kuasai Setiap Karakter",
+    "description": "Kuasai setiap karakter Hiragana dan Katakana dengan Kana Gauntlet. Latihan menyeluruh untuk semua kana Jepang.",
+    "keywords": "penguasaan kana, penguasaan hiragana, penguasaan katakana, latihan kana menyeluruh"
+  },
+  "kanji": {
+    "title": "Kanji Dojo - Belajar Karakter Kanji Jepang per Tingkat JLPT",
+    "titleShort": "Kanji Dojo - Belajar Kanji Jepang",
+    "description": "Belajar kanji Jepang yang diatur menurut tingkat JLPT N5 hingga N1. Latih bacaan dan makna dengan latihan interaktif, pemilihan set cepat, dan pelacakan kemajuan.",
+    "keywords": "belajar kanji, karakter kanji jepang, latihan kanji online, kanji jlpt, kanji jlpt n5, kanji jlpt n4, kanji jlpt n3, kanji jlpt n2, kanji jlpt n1, kanji per tingkat, kuis kanji, kartu hafalan kanji, onyomi kunyomi, makna kanji, bacaan kanji, latihan pengenalan kanji, aplikasi belajar kanji"
+  },
+  "kanjiJlptN5": {
+    "title": "Daftar dan Latihan Kanji JLPT N5 - Belajar Kanji Pemula | KanaDojo",
+    "titleShort": "Latihan Kanji JLPT N5",
+    "description": "Pelajari kanji JLPT N5 dengan latihan interaktif, set per tingkat, dan umpan balik instan. Bangun pengenalan kanji pemula yang kuat dan akurasi membaca.",
+    "keywords": "kanji jlpt n5, daftar kanji n5, latihan kanji pemula, belajar kanji n5, kuis kanji n5, karakter n5 jepang, bacaan kanji n5, makna kanji n5, kartu hafalan kanji n5"
+  },
+  "kanjiJlptN4": {
+    "title": "Daftar dan Latihan Kanji JLPT N4 - Belajar Kanji Menengah | KanaDojo",
+    "titleShort": "Latihan Kanji JLPT N4",
+    "description": "Latih kanji JLPT N4 dengan set tingkat interaktif, kuis, dan pelacakan. Tingkatkan kecepatan mengingat kanji, bacaan, dan pengenalan makna.",
+    "keywords": "kanji jlpt n4, daftar kanji n4, latihan kanji n4, belajar kanji n4, kuis kanji n4, karakter n4 jepang, bacaan kanji n4, makna kanji n4, kartu hafalan kanji n4"
+  },
+  "kanjiJlptN3": {
+    "title": "Daftar dan Latihan Kanji JLPT N3 - Belajar Kanji Menengah | KanaDojo",
+    "titleShort": "Latihan Kanji JLPT N3",
+    "description": "Latih kanji JLPT N3 dengan pemilihan set yang terfokus dan kuis kanji interaktif. Perkuat pengenalan, bacaan, dan kesiapan ujian.",
+    "keywords": "kanji jlpt n3, daftar kanji n3, latihan kanji n3, belajar kanji n3, kuis kanji n3, karakter n3 jepang, bacaan kanji n3, makna kanji n3, kartu hafalan kanji n3"
+  },
+  "kanjiJlptN2": {
+    "title": "Daftar dan Latihan Kanji JLPT N2 - Belajar Kanji Lanjutan | KanaDojo",
+    "titleShort": "Latihan Kanji JLPT N2",
+    "description": "Pelajari kanji JLPT N2 dengan set tingkat lanjutan dan latihan interaktif. Tingkatkan akurasi membaca kanji tingkat tinggi dan daya ingat makna untuk persiapan ujian.",
+    "keywords": "kanji jlpt n2, daftar kanji n2, latihan kanji n2, belajar kanji n2, kuis kanji n2, karakter n2 jepang, bacaan kanji n2, makna kanji n2, kartu hafalan kanji n2"
+  },
+  "kanjiJlptN1": {
+    "title": "Daftar dan Latihan Kanji JLPT N1 - Kuasai Kanji Lanjutan | KanaDojo",
+    "titleShort": "Latihan Kanji JLPT N1",
+    "description": "Kuasai kanji JLPT N1 dengan latihan lanjutan yang terfokus dan praktik berbasis set. Latih pengenalan kanji tingkat tertinggi, bacaan, dan daya ingat makna.",
+    "keywords": "kanji jlpt n1, daftar kanji n1, latihan kanji n1, belajar kanji n1, kuis kanji n1, karakter n1 jepang, bacaan kanji n1, makna kanji n1, kartu hafalan kanji n1"
+  },
+  "kanjiBlitz": {
+    "title": "Kanji Blitz - Uji Kecepatan Pengenalan Kanji Anda",
+    "titleShort": "Kanji Blitz - Uji Kecepatan Anda",
+    "description": "Uji kecepatan pengenalan kanji Jepang Anda dengan Kanji Blitz. Latihan bertempo cepat untuk meningkatkan keterampilan kanji Anda.",
+    "keywords": "tes kecepatan kanji, pengenalan kanji, latihan kanji cepat, kartu hafalan kanji, latihan kanji, membaca cepat kanji, kuis kanji berwaktu, mengingat kanji cepat, membaca cepat kanji, latihan kanji JLPT"
+  },
+  "kanjiGauntlet": {
+    "title": "Kanji Gauntlet - Kuasai Setiap Karakter",
+    "titleShort": "Kanji Gauntlet - Kuasai Setiap Karakter",
+    "description": "Kuasai setiap karakter Kanji dengan Kanji Gauntlet. Latihan menyeluruh untuk semua tingkat JLPT.",
+    "keywords": "penguasaan kanji, latihan kanji menyeluruh, semua kanji JLPT"
+  },
+  "vocabulary": {
+    "title": "Vocabulary Dojo - Belajar Kata & Kosakata Jepang per Tingkat JLPT",
+    "titleShort": "Vocabulary Dojo - Belajar Kata Jepang",
+    "description": "Bangun kosakata Jepang per tingkat JLPT dengan latihan set interaktif, kuis, dan ulasan cepat. Latih makna, bacaan, dan penggunaan dari N5 hingga N1.",
+    "keywords": "belajar kosakata jepang, kosakata jlpt, kosakata per tingkat, kosakata jlpt n5, kosakata jlpt n4, kosakata jlpt n3, kosakata jlpt n2, kosakata jlpt n1, daftar kata jepang, kuis kosakata jepang, latihan kosakata online, kartu hafalan kosakata jepang, makna kata jepang, kosakata jepang pemula, kosakata jepang lanjutan"
+  },
+  "vocabularyJlptN5": {
+    "title": "Daftar dan Latihan Kosakata JLPT N5 - Belajar Kata Jepang Pemula | KanaDojo",
+    "titleShort": "Latihan Kosakata JLPT N5",
+    "description": "Latih kosakata JLPT N5 dengan set tingkat interaktif dan latihan singkat. Tingkatkan pengenalan kata, makna, dan daya ingat bacaan tingkat pemula.",
+    "keywords": "kosakata jlpt n5, daftar kata n5, kosakata jepang pemula, latihan kosakata n5, belajar kata jepang n5, kuis kosakata n5, makna kosakata n5"
+  },
+  "vocabularyJlptN4": {
+    "title": "Daftar dan Latihan Kosakata JLPT N4 - Kata Jepang Menengah | KanaDojo",
+    "titleShort": "Latihan Kosakata JLPT N4",
+    "description": "Latih kosakata JLPT N4 dengan kuis dan latihan berbasis set. Tingkatkan kecepatan mengingat kosakata, kepercayaan diri membaca, dan akurasi makna.",
+    "keywords": "kosakata jlpt n4, daftar kata n4, latihan kosakata n4, belajar kata jepang n4, kuis kosakata n4, makna kosakata n4"
+  },
+  "vocabularyJlptN3": {
+    "title": "Daftar dan Latihan Kosakata JLPT N3 - Belajar Bahasa Jepang Menengah | KanaDojo",
+    "titleShort": "Latihan Kosakata JLPT N3",
+    "description": "Pelajari kosakata JLPT N3 dengan latihan terfokus dan pemilihan set cepat. Bangun pengenalan dan retensi kata Jepang tingkat menengah yang lebih kuat.",
+    "keywords": "kosakata jlpt n3, daftar kata n3, latihan kosakata n3, belajar kata jepang n3, kuis kosakata n3, makna kosakata n3"
+  },
+  "vocabularyJlptN2": {
+    "title": "Daftar dan Latihan Kosakata JLPT N2 - Kata Jepang Lanjutan | KanaDojo",
+    "titleShort": "Latihan Kosakata JLPT N2",
+    "description": "Latih kosakata JLPT N2 dengan latihan interaktif lanjutan dan ulasan set. Tingkatkan daya ingat kata Jepang tingkat lebih tinggi dan pengenalan penggunaannya.",
+    "keywords": "kosakata jlpt n2, daftar kata n2, latihan kosakata n2, belajar kata jepang n2, kuis kosakata n2, makna kosakata n2"
+  },
+  "vocabularyJlptN1": {
+    "title": "Daftar dan Latihan Kosakata JLPT N1 - Kuasai Kosakata Jepang Lanjutan | KanaDojo",
+    "titleShort": "Latihan Kosakata JLPT N1",
+    "description": "Kuasai kosakata JLPT N1 dengan latihan lanjutan terfokus, praktik set, dan alur ulasan cepat untuk persiapan ujian bahasa Jepang tingkat tertinggi.",
+    "keywords": "kosakata jlpt n1, daftar kata n1, latihan kosakata n1, belajar kata jepang n1, kuis kosakata n1, makna kosakata n1"
+  },
+  "vocabularyBlitz": {
+    "title": "Vocabulary Blitz - Uji Kecepatan Kosakata Jepang Anda",
+    "titleShort": "Vocabulary Blitz - Uji Kecepatan Anda",
+    "description": "Uji kecepatan kosakata Jepang Anda dengan Vocabulary Blitz. Latihan pengenalan kata bertempo cepat.",
+    "keywords": "tes kecepatan kosakata, kata jepang, latihan kosakata cepat, kartu hafalan kosakata, latihan kata, membaca cepat bahasa jepang, kuis kosakata berwaktu, mengingat kata cepat, latihan kosakata JLPT, pengenalan kata jepang"
+  },
+  "vocabularyGauntlet": {
+    "title": "Vocabulary Gauntlet - Kuasai Setiap Kata",
+    "titleShort": "Vocabulary Gauntlet - Kuasai Setiap Kata",
+    "description": "Kuasai kosakata Jepang secara menyeluruh dengan Vocabulary Gauntlet. Latih semua kata JLPT.",
+    "keywords": "penguasaan kosakata, kosakata menyeluruh, semua kata JLPT"
+  },
+  "academy": {
+    "title": "Academy - Artikel Belajar Bahasa Jepang | KanaDojo",
+    "titleShort": "Academy - Artikel Belajar Bahasa Jepang",
+    "description": "Baca panduan dan artikel lengkap tentang belajar bahasa Jepang. Tips, trik, dan wawasan untuk menguasai Hiragana, Katakana, Kanji, dan Kosakata.",
+    "keywords": "panduan belajar bahasa jepang, tips bahasa jepang, panduan hiragana, panduan katakana, panduan kanji"
+  },
+  "preferences": {
+    "title": "Preferensi - Sesuaikan Pengalaman Belajar Anda",
+    "titleShort": "Preferensi - Sesuaikan KanaDojo",
+    "description": "Sesuaikan pengalaman belajar KanaDojo Anda. Pilih tema, font, dan atur preferensi belajar Anda.",
+    "keywords": "sesuaikan KanaDojo, preferensi belajar, tema, font"
+  },
+  "progress": {
+    "title": "Kemajuan - Lacak Statistik Belajar Bahasa Jepang Anda",
+    "titleShort": "Kemajuan - Statistik Belajar Anda",
+    "description": "Lacak kemajuan belajar bahasa Jepang Anda. Lihat statistik terperinci, pencapaian, dan tonggak belajar.",
+    "keywords": "kemajuan belajar, statistik bahasa jepang, analitik pembelajaran"
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi - Perlindungan Data Anda di KanaDojo",
+    "titleShort": "Kebijakan Privasi",
+    "description": "Pelajari bagaimana KanaDojo melindungi privasi Anda dan menangani data Anda. Komitmen kami terhadap privasi pengguna dan keamanan data.",
+    "keywords": "kebijakan privasi, perlindungan data, privasi pengguna"
+  },
+  "terms": {
+    "title": "Ketentuan Layanan - Panduan Penggunaan KanaDojo",
+    "titleShort": "Ketentuan Layanan",
+    "description": "Baca Ketentuan Layanan KanaDojo. Panduan untuk menggunakan platform belajar bahasa Jepang kami.",
+    "keywords": "ketentuan layanan, panduan penggunaan, syarat dan ketentuan"
+  },
+  "security": {
+    "title": "Kebijakan Keamanan - Bagaimana Kami Menjaga Keamanan KanaDojo",
+    "titleShort": "Kebijakan Keamanan",
+    "description": "Pelajari tindakan keamanan KanaDojo dan bagaimana kami melindungi platform serta pengguna kami.",
+    "keywords": "kebijakan keamanan, keamanan platform, keamanan data"
+  },
+  "credits": {
+    "title": "Kredit - Kontributor & Pendukung",
+    "titleShort": "Kredit",
+    "description": "Kenali para kontributor dan pendukung yang memungkinkan KanaDojo hadir. Komunitas pengembang, desainer, dan pendukung kami.",
+    "keywords": "kredit, kontributor, pendukung, komunitas"
+  },
+  "patchNotes": {
+    "title": "Catatan Patch - Pembaruan & Fitur Terbaru",
+    "titleShort": "Catatan Patch",
+    "description": "Tetap ikuti fitur, peningkatan, dan perbaikan bug KanaDojo terbaru. Lihat changelog dan riwayat pembaruan kami.",
+    "keywords": "catatan patch, pembaruan, changelog, fitur baru"
+  },
+  "faq": {
+    "title": "Pertanyaan yang Sering Diajukan - Bantuan & Dukungan KanaDojo",
+    "titleShort": "FAQ - Bantuan & Dukungan",
+    "description": "FAQ KanaDojo: jawaban jelas tentang belajar Hiragana, Katakana, Kanji, dan kosakata JLPT secara online. Pelajari cara kerja pelacakan kemajuan, mode latihan mana yang sebaiknya digunakan, detail privasi/penyimpanan data, dan jalur belajar pemula terbaik.",
+    "keywords": "faq kanadojo, faq belajar bahasa jepang, faq belajar hiragana, faq belajar katakana, faq belajar kanji, pertanyaan latihan kana, pertanyaan latihan kanji, faq persiapan JLPT, rencana belajar jlpt n5, latihan kosakata jepang, cara belajar bahasa jepang online, bantuan aplikasi belajar bahasa jepang, cara menggunakan kanadojo, latihan kartu hafalan kana, latihan mengetik kana, pengenalan vs daya ingat, pelacakan kemajuan belajar bahasa jepang, kemajuan tersimpan di peramban lokal, belajar bahasa jepang tanpa akun, situs belajar bahasa jepang gratis, pemecahan masalah belajar bahasa jepang"
+  },
+  "experiments": {
+    "title": "Eksperimen - Jelajahi Metode Belajar Alternatif",
+    "titleShort": "Eksperimen",
+    "description": "Jelajahi fitur eksperimental dan metode belajar alternatif untuk bahasa Jepang. Coba cara baru untuk berlatih dan belajar.",
+    "keywords": "eksperimen, pembelajaran alternatif, metode latihan bahasa jepang"
+  },
+  "translate": {
+    "title": "Penerjemah Inggris ke Jepang & Jepang ke Inggris | KanaDojo",
+    "titleShort": "Penerjemah Bahasa Jepang dengan Romaji",
+    "description": "Penerjemah bahasa Jepang online gratis untuk teks Inggris ke Jepang dan Jepang ke Inggris. Termasuk dukungan pelafalan romaji untuk terjemahan hiragana, katakana, dan kanji.",
+    "keywords": "penerjemah inggris ke jepang, penerjemah jepang ke inggris, penerjemah bahasa jepang gratis, penerjemah bahasa jepang online, terjemahan inggris ke jepang, terjemahan jepang ke inggris, penerjemah bahasa jepang dengan romaji, penerjemah teks jepang, hiragana ke inggris, katakana ke inggris, kanji ke inggris, penerjemah romaji, jepang ke romaji, terjemahkan bahasa jepang anime, penerjemah nama jepang"
+  },
+  "zen": {
+    "title": "Mode Zen - Latihan Bahasa Jepang Tanpa Gangguan",
+    "titleShort": "Mode Zen",
+    "description": "Berlatih bahasa Jepang di lingkungan minimalis tanpa gangguan. Fokus pada pembelajaran Anda dengan Mode Zen.",
+    "keywords": "mode zen, latihan terfokus, belajar minimalis, tanpa gangguan"
+  },
+  "kanaTrain": {
+    "title": "Latihan Kana - Praktik Hiragana & Katakana",
+    "titleShort": "Latihan Kana",
+    "description": "Latih kemampuan Hiragana dan Katakana Anda dengan sesi latihan terstruktur. Bangun memori otot dan tingkatkan pengenalan.",
+    "keywords": "latihan kana, praktik hiragana, praktik katakana, belajar terstruktur"
+  },
+  "kanjiTrain": {
+    "title": "Latihan Kanji - Praktik Kanji Jepang",
+    "titleShort": "Latihan Kanji",
+    "description": "Latih pengenalan dan penulisan Kanji Anda dengan sesi latihan terstruktur. Kuasai karakter Jepang secara bertahap.",
+    "keywords": "latihan kanji, praktik kanji, belajar kanji terstruktur"
+  },
+  "vocabularyTrain": {
+    "title": "Latihan Kosakata - Praktik Kata Jepang",
+    "titleShort": "Latihan Kosakata",
+    "description": "Latih kosakata Jepang Anda dengan sesi latihan terstruktur. Pelajari dan ingat kata baru secara efektif.",
+    "keywords": "latihan kosakata, praktik kata, belajar kosakata terstruktur, latihan kosakata jepang, retensi kata, kosakata repetisi berjarak, latihan kosakata, latihan kosakata JLPT"
+  },
+  "kanaSubset": {
+    "hiraganaBase": {
+      "title": "Karakter Dasar Hiragana (あ-わ) - Belajar Hiragana Dasar | KanaDojo",
+      "titleShort": "Karakter Dasar Hiragana",
+      "description": "Kuasai 46 karakter Hiragana dasar (あいうえお, かきくけこ, さしすせそ, dll.). Panduan referensi lengkap dengan romanisasi untuk semua hiragana Jepang mendasar.",
+      "keywords": "hiragana dasar, dasar hiragana, tabel hiragana, あいうえお, referensi hiragana, belajar dasar hiragana, aksara jepang hiragana, romanisasi hiragana"
+    },
+    "hiraganaDakuon": {
+      "title": "Hiragana Dakuon (が-ぽ) - Karakter Hiragana Berbunyi | KanaDojo",
+      "titleShort": "Karakter Hiragana Dakuon",
+      "description": "Pelajari karakter berbunyi Hiragana Dakuon dan Handakuon (がぎぐげご, ざじずぜぞ, だぢづでど, ばびぶべぼ, ぱぴぷぺぽ). Kuasai semua 25 hiragana berbunyi dengan panduan pelafalan.",
+      "keywords": "hiragana dakuon, hiragana berbunyi, hiragana dengan dakuten, がぎぐげご, hiragana handakuon, ばびぶべぼ, ぱぴぷぺぽ, karakter hiragana berbunyi"
+    },
+    "hiraganaYoon": {
+      "title": "Hiragana Yoon (きゃ-りょ) - Karakter Hiragana Gabungan | KanaDojo",
+      "titleShort": "Karakter Hiragana Yoon",
+      "description": "Kuasai karakter kombinasi Hiragana Yoon (きゃきゅきょ, しゃしゅしょ, ちゃちゅちょ, dll.). Pelajari semua 33 bunyi hiragana gabungan dengan romanisasi.",
+      "keywords": "hiragana yoon, hiragana gabungan, kombinasi hiragana, きゃきゅきょ, しゃしゅしょ, ちゃちゅちょ, digraf hiragana, yoon hiragana"
+    },
+    "katakanaBase": {
+      "title": "Karakter Dasar Katakana (ア-ワ) - Belajar Katakana Dasar | KanaDojo",
+      "titleShort": "Karakter Dasar Katakana",
+      "description": "Kuasai 46 karakter Katakana dasar (アイウエオ, カキクケコ, サシスセソ, dll.). Panduan referensi lengkap dengan romanisasi untuk semua katakana Jepang mendasar.",
+      "keywords": "katakana dasar, dasar katakana, tabel katakana, アイウエオ, referensi katakana, belajar dasar katakana, aksara jepang katakana, romanisasi katakana"
+    },
+    "katakanaDakuon": {
+      "title": "Katakana Dakuon (ガ-ポ) - Karakter Katakana Berbunyi | KanaDojo",
+      "titleShort": "Karakter Katakana Dakuon",
+      "description": "Pelajari karakter berbunyi Katakana Dakuon dan Handakuon (ガギグゲゴ, ザジズゼゾ, ダヂヅデド, バビブベボ, パピプペポ). Kuasai semua 25 katakana berbunyi dengan panduan pelafalan.",
+      "keywords": "katakana dakuon, katakana berbunyi, katakana dengan dakuten, ガギグゲゴ, katakana handakuon, バビブベボ, パピプペポ, karakter katakana berbunyi"
+    },
+    "katakanaYoon": {
+      "title": "Katakana Yoon (キャ-リョ) - Karakter Katakana Gabungan | KanaDojo",
+      "titleShort": "Karakter Katakana Yoon",
+      "description": "Kuasai karakter kombinasi Katakana Yoon (キャキュキョ, シャシュショ, チャチュチョ, dll.). Pelajari semua 33 bunyi katakana gabungan dengan romanisasi.",
+      "keywords": "katakana yoon, katakana gabungan, kombinasi katakana, キャキュキョ, シャシュショ, チャチュチョ, digraf katakana, yoon katakana"
+    },
+    "katakanaForeign": {
+      "title": "Bunyi Asing Katakana (ファ-ウィ) - Katakana Lanjutan | KanaDojo",
+      "titleShort": "Bunyi Asing Katakana",
+      "description": "Pelajari karakter Katakana lanjutan untuk kata serapan asing (ファ, フィ, ウィ, ウェ, dll.). Kuasai kombinasi katakana khusus yang digunakan dalam bahasa Jepang modern.",
+      "keywords": "bunyi asing katakana, katakana lanjutan, kata serapan katakana, ファフィ, ウィウェ, katakana khusus, katakana modern, katakana kata asing"
+    }
+  },
+  "hiraganaPractice": {
+    "title": "Praktik Hiragana - Belajar Hiragana Cepat | KanaDojo",
+    "titleShort": "Praktik Hiragana",
+    "description": "Latih Hiragana Jepang dengan latihan dan permainan interaktif. Pelajari tabel hiragana, tingkatkan kecepatan membaca, dan bangun kepercayaan diri dengan umpan balik instan.",
+    "keywords": "praktik hiragana, latihan hiragana, belajar hiragana, tabel hiragana, latihan hiragana, kuis hiragana, permainan hiragana, hiragana jepang"
+  },
+  "katakanaPractice": {
+    "title": "Praktik Katakana - Belajar Katakana Cepat | KanaDojo",
+    "titleShort": "Praktik Katakana",
+    "description": "Latih Katakana Jepang dengan latihan dan permainan interaktif. Kuasai katakana dengan cepat dengan umpan balik instan dan pelacakan kemajuan.",
+    "keywords": "praktik katakana, latihan katakana, belajar katakana, tabel katakana, latihan katakana, kuis katakana, permainan katakana, katakana jepang"
+  },
+  "kanjiPractice": {
+    "title": "Praktik Kanji - Belajar Kanji per Tingkat JLPT | KanaDojo",
+    "titleShort": "Praktik Kanji",
+    "description": "Latih Kanji Jepang per tingkat JLPT dengan pelatihan interaktif. Tingkatkan pengenalan, bacaan, dan retensi dengan latihan cepat dan pelacakan kemajuan.",
+    "keywords": "praktik kanji, latihan kanji, belajar kanji, kanji jlpt, kanji per tingkat, latihan kanji, kuis kanji, kanji jepang"
+  }
+}
