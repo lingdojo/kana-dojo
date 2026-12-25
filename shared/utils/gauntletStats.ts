@@ -238,14 +238,13 @@ export const getOverallStats = async (
   const data = await loadData();
   const totals = data.lifetimeTotals[dojoType];
 
-  // Fastest time still comes from stored sessions (best times are also tracked separately)
-  const completedSessions = data.sessions.filter(
-    s => s.dojoType === dojoType && s.completed,
-  );
-  const fastestTime =
-    completedSessions.length > 0
-      ? Math.min(...completedSessions.map(s => s.totalTimeMs))
-      : null;
+  const times = [
+    ...Object.values(data.bestTimes[dojoType]),
+    ...data.sessions
+      .filter(s => s.dojoType === dojoType && s.completed)
+      .map(s => s.totalTimeMs),
+  ];
+  const fastestTime = times.length > 0 ? Math.min(...times) : null;
 
   return {
     totalSessions: totals.totalSessions,
@@ -278,4 +277,3 @@ export const formatTime = (ms: number): string => {
   }
   return `${seconds}.${centis.toString().padStart(2, '0')}s`;
 };
-
