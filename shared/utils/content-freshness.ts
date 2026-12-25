@@ -11,7 +11,7 @@ export function formatLastUpdated(date: Date | string): string {
   const dateObj = typeof date === 'string' ? new Date(date) : date;
   const now = new Date();
   const diffMs = now.getTime() - dateObj.getTime();
-  const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+  const diffDays = Math.max(0, Math.floor(diffMs / (1000 * 60 * 60 * 24)));
 
   // If updated today
   if (diffDays === 0) {
@@ -217,9 +217,7 @@ export function getUpdateRecommendation(date: Date | string): {
 /**
  * Generate a "Last Updated" badge component props
  */
-export function generateLastUpdatedBadgeProps(
-  modifiedDate: Date | string,
-): {
+export function generateLastUpdatedBadgeProps(modifiedDate: Date | string): {
   text: string;
   isFresh: boolean;
   variant: 'success' | 'warning' | 'default';

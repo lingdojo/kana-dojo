@@ -35,7 +35,21 @@ try {
 export default defineConfig({
   test: {
     environment: 'jsdom',
+    environmentOptions: {
+      jsdom: {
+        // A non-opaque origin is required for localStorage to be available.
+        url: 'http://localhost:3000',
+      },
+    },
     globals: true,
+    setupFiles: ['vitest.setup.ts'],
+    server: {
+      deps: {
+        // Inline next-intl so vite can resolve its extensionless
+        // 'next/navigation' import via the alias below.
+        inline: ['next-intl'],
+      },
+    },
     include: ['**/*.test.ts', '**/*.test.tsx'],
     ...(storybookTest && playwright
       ? {
@@ -69,8 +83,14 @@ export default defineConfig({
       : {}),
   },
   resolve: {
-    alias: {
-      '@': path.resolve(dirname, '.'),
-    },
+    alias: [
+      {
+        // next-intl imports 'next/navigation' without an extension, which
+        // vite's ESM resolver cannot map to next/navigation.js.
+        find: /^next\/navigation$/,
+        replacement: 'next/navigation.js',
+      },
+      { find: '@', replacement: path.resolve(dirname, '.') },
+    ],
   },
 });
