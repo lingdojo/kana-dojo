@@ -4,6 +4,7 @@ import { CircleCheck, RotateCcw, Flag } from 'lucide-react';
 import clsx from 'clsx';
 import { ActionButton } from '@/shared/ui/components/ActionButton';
 import { useClick } from '@/shared/hooks/generic/useAudio';
+import { useInputPreferences } from '@/features/Preferences';
 
 // Toggle between new SVG check icon (true) and old CircleCheck icon (false)
 const USE_NEW_CHECK_ICON = true;
@@ -43,6 +44,7 @@ export const GameBottomBar = ({
   wrongFeedbackSignal,
 }: GameBottomBarProps) => {
   const { playClick } = useClick();
+  const { autoAdvance } = useInputPreferences();
 
   const isCorrect = state === 'correct';
   const isWrong = state === 'wrong';
@@ -100,6 +102,16 @@ export const GameBottomBar = ({
       setHideWrongFeedback(true);
     }
   }, [state, clearWrongFeedbackSignal]);
+
+  useEffect(() => {
+  if (!autoAdvance || state !== 'correct') return;
+
+  const timer = setTimeout(() => {
+    onAction();
+  }, 900);
+
+  return () => clearTimeout(timer);
+}, [autoAdvance, state, onAction]);
 
   return (
     <div

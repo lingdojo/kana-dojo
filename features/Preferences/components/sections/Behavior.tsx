@@ -1,7 +1,7 @@
 'use client';
 import usePreferencesStore from '@/features/Preferences/store/usePreferencesStore';
 import { useClick } from '@/shared/hooks/generic/useAudio';
-import { AudioLines, Ellipsis, Settings2, VolumeX, Volume2 } from 'lucide-react';
+import { AudioLines, Ellipsis, FastForward, Settings2, VolumeX, Volume2 } from 'lucide-react';
 import { useJapaneseTTS } from '@/features/Preferences/hooks/useJapaneseTTS';
 import { ActionButton } from '@/shared/ui/components/ActionButton';
 import CollapsibleSection from '../shared/CollapsibleSection';
@@ -40,6 +40,12 @@ const Behavior = ({ useNewIconDesign = false }: BehaviorProps) => {
   );
   const setShowExperimentalModes = usePreferencesStore(
     state => state.setShowExperimentalModes,
+  );
+  const autoAdvance = usePreferencesStore(
+    state => state.autoAdvance,
+  );
+  const setAutoAdvance = usePreferencesStore(
+    state => state.setAutoAdvance,
   );
 
   // Unused but kept for future TTS voice panel
@@ -126,6 +132,28 @@ const Behavior = ({ useNewIconDesign = false }: BehaviorProps) => {
           ),
           selectedWhen: true,
           onClick: () => setSilentMode(true),
+        },
+      ],
+    },
+    {
+      section: 'core',
+      label: 'Auto-advance to the next question on correct answer:',
+      value: autoAdvance,
+      choices: [
+        {
+          label: (
+            <>
+              <span>on</span>
+              <FastForward size={20} className='mb-0.5' />
+            </>
+          ),
+          selectedWhen: true,
+          onClick: () => setAutoAdvance(true),
+        },
+        {
+          label: <span>off</span>,
+          selectedWhen: false,
+          onClick: () => setAutoAdvance(false),
         },
       ],
     },

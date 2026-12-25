@@ -22,6 +22,9 @@ interface PreferencesState {
   hotkeysOn: boolean;
   setHotkeys: (hotkeys: boolean) => void;
 
+  autoAdvance: boolean;
+  setAutoAdvance: (autoAdvance: boolean) => void;
+
   // Pronunciation settings
   pronunciationEnabled: boolean;
   setPronunciationEnabled: (enabled: boolean) => void;
@@ -79,6 +82,8 @@ const usePreferencesStore = create<PreferencesState>()(
       setSilentMode: silent => set({ silentMode: silent }),
       hotkeysOn: true,
       setHotkeys: hotkeys => set({ hotkeysOn: hotkeys }),
+      autoAdvance: false,
+      setAutoAdvance: autoAdvance => set({ autoAdvance }),
 
       // Pronunciation settings
       pronunciationEnabled: true,
