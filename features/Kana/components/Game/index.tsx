@@ -185,7 +185,7 @@ const Game = () => {
       <div
         key={sessionNonce}
         className={clsx(
-          'flex min-h-[100dvh] max-w-[100dvw] flex-col items-center gap-8 px-2 md:gap-12 md:px-0',
+          'relative flex min-h-[100dvh] max-w-[100dvw] flex-col items-center gap-8 px-2 md:gap-12 md:px-0',
         )}
       >
         {showStats && <SessionStats />}
