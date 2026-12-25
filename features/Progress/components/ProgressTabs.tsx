@@ -4,7 +4,8 @@ import { motion } from 'framer-motion';
 import SimpleProgress from './SimpleProgress';
 import StreakProgress from './StreakProgress';
 import AchievementProgress from '@/features/Achievements/components';
-import { TrendingUp, Flame, Trophy } from 'lucide-react';
+import SessionHistoryProgress from './history/SessionHistoryProgress';
+import { TrendingUp, Flame, Trophy, History } from 'lucide-react';
 import { useClick } from '@/shared/hooks/generic/useAudio';
 import { cn } from '@/shared/utils/utils';
 import dynamic from 'next/dynamic';
@@ -22,7 +23,7 @@ const DevAchievementPreview = isDevOrPreview
     )
   : null;
 
-type ViewType = 'statistics' | 'streak' | 'achievements';
+type ViewType = 'statistics' | 'streak' | 'achievements' | 'history';
 
 const viewOptions: { value: ViewType; label: string; icon: React.ReactNode }[] =
   [
@@ -41,6 +42,11 @@ const viewOptions: { value: ViewType; label: string; icon: React.ReactNode }[] =
       label: 'Achievements',
       icon: <Trophy className='h-5 w-5' />,
     },
+    {
+      value: 'history',
+      label: 'History',
+      icon: <History className='h-5 w-5' />,
+    },
   ];
 
 const ProgressTabsContent = () => {
@@ -56,7 +62,7 @@ const ProgressTabsContent = () => {
   useEffect(() => {
     if (
       tabParam &&
-      ['statistics', 'streak', 'achievements'].includes(tabParam)
+      ['statistics', 'streak', 'achievements', 'history'].includes(tabParam)
     ) {
       setCurrentView(tabParam);
     }
@@ -182,6 +188,7 @@ const ProgressTabsContent = () => {
         {currentView === 'statistics' && <SimpleProgress />}
         {currentView === 'streak' && <StreakProgress />}
         {currentView === 'achievements' && <AchievementProgress />}
+        {currentView === 'history' && <SessionHistoryProgress />}
       </div>
     </div>
   );
