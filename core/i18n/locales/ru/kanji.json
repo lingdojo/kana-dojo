@@ -1,0 +1,66 @@
+{
+  "title": "Тренировка кандзи",
+  "description": "Освой японские иероглифы кандзи",
+  "selection": {
+    "title": "Выбери кандзи",
+    "byLevel": "По уровню JLPT",
+    "byCategory": "По категории",
+    "selectAll": "Выбрать все",
+    "deselectAll": "Отменить выбор",
+    "levels": {
+      "n5": "JLPT N5",
+      "n4": "JLPT N4",
+      "n3": "JLPT N3",
+      "n2": "JLPT N2",
+      "n1": "JLPT N1"
+    }
+  },
+  "game": {
+    "title": "Игра с кандзи",
+    "start": "Начать игру",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "finish": "Завершить",
+    "nextQuestion": "Следующий вопрос",
+    "submit": "Ответить",
+    "score": "Счёт: {{points}}",
+    "timeLeft": "Осталось: {{seconds}} с",
+    "streak": "Подряд: {{count}}",
+    "correct": "Правильно!",
+    "incorrect": "Неправильно",
+    "showAnswer": "Показать ответ",
+    "hint": "Подсказка"
+  },
+  "modes": {
+    "pick": "Режим выбора",
+    "reversePick": "Обратный выбор",
+    "input": "Режим ввода",
+    "reverseInput": "Обратный ввод",
+    "description": {
+      "pick": "Смотри на кандзи и выбирай значение",
+      "reversePick": "Смотри на значение и выбирай кандзи",
+      "input": "Смотри на кандзи и вводи значение",
+      "reverseInput": "Смотри на значение и вводи кандзи"
+    }
+  },
+  "results": {
+    "title": "Результаты",
+    "congratulations": "Поздравляем!",
+    "correct": "Верно: {{count}}",
+    "incorrect": "Неверно: {{count}}",
+    "accuracy": "Точность: {{percentage}}%",
+    "timeSpent": "Время: {{time}}",
+    "playAgain": "Играть снова",
+    "backToMenu": "В главное меню"
+  },
+  "details": {
+    "meaning": "Значение",
+    "readings": "Чтения",
+    "onyomi": "Онъёми",
+    "kunyomi": "Кунъёми",
+    "examples": "Примеры",
+    "strokes": "Черты",
+    "radical": "Ключ",
+    "jlptLevel": "Уровень JLPT"
+  }
+}

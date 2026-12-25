@@ -1,0 +1,33 @@
+{
+  "title": "Достижения",
+  "description": "Следи за прогрессом и получай достижения",
+  "unlocked": "Открытые",
+  "locked": "Закрытые",
+  "progress": "Прогресс: {{current}}/{{total}}",
+  "earnedOn": "Получено {{date}}",
+  "categories": {
+    "all": "Все",
+    "kana": "Кана",
+    "kanji": "Кандзи",
+    "vocabulary": "Лексика",
+    "general": "Общие",
+    "special": "Особые"
+  },
+  "rarity": {
+    "common": "Обычное",
+    "rare": "Редкое",
+    "epic": "Эпическое",
+    "legendary": "Легендарное"
+  },
+  "notifications": {
+    "achievementUnlocked": "Достижение получено!",
+    "congratulations": "Поздравляем!",
+    "youEarned": "Получено"
+  },
+  "stats": {
+    "totalAchievements": "Всего достижений",
+    "unlockedAchievements": "Получено",
+    "completionRate": "Процент выполнения",
+    "recentAchievements": "Последние достижения"
+  }
+}
