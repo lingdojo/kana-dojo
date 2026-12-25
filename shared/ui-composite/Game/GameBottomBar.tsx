@@ -111,6 +111,13 @@ export const GameBottomBar = ({
         className,
       )}
     >
+      <div role='status' aria-live='polite' aria-atomic='true' className='sr-only'>
+        {showFeedback && (
+          <span key={isWrong ? wrongFeedbackSignal : undefined}>
+            {displayTitle} {feedbackContent}
+          </span>
+        )}
+      </div>
       {/* Feedback Container: Hidden on mobile when no feedback, always visible on desktop */}
       <div
         className={clsx(
@@ -163,7 +170,7 @@ export const GameBottomBar = ({
               </svg>
             </div>
           )}
-          <p className='flex flex-col'>
+          <p aria-hidden='true' className='flex flex-col'>
             <span className='text-lg text-(--secondary-color) sm:text-xl'>
               {frozenTitle}
             </span>
