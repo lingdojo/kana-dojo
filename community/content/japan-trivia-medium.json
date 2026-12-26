@@ -319,13 +319,13 @@
     "correctIndex": 0
   },
   {
-  "question": "What is the Japanese term for a traditional inn?",
+  "question": "Which Japanese city hosted the 1998 Winter Olympics?",
   "difficulty": "medium",
   "answers": [
-    "Ryokan",
-    "Izakaya",
-    "Minshuku",
-    "Tateyama"
+    "Nagano",
+    "Sapporo",
+    "Niigata",
+    "Sendai"
   ],
   "correctIndex": 0
 }
