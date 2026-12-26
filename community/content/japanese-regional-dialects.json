@@ -439,5 +439,40 @@
   "english": "sentence ending",
   "region": "Nagoya",
   "note": "Strong Nagoya marker. (Set 1)"
-  }
-]
+  },
+  {
+  "dialect": "〜へん",
+  "standardJapanese": "〜ない",
+  "english": "negative form",
+  "region": "Kansai",
+  "note": "Example: 食べへん = 食べない。 (Set 3)"
+  },
+  {
+    "dialect": "いけん",
+    "standardJapanese": "いけない",
+    "english": "no/cannot",
+    "region": "Chugoku",
+    "note": "Prohibitive nuance. (Set 5)"
+  },
+  {
+  "dialect": "〜へん",
+  "standardJapanese": "〜ない",
+  "english": "negative form",
+  "region": "Kansai",
+  "note": "Example: 食べへん = 食べない。 (Set 2)"
+  },
+  {
+  "dialect": "ほんま",
+  "standardJapanese": "本当に",
+  "english": "really",
+  "region": "Kansai",
+  "note": "Very common in Osaka/Kyoto speech. (Set 3)"
+},
+{
+  "dialect": "なんくるないさ",
+  "standardJapanese": "なんとかなる",
+  "english": "it'll work out",
+  "region": "Okinawa",
+  "note": "Famous Okinawan resilience phrase. (Set 2)"
+}
+]  
