@@ -162,6 +162,15 @@ npm run check
 
 ### Japanese Language Libraries
 
+## First Contribution Ideas
+
+New to open source? Start with one of these:
+- Fix a typo or unclear sentence in the docs
+- Improve button text or section copy in [app/page.tsx](app/page.tsx)
+- Add a small accessibility improvement
+- Suggest a clearer setup step for beginners
+---
+
 - [Kuroshiro](https://github.com/hexenq/kuroshiro) — Japanese text conversion and romanization.
 - [Kuromoji](https://github.com/takuyaa/kuromoji.js) — Japanese tokenizer used for text analysis.
 - [Wanakana](https://github.com/WaniKani/WanaKana) — kana and romaji transliteration helpers.
