@@ -218,7 +218,7 @@ const MainMenu = () => {
               )}
               onClick={() => {
                 playClick();
-                window.open('https://discord.gg/CyvBNNrSmb', '_blank');
+                window.open('https://discord.gg/MEqeeUhNtB', '_blank');
               }}
             />
             <FontAwesomeIcon
