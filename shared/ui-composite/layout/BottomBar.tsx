@@ -40,7 +40,7 @@ type SocialLink = {
 const socialLinks: SocialLink[] = [
   {
     icon: faDiscord,
-    url: 'https://discord.gg/CyvBNNrSmb',
+    url: 'https://discord.gg/MEqeeUhNtB',
     type: 'fontawesome',
   },
   {

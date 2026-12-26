@@ -90,7 +90,7 @@ Here’s how to keep things tidy:
    Use [Conventional Commits](https://www.conventionalcommits.org/) — it keeps the history neat.
 
    ```bash
-   feat(theme): add random theme shuffle
+   feat(ui): improve keyboard navigation
    fix(vocab): correct typo in N5 wordlist
    docs(readme): update setup instructions
    ```
