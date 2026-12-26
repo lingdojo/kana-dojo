@@ -413,18 +413,18 @@
     "note": "Reason marker in Kyushu. (Set 5)"
   },
   {
-  "dialect": "ぶち",
-  "standardJapanese": "とても",
-  "english": "very",
-  "region": "Yamaguchi/Hiroshima",
-  "note": "Regional intensifier. (Set 6)"
+    "dialect": "ぶち",
+    "standardJapanese": "とても",
+    "english": "very",
+    "region": "Yamaguchi/Hiroshima",
+    "note": "Regional intensifier. (Set 6)"
   },
   {
-  "dialect": "よか",
-  "standardJapanese": "いい",
-  "english": "good",
-  "region": "Kyushu",
-  "note": "Common Kyushu replacement. (Set 3)"
+    "dialect": "よか",
+    "standardJapanese": "いい",
+    "english": "good",
+    "region": "Kyushu",
+    "note": "Common Kyushu replacement. (Set 3)"
   },
   {
     "dialect": "よか",
@@ -439,5 +439,12 @@
   "english": "sentence ending",
   "region": "Nagoya",
   "note": "Strong Nagoya marker. (Set 1)"
-  }
+  },
+  {
+  "dialect": "なんでやねん",
+  "standardJapanese": "何でだよ",
+  "english": "What are you talking about?!",
+  "region": "Kansai",
+  "note": "Classic comedic retort (tsukkomi). (Set 2)"
+}
 ]

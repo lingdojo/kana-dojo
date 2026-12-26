@@ -207,6 +207,21 @@
       "rating": 4.4,
       "featured": false,
       "notes": "Traditional Japanese stories with audio."
+    },
+    {
+      "id": "bunko",
+      "name": "Bunko",
+      "description": "AI-generated learner editions of Japanese classics with reading support.",
+      "descriptionLong": "Bunko offers free learner editions of public-domain Japanese classics with furigana, sentence-by-sentence English translations, and vocabulary and grammar notes. Its adaptations and translations are AI-generated and may contain errors.",
+      "category": "reading",
+      "subcategory": "graded-readers",
+      "tags": ["classics", "furigana", "free", "intermediate", "ai-generated"],
+      "difficulty": "intermediate",
+      "priceType": "free",
+      "platforms": ["web"],
+      "url": "https://bunko.ai/works/gongitsune/easy-n3/",
+      "featured": false,
+      "notes": "Some vocabulary and grammar may exceed N3. AI-generated content should be checked against reliable references."
     }
   ]
 }
