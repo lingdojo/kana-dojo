@@ -297,17 +297,6 @@
     "correctIndex": 2
   },
   {
-  "question": "Which Japanese city is known for its deer roaming freely in a large park? (Community variation 12)",
-  "difficulty": "medium",
-  "answers": [
-    "Nara",
-    "Yokohama",
-    "Kobe",
-    "Nagoya"
-  ],
-  "correctIndex": 0
-},
-  {
     "question": "What is the name of Japan's highest mountain? (Community variation 15)",
     "difficulty": "medium",
     "answers": [
@@ -328,5 +317,16 @@
       "Hinamatsuri"
     ],
     "correctIndex": 0
-  }
+  },
+  {
+  "question": "Which Japanese city hosted the 1998 Winter Olympics?",
+  "difficulty": "medium",
+  "answers": [
+    "Nagano",
+    "Sapporo",
+    "Niigata",
+    "Sendai"
+  ],
+  "correctIndex": 0
+}
 ]

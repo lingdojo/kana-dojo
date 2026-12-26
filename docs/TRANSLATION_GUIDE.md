@@ -529,7 +529,7 @@ All translators will be credited in:
 
 - **GitHub Issues**: [Report a problem or ask questions](https://github.com/yourusername/kanadojo/issues)
 - **Email**: dev@kanadojo.com
-- **Discord**: [Join our community](https://discord.gg/kanadojo) _(if available)_
+- **Discord**: [Join our community](https://discord.gg/MEqeeUhNtB) _(if available)_
 
 ---
 

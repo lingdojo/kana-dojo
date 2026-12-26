@@ -39,7 +39,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 [![Vitest](https://img.shields.io/badge/Tests-Vitest-yellow?style=for-the-badge)](https://vitest.dev/)
 [![AGPL-3.0](https://img.shields.io/badge/open-source-green?style=for-the-badge)](https://gnu.org/licenses/agpl-3.0)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/CyvBNNrSmb)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/MEqeeUhNtB)
 [![Email](https://img.shields.io/badge/Email-dev%40kanadojo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev@kanadojo.com)
 
 ---
@@ -162,6 +162,15 @@ npm run check
 
 ### Japanese Language Libraries
 
+## First Contribution Ideas
+
+New to open source? Start with one of these:
+- Fix a typo or unclear sentence in the docs
+- Improve button text or section copy in [app/page.tsx](app/page.tsx)
+- Add a small accessibility improvement
+- Suggest a clearer setup step for beginners
+---
+
 - [Kuroshiro](https://github.com/hexenq/kuroshiro) — Japanese text conversion and romanization.
 - [Kuromoji](https://github.com/takuyaa/kuromoji.js) — Japanese tokenizer used for text analysis.
 - [Wanakana](https://github.com/WaniKani/WanaKana) — kana and romaji transliteration helpers.
@@ -187,7 +196,7 @@ This project is licensed under the AGPL 3.0 License — see [LICENSE.md](./LICEN
 
 ## Contact
 
-- **Discord**: https://discord.gg/CyvBNNrSmb
+- **Discord**: https://discord.gg/MEqeeUhNtB
 - **Email**: dev@kanadojo.com
 
 ---

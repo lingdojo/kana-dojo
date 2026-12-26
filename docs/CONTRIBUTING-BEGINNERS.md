@@ -253,7 +253,7 @@ The first push may prompt you to sign in to GitHub via browser—follow the prom
 
 ## 15. Getting help
 
-- Join our Discord: <https://discord.gg/CyvBNNrSmb> and ask in the #dev channel.
+- Join our Discord: <https://discord.gg/MEqeeUhNtB> and ask in the #dev channel.
 - Mention maintainers in the issue/PR if blocked.
 - Search existing docs:
   - [CONTRIBUTING.md](../CONTRIBUTING.md)
