@@ -5,6 +5,17 @@ export interface KanaGroup {
   groupName: string;
 }
 
+/** Include the D-row input spellings that distinguish it from the Z-row. */
+export function getStudyRomaji(group: KanaGroup): string[] {
+  if (group.groupName !== 'h.d.d' && group.groupName !== 'k.d.d') {
+    return group.romanji;
+  }
+
+  return group.romanji.map((reading, index) =>
+    [reading, ...(group.altRomanji?.[index] ?? [])].join('/'),
+  );
+}
+
 export const kana: KanaGroup[] = [
   {
     kana: ['あ', 'い', 'う', 'え', 'お'],
