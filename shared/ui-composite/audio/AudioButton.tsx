@@ -44,12 +44,14 @@ const AudioButton: React.FC<AudioButtonProps> = ({
     onPlay?.();
 
     // Refresh voices before speaking
-    if (typeof window !== 'undefined') {
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       refreshVoices();
-      // Firefox needs longer delay to ensure voices are loaded
-      const isFirefox = /Firefox/i.test(navigator.userAgent);
-      const delay = isFirefox ? 300 : 100;
-      await new Promise(resolve => setTimeout(resolve, delay));
+      // Only wait when voices are not yet loaded so click user-activation is preserved
+      if (window.speechSynthesis.getVoices().length === 0) {
+        const isFirefox = /Firefox/i.test(navigator.userAgent);
+        const delay = isFirefox ? 300 : 100;
+        await new Promise(resolve => setTimeout(resolve, delay));
+      }
     }
 
     await speak(text, {
@@ -231,4 +233,3 @@ const AudioButton: React.FC<AudioButtonProps> = ({
 };
 
 export default AudioButton;
-
