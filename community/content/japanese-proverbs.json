@@ -438,16 +438,16 @@
     "meaning": "Giving something valuable to someone who can't appreciate it"
   },
   {
-  "japanese": "毒を食らわば皿まで",
-  "romaji": "Doku wo kurawaba sara made",
-  "english": "If you eat poison, eat the plate too",
-  "meaning": "If you must do it, go all the way"
+    "japanese": "毒を食らわば皿まで",
+    "romaji": "Doku wo kurawaba sara made",
+    "english": "If you eat poison, eat the plate too",
+    "meaning": "If you must do it, go all the way"
   },
   {
-  "japanese": "一期一会",
-  "romaji": "Ichi go ichi e",
-  "english": "One time, one meeting",
-  "meaning": "Treasure every encounter, for it will never recur"
+    "japanese": "一期一会",
+    "romaji": "Ichi go ichi e",
+    "english": "One time, one meeting",
+    "meaning": "Treasure every encounter, for it will never recur"
   },
   {
     "japanese": "怪我の功名",
@@ -456,21 +456,69 @@
     "meaning": "A lucky break that comes from an error"
   },
   {
-  "japanese": "急いては事を仕損じる",
-  "romaji": "Seite wa koto wo shisonjiru",
-  "english": "Haste will spoil things",
-  "meaning": "Rushing leads to mistakes"
-},
-{
-  "japanese": "念には念を入れよ",
-  "romaji": "Nen ni wa nen wo ireyo",
-  "english": "Put care into care",
-  "meaning": "Double-check; be extra careful"
-},
-{
-  "japanese": "負けるが勝ち",
-  "romaji": "Makeru ga kachi",
-  "english": "Sometimes losing is winning",
-  "meaning": "Conceding can be the best outcome"
-}
+    "japanese": "急いては事を仕損じる",
+    "romaji": "Seite wa koto wo shisonjiru",
+    "english": "Haste will spoil things",
+    "meaning": "Rushing leads to mistakes"
+  },
+  {
+    "japanese": "念には念を入れよ",
+    "romaji": "Nen ni wa nen wo ireyo",
+    "english": "Put care into care",
+    "meaning": "Double-check; be extra careful"
+  },
+  {
+    "japanese": "負けるが勝ち",
+    "romaji": "Makeru ga kachi",
+    "english": "Sometimes losing is winning",
+    "meaning": "Conceding can be the best outcome"
+  },
+  {
+    "japanese": "人のふり見て我がふり直せ",
+    "romaji": "Hito no furi mite waga furi naose",
+    "english": "Watch others and correct yourself",
+    "meaning": "Learn from others' behavior"
+  },
+  {
+    "japanese": "縁の下の力持ち",
+    "romaji": "En no shita no chikaramochi",
+    "english": "A strong person under the veranda",
+    "meaning": "An unsung hero who supports behind the scenes"
+  },
+  {
+    "japanese": "犬も歩けば棒に当たる",
+    "romaji": "Inu mo arukeba bou ni ataru",
+    "english": "Even a walking dog will hit a stick",
+    "meaning": "Acting can lead to luck (or trouble)"
+  },
+  {
+    "japanese": "灯台下暗し",
+    "romaji": "Toudai moto kurashi",
+    "english": "It's darkest under the lighthouse",
+    "meaning": "The obvious is overlooked"
+  },
+  {
+    "japanese": "棚からぼた餅",
+    "romaji": "Tana kara botamochi",
+    "english": "A rice cake falls from the shelf",
+    "meaning": "Unexpected good luck"
+  },
+  {
+  "japanese": "猫の額",
+  "romaji": "Neko no hitai",
+  "english": "A cat's forehead",
+  "meaning": "Very small space"
+  },
+  {
+  "japanese": "自業自得",
+  "romaji": "Jigoujitoku",
+  "english": "One’s act, one’s profit",
+  "meaning": "You had it coming, or you reap what you sow"
+  },
+  {
+  "japanese": "蛙の子は蛙",
+  "romaji": "Kaeru no ko wa kaeru",
+  "english": "A frog's child is a frog",
+  "meaning": "Children resemble their parents"
+  }
 ]
