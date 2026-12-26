@@ -148,6 +148,8 @@ export function parseRowFromFields(
   return { fields, tags };
 }
 
+const TAGS_HEADER = /^tags?$/i;
+
 /**
  * Detect if the first row is a header row
  *
@@ -178,7 +180,7 @@ export function detectHeader(firstRow: string[]): boolean {
     /^back$/i,
     /^question$/i,
     /^answer$/i,
-    /^tags?$/i,
+    TAGS_HEADER,
     /^field\s*\d*/i,
     /^extra$/i,
     /^hint$/i,
@@ -341,9 +343,12 @@ export async function parseTSV(
       return createEmptyParsedData(options.deckName || 'Imported Deck');
     }
 
-    // Detect tags column
+    // Only guess from cell contents when there is no header.
     const tagsColumnIndex =
-      options.tagsColumnIndex ?? detectTagsColumn(dataRows);
+      options.tagsColumnIndex ??
+      (hasHeader
+        ? allRows[0].findIndex(name => TAGS_HEADER.test(name.trim()))
+        : detectTagsColumn(dataRows));
 
     // Adjust field names if tags column is detected
     if (tagsColumnIndex >= 0 && tagsColumnIndex < fieldNames.length) {
