@@ -20,6 +20,8 @@ jobs:
     if: |
       !startsWith(github.event.pull_request.head.ref, 'automation/') &&
       (
+        contains(github.event.pull_request.title, 'content') ||
+        contains(github.event.pull_request.title, 'add') ||
         contains(github.event.pull_request.title, 'add new') ||
         contains(github.event.pull_request.title, 'theme') ||
         contains(github.event.pull_request.title, 'fact') ||
