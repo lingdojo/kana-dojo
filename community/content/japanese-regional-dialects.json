@@ -468,18 +468,11 @@
   "region": "Kansai",
   "note": "Very common in Osaka/Kyoto speech. (Set 3)"
 },
-  {
-    "dialect": "でら",
-    "standardJapanese": "とても",
-    "english": "very",
-    "region": "Nagoya",
-    "note": "Characteristic Nagoya intensifier. (Set 5)"
-  },
-  {
-    "dialect": "なまら",
-    "standardJapanese": "とても",
-    "english": "very",
-    "region": "Hokkaido",
-    "note": "Hokkaido intensifier. (Set 5)"
-  }
-]
+{
+  "dialect": "なんくるないさ",
+  "standardJapanese": "なんとかなる",
+  "english": "it'll work out",
+  "region": "Okinawa",
+  "note": "Famous Okinawan resilience phrase. (Set 2)"
+}
+]  
