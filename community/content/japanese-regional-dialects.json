@@ -434,17 +434,18 @@
     "note": "Common Kyushu replacement. (Set 5)"
   },
   {
-    "dialect": "〜だがや",
-    "standardJapanese": "〜だよ",
-    "english": "sentence ending",
-    "region": "Nagoya",
-    "note": "Strong Nagoya marker. (Set 1)"
+  "dialect": "〜だがや",
+  "standardJapanese": "〜だよ",
+  "english": "sentence ending",
+  "region": "Nagoya",
+  "note": "Strong Nagoya marker. (Set 1)"
   },
   {
-    "dialect": "したっけ",
-    "standardJapanese": "それじゃあ",
-    "english": "well then/see you",
-    "region": "Hokkaido",
-    "note": "Transition/goodbye phrase. (Set 2)"
-  }
+  "dialect": "めっちゃ",
+  "standardJapanese": "とても",
+  "english": "very",
+  "region": "Kansai",
+  "note": "Now used nationwide. (Set 4)"
+}
+  
 ]
