@@ -540,27 +540,63 @@
     "secondaryColor": "oklch(60.0% 0.145 25.0 / 1)"
   },
   {
-    "id": "night-market",
-    "backgroundColor": "oklch(16.0% 0.035 35.0 / 1)",
-    "mainColor": "oklch(75.0% 0.165 55.0 / 1)",
-    "secondaryColor": "oklch(62.0% 0.185 20.0 / 1)"
-  },
-    {
-    "id": "kumo-sky",
-    "backgroundColor": "oklch(90.0% 0.020 220.0 / 1)",
-    "mainColor": "oklch(60.0% 0.090 215.0 / 1)",
-    "secondaryColor": "oklch(70.0% 0.060 200.0 / 1)"
+    "id": "arcade-classic",
+    "backgroundColor": "oklch(13.0% 0.035 290.0 / 1)",
+    "mainColor": "oklch(88.0% 0.195 115.0 / 1)",
+    "secondaryColor": "oklch(82.0% 0.175 350.0 / 1)"
   },
   {
-  "id": "hanabi-festival",
-  "backgroundColor": "oklch(14.0% 0.055 275.0 / 1)",
-  "mainColor": "oklch(85.0% 0.200 35.0 / 1)",
-  "secondaryColor": "oklch(78.0% 0.215 310.0 / 1)"
+    "id": "inkstone",
+    "backgroundColor": "oklch(15.0% 0.018 260.0 / 1)",
+    "mainColor": "oklch(78.0% 0.040 230.0 / 1)",
+    "secondaryColor": "oklch(50.0% 0.030 255.0 / 1)"
   },
   {
-    "id": "ink-wash",
-    "backgroundColor": "oklch(96.0% 0.006 90.0 / 1)",
-    "mainColor": "oklch(30.0% 0.015 260.0 / 1)",
-    "secondaryColor": "oklch(55.0% 0.020 260.0 / 1)"
+    "id": "midnight-ramen",
+    "backgroundColor": "oklch(16.0% 0.042 30.0 / 1)",
+    "mainColor": "oklch(78.0% 0.160 45.0 / 1)",
+    "secondaryColor": "oklch(85.0% 0.120 85.0 / 1)"
+  },
+  {
+    "id": "sumi-ink",
+    "backgroundColor": "oklch(14.0% 0.010 260.0 / 1)",
+    "mainColor": "oklch(90.0% 0.015 95.0 / 1)",
+    "secondaryColor": "oklch(58.0% 0.060 260.0 / 1)"
+  },
+  {
+    "id": "sakura-storm",
+    "backgroundColor": "oklch(90.0% 0.032 340.0 / 1)",
+    "mainColor": "oklch(70.0% 0.185 345.0 / 1)",
+    "secondaryColor": "oklch(55.0% 0.145 350.0 / 1)"
+  },
+  {
+    "id": "volcanic-ash",
+    "backgroundColor": "oklch(20.0% 0.018 270.0 / 1)",
+    "mainColor": "oklch(70.0% 0.155 25.0 / 1)",
+    "secondaryColor": "oklch(55.0% 0.045 260.0 / 1)"
+  },
+  {
+    "id": "vaporwave-shrine",
+    "backgroundColor": "oklch(17.0% 0.072 305.0 / 1)",
+    "mainColor": "oklch(75.0% 0.175 195.0 / 1)",
+    "secondaryColor": "oklch(80.0% 0.195 330.0 / 1)"
+  },
+  {
+    "id": "bamboo-forest",
+    "backgroundColor": "oklch(21.0% 0.045 155.0 / 1)",
+    "mainColor": "oklch(70.0% 0.145 150.0 / 1)",
+    "secondaryColor": "oklch(78.0% 0.095 140.0 / 1)"
+  },
+  {
+    "id": "wisteria-dream",
+    "backgroundColor": "oklch(20.0% 0.048 290.0 / 1)",
+    "mainColor": "oklch(72.0% 0.175 295.0 / 1)",
+    "secondaryColor": "oklch(80.0% 0.125 320.0 / 1)"
+  },
+  {
+    "id": "sashimi-fresh",
+    "backgroundColor": "oklch(17.0% 0.028 280.0 / 1)",
+    "mainColor": "oklch(75.0% 0.145 5.0 / 1)",
+    "secondaryColor": "oklch(85.0% 0.095 350.0 / 1)"
   }
 ]

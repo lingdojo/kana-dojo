@@ -11,7 +11,7 @@ export async function GET() {
         },
         next: { revalidate: 3600 },
       }),
-      fetch('https://discord.com/api/invites/CyvBNNrSmb?with_counts=true', {
+      fetch('https://discord.com/api/invites/MEqeeUhNtB?with_counts=true', {
         next: { revalidate: 3600 },
       }),
     ]);
