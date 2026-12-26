@@ -119,7 +119,7 @@ Next.js 15 · React 19 · TypeScript · Tailwind CSS · shadcn/ui · Zustand · 
 
 ## 연락처
 
-- **Discord**: https://discord.gg/CyvBNNrSmb
+- **Discord**: https://discord.gg/MEqeeUhNtB
 - **이메일**: dev@kanadojo.com
 
 ---
