@@ -461,15 +461,15 @@
     ],
     "correctIndex": 0
   },
-  {
-    "question": "Which Japanese food is made from fermented soybeans and has a sticky texture? (Community variation 7)",
-    "difficulty": "easy",
-    "answers": [
-      "Miso",
-      "Natto",
-      "Tofu",
-      "Udon"
-    ],
-    "correctIndex": 1
-  }
+{
+  "question": "Which city is known for its beef brand Kobe?",
+  "difficulty": "easy",
+  "answers": [
+    "Kobe",
+    "Nagoya",
+    "Kanazawa",
+    "Hiroshima"
+  ],
+  "correctIndex": 0
+}
 ]
