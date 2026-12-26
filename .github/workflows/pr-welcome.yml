@@ -108,6 +108,7 @@ jobs:
 
             if (isFirstTime) {
               welcomeMessage += `\n\n${t.firstTimeContributor.separator}\n\n${t.firstTimeContributor.title} ${t.firstTimeContributor.body}`;
+              welcomeMessage += '\n\n<!-- kanadojo:pr-welcome:first-time:v1 -->';
             }
 
             const welcomeComment = await github.rest.issues.createComment({
