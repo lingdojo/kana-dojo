@@ -43,13 +43,11 @@ const AudioButton: React.FC<AudioButtonProps> = ({
   const playPronunciation = useCallback(async () => {
     onPlay?.();
 
-    // Refresh voices before speaking
+    // Refresh voices synchronously to preserve user-gesture activation
+    // (delaying with setTimeout before speechSynthesis.speak breaks autoplay
+    // on iOS Safari and other strict browsers).
     if (typeof window !== 'undefined') {
       refreshVoices();
-      // Firefox needs longer delay to ensure voices are loaded
-      const isFirefox = /Firefox/i.test(navigator.userAgent);
-      const delay = isFirefox ? 300 : 100;
-      await new Promise(resolve => setTimeout(resolve, delay));
     }
 
     await speak(text, {
