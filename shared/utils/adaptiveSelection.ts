@@ -147,6 +147,11 @@ export function createAdaptiveSelector(storageKey?: string) {
   };
 
   const persistHistorical = async (): Promise<void> => {
+    if (!isLoaded) {
+      await loadFromStorage();
+      if (characterWeights.size === 0) return;
+    }
+
     if (persistInFlight) {
       persistQueued = true;
       return;
@@ -191,16 +196,17 @@ export function createAdaptiveSelector(storageKey?: string) {
           StoredWeights | LegacyStoredWeights
         >(persistKey);
 
+        // A reset during the read makes the stored snapshot obsolete.
+        if (isLoaded) return;
+
         if (stored && typeof stored === 'object' && stored.weights) {
           Object.entries(stored.weights).forEach(([char, raw]) => {
             const correct = Math.max(0, raw?.correct ?? 0);
             const wrong = Math.max(0, raw?.wrong ?? 0);
 
-            characterWeights.set(char, {
-              ...createEmptyWeight(),
-              historicalCorrect: correct,
-              historicalWrong: wrong,
-            });
+            const entry = getOrCreateWeight(char);
+            entry.historicalCorrect += correct;
+            entry.historicalWrong += wrong;
           });
         }
       } catch (error) {
@@ -422,6 +428,8 @@ export function createAdaptiveSelector(storageKey?: string) {
    * Useful when starting a new training session.
    */
   const reset = async (): Promise<void> => {
+    isLoaded = true;
+    persistQueued = false;
     characterWeights.clear();
     resetSessionState();
     currentSessionToken = null;
