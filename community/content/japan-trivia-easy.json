@@ -440,17 +440,6 @@
     "correctIndex": 0
   },
   {
-  "question": "What is the name of the bullet train network in Japan? (Community variation 2)",
-  "difficulty": "easy",
-  "answers": [
-    "Shinkansen",
-    "Metro Line",
-    "Skyrail",
-    "Kairo"
-  ],
-  "correctIndex": 0
-},
-  {
     "question": "Which traditional Japanese sport involves wrestling in a ring?",
     "difficulty": "easy",
     "answers": [
@@ -462,14 +451,25 @@
     "correctIndex": 0
   },
   {
-    "question": "Which Japanese dish consists of skewered grilled chicken? (Community variation 48)",
+    "question": "Which Japanese dish is made of raw fish over rice? (Community variation 34)",
     "difficulty": "easy",
     "answers": [
-      "Yakitori",
-      "Sukiyaki",
+      "Sushi",
+      "Tempura",
       "Tonkatsu",
-      "Oden"
+      "Okonomiyaki"
     ],
     "correctIndex": 0
+  },
+  {
+    "question": "Which Japanese food is made from fermented soybeans and has a sticky texture? (Community variation 7)",
+    "difficulty": "easy",
+    "answers": [
+      "Miso",
+      "Natto",
+      "Tofu",
+      "Udon"
+    ],
+    "correctIndex": 1
   }
 ]
