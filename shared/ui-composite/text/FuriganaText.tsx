@@ -1,6 +1,7 @@
 'use client';
-import { ReactNode, memo } from 'react';
+import { Fragment, ReactNode, memo } from 'react';
 import { useThemePreferences } from '@/features/Preferences';
+import { splitFurigana } from './splitFurigana';
 
 interface FuriganaTextProps {
   text: string;
@@ -69,14 +70,34 @@ const FuriganaText = ({
   }
 
   if (furiganaEnabled && reading) {
+    const kanaReading = extractKanaFromReading(reading);
+    const rtClassName = `text-xs ${furiganaClassName} text-(--secondary-color)`;
+
+    // Words that mix kanji and kana (青い, お茶, 食べ物): show the reading
+    // above the kanji only, instead of repeating the kana that is already
+    // visible in the word.
+    const segments = splitFurigana(text, kanaReading);
+    if (segments) {
+      return (
+        <span className={className} lang={lang}>
+          {segments.map((segment, index) =>
+            segment.reading ? (
+              <ruby key={index}>
+                {segment.text}
+                <rt className={rtClassName}>{segment.reading}</rt>
+              </ruby>
+            ) : (
+              <Fragment key={index}>{segment.text}</Fragment>
+            ),
+          )}
+        </span>
+      );
+    }
+
     return (
       <ruby className={className} lang={lang}>
         {text}
-        <rt
-          className={`text-xs ${furiganaClassName} text-(--secondary-color)`}
-        >
-          {extractKanaFromReading(reading)}
-        </rt>
+        <rt className={rtClassName}>{kanaReading}</rt>
       </ruby>
     );
   }
