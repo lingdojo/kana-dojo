@@ -40,4 +40,9 @@ describe('isKanaGameAnswerCorrect', () => {
     expect(isKanaGameAnswerCorrect(shi, ' し ', true)).toBe(true);
     expect(isKanaGameAnswerCorrect(shi, 'shi', true)).toBe(false);
   });
+
+  it('accepts decomposed (NFD) dakuten input in reverse mode', () => {
+    const ga = { kana: 'が', romaji: 'ga', altRomanji: [] };
+    expect(isKanaGameAnswerCorrect(ga, 'か\u3099', true)).toBe(true);
+  });
 });

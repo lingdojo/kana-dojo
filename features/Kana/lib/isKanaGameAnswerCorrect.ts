@@ -17,7 +17,10 @@ export const isKanaGameAnswerCorrect = (
   isReverse: boolean | undefined,
 ): boolean => {
   if (isReverse) {
-    return answer.replace(/\s+/g, '') === question.kana;
+    return (
+      answer.replace(/\s+/g, '').normalize('NFC') ===
+      question.kana.normalize('NFC')
+    );
   }
   const normalized = answer.replace(/\s+/g, '').toLowerCase();
   return (
