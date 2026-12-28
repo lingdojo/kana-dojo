@@ -443,5 +443,10 @@
   "wrong": "会議は三時からで始まります。",
   "correct": "会議は三時から始まります。",
   "explanation": "Remove unnecessary particle after から. (Pattern set 5)"
-}
+  },
+  {
+    "wrong": "これはおいしいだ。",
+    "correct": "これはおいしい。",
+    "explanation": "い-adjectives do not take だ in plain present. (Pattern set 5)"
+  }
 ]
