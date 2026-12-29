@@ -11,10 +11,15 @@ import { fileURLToPath, pathToFileURL } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-const staticDir = join(__dirname, '../static');
+const repoRoot = join(__dirname, '..');
+const kanjiDir = join(repoRoot, 'public', 'data-kanji');
+const vocabDir = join(repoRoot, 'public', 'data-vocab');
+const outputPath = join(repoRoot, 'shared', 'utils', 'unitSets.ts');
 
 // Helper to convert path to file:// URL for dynamic imports
 const toFileURL = (path: string) => pathToFileURL(path).href;
+const importJson = (path: string) =>
+  import(toFileURL(path), { with: { type: 'json' } });
 
 // Dynamic imports for data files
 async function generateConstants() {
@@ -22,28 +27,18 @@ async function generateConstants() {
     console.log('🔄 Loading data files...');
 
     // Import kanji files
-    const n5Kanji = await import(toFileURL(join(staticDir, 'kanji/N5.js')));
-    const n4Kanji = await import(toFileURL(join(staticDir, 'kanji/N4.js')));
-    const n3Kanji = await import(toFileURL(join(staticDir, 'kanji/N3.js')));
-    const n2Kanji = await import(toFileURL(join(staticDir, 'kanji/N2.js')));
-    const n1Kanji = await import(toFileURL(join(staticDir, 'kanji/N1.js')));
+    const n5Kanji = await importJson(join(kanjiDir, 'N5.json'));
+    const n4Kanji = await importJson(join(kanjiDir, 'N4.json'));
+    const n3Kanji = await importJson(join(kanjiDir, 'N3.json'));
+    const n2Kanji = await importJson(join(kanjiDir, 'N2.json'));
+    const n1Kanji = await importJson(join(kanjiDir, 'N1.json'));
 
     // Import vocab files
-    const n5Vocab = await import(toFileURL(join(staticDir, 'vocab/n5.json')), {
-      assert: { type: 'json' },
-    });
-    const n4Vocab = await import(toFileURL(join(staticDir, 'vocab/n4.json')), {
-      assert: { type: 'json' },
-    });
-    const n3Vocab = await import(toFileURL(join(staticDir, 'vocab/n3.json')), {
-      assert: { type: 'json' },
-    });
-    const n2Vocab = await import(toFileURL(join(staticDir, 'vocab/n2.json')), {
-      assert: { type: 'json' },
-    });
-    const n1Vocab = await import(toFileURL(join(staticDir, 'vocab/n1.json')), {
-      assert: { type: 'json' },
-    });
+    const n5Vocab = await importJson(join(vocabDir, 'n5.json'));
+    const n4Vocab = await importJson(join(vocabDir, 'n4.json'));
+    const n3Vocab = await importJson(join(vocabDir, 'n3.json'));
+    const n2Vocab = await importJson(join(vocabDir, 'n2.json'));
+    const n1Vocab = await importJson(join(vocabDir, 'n1.json'));
 
     // Get lengths (handle both default exports and named exports)
     const kanjiLengths = {
@@ -80,7 +75,6 @@ export const N2VocabLength = ${vocabLengths.n2};
 export const N1VocabLength = ${vocabLengths.n1};
 `;
 
-    const outputPath = join(staticDir, 'unitSets.ts');
     writeFileSync(outputPath, content, 'utf-8');
 
     console.log('✅ Generated unitSets.ts successfully!\n');
