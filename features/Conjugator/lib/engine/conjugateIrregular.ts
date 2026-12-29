@@ -114,8 +114,11 @@ function conjugateSuru(verb: VerbInfo): ConjugationForm[] {
   forms.push(createForm('progressive-past', prefix + 'していた'));
 
   // Honorific Forms
-  forms.push(createForm('honorific-respectful', 'お' + prefix + 'しになる'));
-  forms.push(createForm('honorific-humble', 'お' + prefix + 'しする'));
+  // する has its own keigo verbs: なさる (respectful) and いたす (humble).
+  // The お〜になる / お〜する pattern only works on a verb stem, so it can't be
+  // used here (お勉強しになる is not Japanese).
+  forms.push(createForm('honorific-respectful', prefix + 'なさる'));
+  forms.push(createForm('honorific-humble', prefix + 'いたす'));
 
   return forms;
 }
@@ -272,19 +275,10 @@ function conjugateKuru(verb: VerbInfo): ConjugationForm[] {
   );
 
   // Honorific Forms
+  // 来る uses suppletive keigo verbs: いらっしゃる (respectful) and 参る (humble).
+  forms.push(createForm('honorific-respectful', prefix + 'いらっしゃる'));
   forms.push(
-    createForm(
-      'honorific-respectful',
-      'お' + prefix + 'きになる',
-      'お' + prefix + '来になる',
-    ),
-  );
-  forms.push(
-    createForm(
-      'honorific-humble',
-      'お' + prefix + 'きする',
-      'お' + prefix + '来する',
-    ),
+    createForm('honorific-humble', prefix + 'まいる', prefix + '参る'),
   );
 
   return forms;
@@ -527,9 +521,8 @@ function conjugateHonorific(verb: VerbInfo): ConjugationForm[] {
   forms.push(createForm('progressive-present', stem + 'っている'));
   forms.push(createForm('progressive-past', stem + 'っていた'));
 
-  // Honorific Forms (these are already honorific, but include for completeness)
-  forms.push(createForm('honorific-respectful', 'お' + stem + 'いになる'));
-  forms.push(createForm('honorific-humble', 'お' + stem + 'いする'));
+  // No honorific forms: these verbs are already respectful, so adding
+  // お〜になる / お〜する on top (おくださいになる) is not Japanese.
 
   return forms;
 }
