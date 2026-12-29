@@ -246,5 +246,128 @@
       "Hina Matsuri"
     ],
     "correctAnswer": 1
+  },
+  {
+    "question": "Which Japanese city is famous for its Peace Memorial Park and Atomic Bomb Dome?",
+    "difficulty": "hard",
+    "answers": [
+      "Nagasaki", 
+      "Hiroshima", 
+      "Sendai", 
+      "Kobe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the name of the traditional Japanese tea ceremony?",
+    "difficulty": "hard",
+    "answers": [
+      "Ikebana", 
+      "Origami", 
+      "Chado", 
+      "Kintsugi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which Japanese mountain is the highest peak in the country?",
+    "difficulty": "hard",
+    "answers": ["Mount Fuji", "Mount Kita", "Mount Aso", "Mount Hotaka"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the Japanese art of repairing broken pottery with gold-dusted lacquer?",
+    "difficulty": "hard",
+    "answers": ["Bonsai", "Kintsugi", "Ukiyo-e", "Shodo"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which Japanese island is the northernmost of the four main islands?",
+    "difficulty": "hard",
+    "answers": ["Honshu", "Shikoku", "Kyushu", "Hokkaido"],
+    "correctIndex": 3
+  },
+  {
+    "question": "What is the name of the famous forest in Kyoto known for its towering green bamboo stalks?",
+    "difficulty": "hard",
+    "answers": ["Arashiyama Bamboo Grove", "Aokigahara Forest", "Yakushima Forest", "Shirakami-Sanchi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which Japanese soup is traditionally made from fermented soybean paste and dashi stock?",
+    "difficulty": "hard",
+    "answers": ["Ramen", "Udon", "Miso Soup", "Soba"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which historic Japanese city was the country's first permanent capital and is famous for roaming tame deer?",
+    "difficulty": "hard",
+    "answers": ["Kanazawa", "Nara", "Kamakura", "Hakone"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the name of the Japanese high-speed bullet train network?",
+    "difficulty": "hard",
+    "answers": ["Maglev Express", "Shinkansen", "Narita Express", "Yamanote Line"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which traditional Japanese poetic form consists of three lines with a 5-7-5 syllable structure?",
+    "difficulty": "hard",
+    "answers": ["Tanka", "Renga", "Haiku", "Senryu"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which Japanese castle is nicknamed the 'White Heron Castle' due to its bright white exterior?",
+    "difficulty": "hard",
+    "answers": ["Himeji Castle", "Matsumoto Castle", "Kumamoto Castle", "Kanazawa Castle"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the name of the Japanese festival held on July 7 celebrating the meeting of two star-crossed deities?",
+    "difficulty": "hard",
+    "answers": ["Obon", "Setsubun", "Tanabata", "Gion Matsuri"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which Japanese art form involves arranging cut flowers harmoniously?",
+    "difficulty": "hard",
+    "answers": ["Calligraphy", "Ikebana", "Sumi-e", "Kendo"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which famous Tokyo intersection is known as the busiest pedestrian crossing in the world?",
+    "difficulty": "hard",
+    "answers": ["Shinjuku Crossing", "Ginza Crossing", "Akihabara Crossing", "Shibuya Scramble Crossing"],
+    "correctIndex": 3
+  },
+  {
+    "question": "What is the traditional Japanese form of stylized dance-drama known for elaborate makeup and kumadori face paint?",
+    "difficulty": "hard",
+    "answers": ["Kabuki", "Bunraku", "Rakugo", "Noh"],
+    "correctIndex": 0
+  },
+  {
+  "question": "What is the name of the Japanese comic and animation style? (Community variation 23)",
+  "difficulty": "hard",
+  "answers": [
+    "Manga",
+    "Donghua",
+    "Manhwa",
+    "Comique"
+  ],
+  "correctIndex": 0
+},
+  {
+    "question": "What is the name of the Japanese comic and animation style? (Community variation 23)",
+    "difficulty": "hard",
+    "answers": [
+      "Manga",
+      "Donghua",
+      "Manhwa",
+      "Comique"
+    ],
+    "correctIndex": 0
   }
+  
 ]

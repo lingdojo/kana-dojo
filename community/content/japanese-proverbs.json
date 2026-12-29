@@ -520,5 +520,17 @@
   "romaji": "Kaeru no ko wa kaeru",
   "english": "A frog's child is a frog",
   "meaning": "Children resemble their parents"
+  },
+  {
+  "japanese": "出る杭は打たれる",
+  "romaji": "Deru kui wa utareru",
+  "english": "The nail that sticks out gets hammered down",
+  "meaning": "Standing out invites criticism"
+  },
+  {
+  "japanese": "井の中の蛙大海を知らず",
+  "romaji": "I no naka no kawazu taikai wo shirazu",
+  "english": "A frog in a well doesn’t know the ocean",
+  "meaning": "Limited experience limits perspective"
   }
 ]
