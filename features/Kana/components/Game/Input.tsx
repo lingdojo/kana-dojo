@@ -428,6 +428,7 @@ const InputGame = ({ isHidden, isReverse = false }: InputGameProps) => {
       <textarea
         ref={inputRef}
         value={inputValue}
+        aria-label='Your answer'
         placeholder='type your answer...'
         disabled={showContinue}
         rows={4}
