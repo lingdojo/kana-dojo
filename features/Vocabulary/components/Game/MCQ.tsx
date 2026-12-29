@@ -26,7 +26,7 @@ import {
 } from '@/features/Vocabulary/components/Game/vocabFormatLock';
 import useClassicSessionStore from '@/shared/store/useClassicSessionStore';
 import { useSetProgressStore } from '@/features/Progress';
-
+import { normalizeMeaningAnswer } from '@/shared/utils/meanings';
 const random = new Random();
 
 // Get the global adaptive selector for weighted character selection
@@ -190,23 +190,52 @@ const VocabMCQ = ({ selectedWordObjs, isHidden }: VocabMCQProps) => {
 
   // Get incorrect options based on mode and quiz type
   const getIncorrectOptions = (): string[] => {
-    // Filter out the current word
     const incorrectWordObjs = selectedWordObjs.filter(
       obj => obj.word !== correctChar,
     );
 
     if (quizType === 'meaning') {
-      return incorrectWordObjs
+      const correctMeanings = new Set(
+        (correctWordObj?.meanings ?? []).map(normalizeMeaningAnswer),
+      );
+
+      const options = incorrectWordObjs
         .map(obj => (isReverse ? obj.word : obj.meanings[0]))
+        .filter((option): option is string => Boolean(option));
+
+      if (isReverse) {
+        return options.sort(() => random.real(0, 1) - 0.5).slice(0, 2);
+      }
+
+      const seen = new Set<string>();
+
+      return options
+        .filter(option => {
+          const normalized = normalizeMeaningAnswer(option);
+
+          if (
+            !normalized ||
+            correctMeanings.has(normalized) ||
+            seen.has(normalized)
+          ) {
+            return false;
+          }
+
+          seen.add(normalized);
+          return true;
+        })
         .sort(() => random.real(0, 1) - 0.5)
         .slice(0, 2);
-    } else if (quizType === 'reading') {
+    }
+
+    if (quizType === 'reading') {
       return incorrectWordObjs
         .map(obj => obj.reading)
         .sort(() => random.real(0, 1) - 0.5)
         .slice(0, 2);
     }
-    return []; // Fallback in case quizType is neither 'meaning' nor 'reading'
+
+    return [];
   };
 
   const randomIncorrectOptions = getIncorrectOptions();
@@ -489,4 +518,3 @@ const VocabMCQ = ({ selectedWordObjs, isHidden }: VocabMCQProps) => {
 };
 
 export default VocabMCQ;
-
