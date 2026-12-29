@@ -67,8 +67,6 @@ const TrainingActionBar: React.FC<ITopBarProps> = ({
           ? selectedVocabSets.length > 0 || selectedWordObjs.length > 0
           : false;
 
-  const buttonRef = useRef<HTMLButtonElement | null>(null);
-
   const startAutoLearning = () => {
     document
       .querySelector<HTMLButtonElement>('[data-auto-learning-dojo]')
@@ -357,23 +355,13 @@ const TrainingActionBar: React.FC<ITopBarProps> = ({
 
                 startAutoLearning();
               },
-              ref: buttonRef,
             },
           ]
             .filter(btn => btn.show)
             .map(
-              ({
-                id,
-                label,
-                Icon,
-                iconClassName,
-                colorScheme,
-                onClick,
-                ref,
-              }) => (
+              ({ id, label, Icon, iconClassName, colorScheme, onClick }) => (
                 <button
                   key={id}
-                  ref={ref}
                   disabled={id === 'classic' && !isFilled}
                   className={cn(
                     'flex flex-row items-center justify-center gap-2 py-3',

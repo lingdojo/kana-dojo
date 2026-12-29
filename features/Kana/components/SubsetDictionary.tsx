@@ -1,6 +1,6 @@
 'use client';
 import clsx from 'clsx';
-import { kana } from '@/features/Kana/data/kana';
+import { getStudyRomaji, kana } from '@/features/Kana/data/kana';
 import { useParams } from 'next/navigation';
 import usePreferencesStore from '@/features/Preferences/store/usePreferencesStore';
 
@@ -51,7 +51,7 @@ const SetDictionary = () => {
                     'bg-(--border-color)',
                   )}
                 >
-                  {kanaSubgroup.romanji.join(' ')}
+                  {getStudyRomaji(kanaSubgroup).join(' ')}
                 </span>
               )}
             </div>

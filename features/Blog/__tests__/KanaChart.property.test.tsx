@@ -28,6 +28,21 @@ const booleanArb = fc.boolean();
  * **Validates: Requirements 6.2**
  */
 describe('Property 16: KanaChart Renders Correct Character Count', () => {
+  it.each([
+    ['hiragana', 'じ', 'ず', 'ぢ', 'づ'],
+    ['katakana', 'ジ', 'ズ', 'ヂ', 'ヅ'],
+  ] as const)(
+    'distinguishes the voiced Z- and D-rows in %s',
+    (type, ji, zu, di, du) => {
+      const { getByText } = render(<KanaChart type={type} extended />);
+
+      expect(getByText(ji).nextElementSibling?.textContent).toBe('ji');
+      expect(getByText(zu).nextElementSibling?.textContent).toBe('zu');
+      expect(getByText(di).nextElementSibling?.textContent).toBe('ji/di');
+      expect(getByText(du).nextElementSibling?.textContent).toBe('zu/du');
+    },
+  );
+
   it('renders exactly 46 base characters when extended is false', () => {
     fc.assert(
       fc.property(kanaTypeArb, booleanArb, (type, showRomaji) => {

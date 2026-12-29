@@ -2,7 +2,7 @@
 
 import clsx from 'clsx';
 import { Circle, CircleCheck } from 'lucide-react';
-import { type KanaGroup } from '@/features/Kana/data/kana';
+import { getStudyRomaji, type KanaGroup } from '@/features/Kana/data/kana';
 import useKanaStore from '@/features/Kana/store/useKanaStore';
 import { useStatsStore } from '@/features/Progress';
 import { useClick } from '@/shared/hooks/generic/useAudio';
@@ -103,7 +103,10 @@ const KanaRowCard = ({ kanaGroup, globalIndex }: KanaRowCardProps) => {
           {renderSeparatedText(kanaGroup.kana, 'text-(--border-color)')}
         </div>
         <div className='text-[1.6rem] font-normal tracking-wide text-(--secondary-color)'>
-          {renderSeparatedText(kanaGroup.romanji, 'text-(--border-color)')}
+          {renderSeparatedText(
+            getStudyRomaji(kanaGroup),
+            'text-(--border-color)',
+          )}
         </div>
       </div>
     </div>

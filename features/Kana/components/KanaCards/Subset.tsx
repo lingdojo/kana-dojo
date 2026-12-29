@@ -2,7 +2,7 @@
 import clsx from 'clsx';
 import { useState } from 'react';
 import { MousePointer } from 'lucide-react';
-import { kana } from '@/features/Kana/data/kana';
+import { getStudyRomaji, kana } from '@/features/Kana/data/kana';
 import useKanaStore from '@/features/Kana/store/useKanaStore';
 import usePreferencesStore from '@/features/Preferences/store/usePreferencesStore';
 import { useClick } from '@/shared/hooks/generic/useAudio';
@@ -127,7 +127,10 @@ const Subset = ({ sliceRange, subgroup }: SubsetProps) => {
                     getTextOpacity(isFocused, false),
                   )}
                 >
-                  {renderSeparatedText(group.romanji, 'text-(--border-color)')}
+                  {renderSeparatedText(
+                    getStudyRomaji(group),
+                    'text-(--border-color)',
+                  )}
                 </span>
               </div>
             </label>
