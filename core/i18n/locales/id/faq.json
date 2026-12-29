@@ -1,0 +1,134 @@
+{
+  "kicker": "PUSAT BANTUAN",
+  "title": "Pertanyaan yang Sering Diajukan",
+  "subtitle": "Jawaban yang jelas, detail yang nyata, dan jalur tercepat dari ‘saya belum bisa membaca bahasa Jepang’ menuju latihan kana, kanji, dan kosakata yang percaya diri.",
+  "links": {
+    "howToUse": "Cara menggunakan KanaDojo",
+    "glossary": "Glosarium bahasa Jepang",
+    "translator": "Penerjemah Inggris ↔ Jepang",
+    "academy": "Panduan belajar",
+    "privacy": "Kebijakan privasi",
+    "terms": "Ketentuan layanan"
+  },
+  "nav": {
+    "title": "Langsung ke",
+    "backToTop": "Atas",
+    "aria": "Navigasi bagian tanya jawab",
+    "note": "Tips: Gunakan Glosarium jika kamu melihat istilah seperti ‘dakuon’, ‘yoon’, ‘onyomi’, atau ‘kunyomi’."
+  },
+  "intro": {
+    "title": "Orientasi singkat",
+    "body": "KanaDojo adalah aplikasi web belajar bahasa Jepang gratis untuk berlatih Hiragana, Katakana, Kanji, dan kosakata JLPT. Kamu tidak perlu akun. Kemajuanmu tersimpan secara lokal di perambanmu, dan kamu dapat menyesuaikan tampilannya dengan tema dan font."
+  },
+  "cta": {
+    "hiragana": "Mulai latihan Hiragana",
+    "katakana": "Mulai latihan Katakana",
+    "kanji": "Mulai latihan Kanji"
+  },
+  "footer": {
+    "title": "Masih bingung?",
+    "body": "Jika ada yang terasa janggal, biasanya penyebabnya salah satu dari dua hal: set latihan yang keliru (terlalu banyak karakter baru sekaligus) atau mode yang keliru (pengenalan vs mengingat kembali). Gunakan tautan di bawah untuk mengatur ulang dalam waktu kurang dari satu menit.",
+    "links": {
+      "kana": "Jelajahi set Kana",
+      "progress": "Buka dasbor Kemajuan"
+    }
+  },
+  "sections": {
+    "gettingStarted": {
+      "title": "Memulai",
+      "description": "Apa itu KanaDojo, cara kerjanya, dan apa yang sebaiknya kamu lakukan pertama.",
+      "q1": {
+        "question": "Apa itu KanaDojo?",
+        "answer": "KanaDojo adalah platform belajar bahasa Jepang gratis untuk berlatih Hiragana, Katakana, Kanji, dan kosakata dengan latihan cepat dan mode latihan yang menyerupai permainan. Dirancang untuk belajar mandiri, umpan balik cepat, dan kemajuan yang stabil."
+      },
+      "q2": {
+        "question": "Apakah KanaDojo benar-benar gratis?",
+        "answer": "Ya. KanaDojo gratis digunakan tanpa akun wajib dan tanpa konten latihan yang dikunci di balik pembayaran."
+      },
+      "q3": {
+        "question": "Apakah saya perlu membuat akun?",
+        "answer": "Tidak. Preferensi dan statistik belajarmu disimpan secara lokal di perambanmu. Jika kamu menghapus data situs atau berpindah perangkat/peramban, kemajuan lokalmu tidak akan ikut secara otomatis."
+      }
+    },
+    "learningPath": {
+      "title": "Jalur belajar",
+      "description": "Urutan praktis untuk mempelajari dasar-dasar membaca bahasa Jepang.",
+      "q1": {
+        "question": "Sebaiknya belajar Hiragana atau Katakana dulu?",
+        "answer": "Sebagian besar pelajar memulai dengan Hiragana, lalu beralih ke Katakana. Setelah kamu bisa membaca kana dengan nyaman, mulailah belajar Kanji pemula dan kosakata bersamaan agar pemahaman dunia nyata lebih cepat."
+      },
+      "q2": {
+        "question": "Berapa lama waktu untuk menguasai Hiragana dan Katakana?",
+        "answer": "Dengan latihan harian yang konsisten, banyak pelajar menghafal tiap set kana dalam 1–2 minggu dan merasa nyaman membaca dalam sebulan. Kecepatan dan ketepatan meningkat dengan sesi singkat yang sering."
+      },
+      "q3": {
+        "question": "Kapan sebaiknya mulai belajar Kanji?",
+        "answer": "Setelah kamu cukup memahami kana untuk membaca kata dasar (meski pelan), mulailah belajar Kanji—idealnya berdasarkan level JLPT (N5 → N4 → N3 → N2 → N1). Mempelajari Kanji bersamaan dengan kosakata membantu daya ingat."
+      }
+    },
+    "features": {
+      "title": "Fitur & mode latihan",
+      "description": "Cara latihan bekerja dan mode mana yang dipilih sesuai tujuanmu.",
+      "q1": {
+        "question": "Apa saja mode latihannya?",
+        "answer": "KanaDojo mencakup mode pengenalan dan mengingat kembali (pilih/pilih terbalik, input/input terbalik) plus tantangan kecepatan seperti Blitz dan uji penguasaan yang lebih panjang seperti Gauntlet. Ganti mode tergantung apakah kamu ingin melatih ketepatan, mengingat kembali, atau kecepatan."
+      },
+      "q2": {
+        "question": "Mode apa yang terbaik untuk pemula?",
+        "answer": "Mulailah dengan pengenalan (mode pilih) untuk membangun pencocokan pola yang cepat, lalu tambahkan mode input untuk mengingat kembali. Untuk kana, bergantian antara pengenalan dan mengetik adalah kombinasi yang kuat."
+      },
+      "q3": {
+        "question": "Bisakah saya menyesuaikan tema dan font?",
+        "answer": "Bisa. KanaDojo mendukung banyak penyesuaian (tema, font, dan preferensi) sehingga kamu bisa menemukan tampilan yang nyaman untuk sesi belajar yang panjang."
+      }
+    },
+    "privacy": {
+      "title": "Privasi & data",
+      "description": "Apa yang disimpan, di mana disimpan, dan apa artinya bagi kamu.",
+      "q1": {
+        "question": "Di mana kemajuan saya disimpan?",
+        "answer": "Kemajuanmu disimpan secara lokal di perambanmu (di perangkatmu). Ini menjaga privasi statistikmu dan memungkinkanmu langsung memulai tanpa mendaftar."
+      },
+      "q2": {
+        "question": "Apakah kemajuan saya tersinkron antar perangkat?",
+        "answer": "Tidak secara otomatis. Karena kemajuan disimpan secara lokal, berpindah peramban/perangkat tidak akan membawa kemajuan kecuali kamu memindahkan datanya secara manual."
+      },
+      "q3": {
+        "question": "Apakah KanaDojo bisa digunakan offline?",
+        "answer": "KanaDojo dapat berjalan offline untuk latihan inti setelah aset tersimpan di cache, tetapi pengalaman terbaik adalah dengan koneksi internet—terutama saat pemuatan pertama."
+      }
+    },
+    "jlpt": {
+      "title": "Persiapan JLPT",
+      "description": "Bagaimana KanaDojo cocok dengan rencana belajar JLPT.",
+      "q1": {
+        "question": "Apakah KanaDojo membantu untuk JLPT?",
+        "answer": "Ya. KanaDojo menyusun Kanji dan kosakata berdasarkan level JLPT (N5–N1), sehingga memudahkanmu memfokuskan latihan untuk level ujian yang dituju."
+      },
+      "q2": {
+        "question": "Apakah KanaDojo cukup untuk lulus JLPT?",
+        "answer": "KanaDojo adalah alat latihan yang kuat untuk pengenalan, mengingat kembali, dan kecepatan—tetapi JLPT juga menguji menyimak, pemahaman bacaan, dan tata bahasa dalam konteks. Padukan KanaDojo dengan bacaan/simakan bertingkat dan sumber tata bahasa."
+      },
+      "q3": {
+        "question": "Apa yang sebaiknya saya pelajari dulu untuk JLPT N5?",
+        "answer": "Mulailah dengan Hiragana + Katakana, lalu Kanji N5 dan kosakata inti. Sesi harian yang singkat lebih baik daripada belajar kebut semalam sesekali—utamakan konsistensi dan tinjau item yang lemah lebih sering."
+      }
+    },
+    "troubleshooting": {
+      "title": "Pemecahan masalah",
+      "description": "Atasi masalah umum ‘kenapa saya tidak juga berkembang?’.",
+      "q1": {
+        "question": "Saya terus tertukar antara karakter yang mirip. Apa yang harus saya lakukan?",
+        "answer": "Kurangi set aktifmu, latih pengenalan dulu, lalu tambahkan sesi mengingat kembali yang singkat. Untuk kana, latih pasangan minimal dan fokus pada goresan pembeda (mis. さ vs ち, シ vs ツ)."
+      },
+      "q2": {
+        "question": "Akurasi saya sudah bagus tapi saya lambat.",
+        "answer": "Tambahkan latihan berwaktu (Blitz) dengan set yang kecil. Kecepatan biasanya baru meningkat setelah akurasi menjadi stabil."
+      },
+      "q3": {
+        "question": "Kemajuan saya terlihat ter-reset. Apakah saya kehilangan semuanya?",
+        "answer": "Kemajuan disimpan secara lokal. Menghapus data peramban, menggunakan mode incognito, atau berpindah perangkat/peramban dapat membuatnya terlihat ter-reset. Pastikan kamu berada di profil peramban yang sama dan data situs tidak terhapus otomatis."
+      }
+    }
+  }
+}

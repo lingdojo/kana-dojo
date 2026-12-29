@@ -1,0 +1,71 @@
+{
+  "title": "Latihan Kosakata",
+  "description": "Perluas kosakata bahasa Jepangmu",
+  "selection": {
+    "title": "Pilih Kosakata",
+    "byLevel": "Berdasarkan Level JLPT",
+    "byCategory": "Berdasarkan Kategori",
+    "selectAll": "Pilih Semua",
+    "deselectAll": "Batalkan Semua Pilihan",
+    "levels": {
+      "n5": "JLPT N5",
+      "n4": "JLPT N4",
+      "n3": "JLPT N3",
+      "n2": "JLPT N2",
+      "n1": "JLPT N1"
+    },
+    "categories": {
+      "all": "Semua",
+      "nouns": "Kata Benda",
+      "verbs": "Kata Kerja",
+      "adjectives": "Kata Sifat",
+      "adverbs": "Kata Keterangan",
+      "expressions": "Ungkapan"
+    }
+  },
+  "game": {
+    "title": "Permainan Kosakata",
+    "start": "Mulai Permainan",
+    "pause": "Jeda",
+    "resume": "Lanjutkan",
+    "finish": "Selesai",
+    "nextQuestion": "Soal Berikutnya",
+    "submit": "Kirim Jawaban",
+    "score": "Skor: {{points}}",
+    "timeLeft": "Waktu tersisa: {{seconds}} detik",
+    "streak": "Rentetan benar: {{count}}",
+    "correct": "Benar!",
+    "incorrect": "Salah",
+    "showAnswer": "Tampilkan Jawaban"
+  },
+  "modes": {
+    "pick": "Mode Pilih",
+    "reversePick": "Pilih Terbalik",
+    "input": "Mode Input",
+    "reverseInput": "Input Terbalik",
+    "description": {
+      "pick": "Lihat kata, pilih artinya",
+      "reversePick": "Lihat arti, pilih katanya",
+      "input": "Lihat kata, ketik artinya",
+      "reverseInput": "Lihat arti, ketik katanya"
+    }
+  },
+  "results": {
+    "title": "Hasil",
+    "congratulations": "Selamat!",
+    "correct": "Benar: {{count}}",
+    "incorrect": "Salah: {{count}}",
+    "accuracy": "Akurasi: {{percentage}}%",
+    "timeSpent": "Waktu yang dihabiskan: {{time}}",
+    "playAgain": "Main Lagi",
+    "backToMenu": "Kembali ke Menu"
+  },
+  "details": {
+    "word": "Kata",
+    "reading": "Cara Baca",
+    "meaning": "Arti",
+    "examples": "Contoh Kalimat",
+    "type": "Jenis",
+    "jlptLevel": "Level JLPT"
+  }
+}

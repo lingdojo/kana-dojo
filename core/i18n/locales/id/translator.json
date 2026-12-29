@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "Penerjemah Jepang - Terjemahkan Inggris ke Jepang & Jepang ke Inggris | KanaDojo",
+    "description": "Penerjemah Jepang daring gratis. Terjemahkan Inggris ke Jepang atau Jepang ke Inggris secara instan. Dilengkapi romanisasi (romaji), riwayat terjemahan, dan terjemahan akurat yang didukung oleh Google Translate."
+  },
+  "header": {
+    "title": "Penerjemah Jepang"
+  },
+  "languages": {
+    "english": "Inggris",
+    "japanese": "日本語",
+    "en": "EN",
+    "ja": "JA"
+  },
+  "input": {
+    "placeholder": {
+      "en": "Masukkan teks untuk diterjemahkan...",
+      "ja": "テキストを入力してください..."
+    },
+    "clearButton": "Hapus input",
+    "characterCount": "{count} / {max}",
+    "keyboardHint": "Tekan Ctrl+Enter (⌘+Enter di Mac) untuk menerjemahkan",
+    "characterLimitWarning": "Teks melebihi panjang maksimum {max} karakter"
+  },
+  "output": {
+    "placeholder": {
+      "en": "Terjemahan akan muncul di sini...",
+      "ja": "翻訳がここに表示されます..."
+    },
+    "copyButton": "Salin terjemahan",
+    "copied": "Tersalin!",
+    "copiedMessage": "Tersalin ke papan klip!",
+    "romanization": "Romanisasi (Romaji)"
+  },
+  "actions": {
+    "translate": "Terjemahkan",
+    "translating": "Menerjemahkan...",
+    "swapLanguages": "Tukar bahasa"
+  },
+  "history": {
+    "title": "Riwayat",
+    "empty": "Belum ada riwayat terjemahan",
+    "emptyHint": "Terjemahanmu akan muncul di sini",
+    "clearAll": "Hapus Semua",
+    "deleteEntry": "Hapus entri",
+    "clearDialog": {
+      "title": "Hapus Riwayat Terjemahan?",
+      "description": "Tindakan ini akan menghapus semua riwayat terjemahanmu secara permanen. Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus Semua"
+    },
+    "timeAgo": {
+      "justNow": "Baru saja",
+      "minutesAgo": "{count} menit lalu",
+      "hoursAgo": "{count} jam lalu",
+      "daysAgo": "{count} hari lalu"
+    }
+  },
+  "offline": {
+    "message": "Kamu sedang offline. Terjemahan tidak tersedia sampai kamu terhubung kembali."
+  },
+  "errors": {
+    "networkError": "Tidak dapat terhubung. Periksa koneksi internetmu.",
+    "rateLimit": "Terlalu banyak permintaan. Tunggu sebentar dan coba lagi.",
+    "invalidInput": "Masukkan teks yang valid untuk diterjemahkan.",
+    "emptyInput": "Masukkan teks untuk diterjemahkan",
+    "serverError": "Layanan terjemahan sementara tidak tersedia.",
+    "authError": "Kesalahan konfigurasi layanan terjemahan.",
+    "unknownError": "Terjadi kesalahan saat menerjemahkan. Silakan coba lagi."
+  },
+  "seo": {
+    "guideTitle": "Panduan Menerjemahkan Bahasa Jepang",
+    "howToUse": {
+      "title": "Cara Menggunakan Penerjemah Jepang",
+      "intro": "Penerjemah Jepang gratis kami memudahkanmu menerjemahkan teks antara bahasa Inggris dan Jepang. Berikut cara memulainya:",
+      "steps": {
+        "step1": "Masukkan teksmu di kolom input di sebelah kiri",
+        "step2": "Pilih bahasa sumber (Inggris atau Jepang)",
+        "step3": "Klik tombol terjemahkan atau tekan Ctrl+Enter",
+        "step4": "Lihat terjemahanmu beserta romanisasi (romaji) untuk teks Jepang",
+        "step5": "Salin terjemahan atau simpan ke riwayatmu"
+      },
+      "proTip": "Tips pro: Gunakan tombol tukar untuk cepat membalik arah terjemahan dan menerjemahkan hasilnya kembali."
+    },
+    "writingSystems": {
+      "title": "Tentang Sistem Tulisan Jepang",
+      "intro": "Bahasa Jepang menggunakan tiga sistem tulisan utama, yang sering digabung dalam satu teks:",
+      "hiragana": {
+        "name": "Hiragana (ひらがな)",
+        "description": "Silabari fonetis yang digunakan untuk kata asli Jepang, unsur gramatikal, dan bacaan furigana"
+      },
+      "katakana": {
+        "name": "Katakana (カタカナ)",
+        "description": "Silabari fonetis yang terutama digunakan untuk kata serapan asing, onomatope, dan penekanan"
+      },
+      "kanji": {
+        "name": "Kanji (漢字)",
+        "description": "Karakter Tionghoa yang diadaptasi untuk bahasa Jepang, mewakili makna dan konsep. Ada lebih dari 2.000 kanji yang umum digunakan"
+      },
+      "outro": "Penerjemah kami menangani ketiga sistem tulisan dan menyediakan romanisasi (romaji) untuk membantumu membaca teks Jepang menggunakan alfabet Latin."
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "isFree": {
+        "question": "Apakah penerjemah Jepang ini gratis?",
+        "answer": "Ya! Penerjemah Jepang kami sepenuhnya gratis digunakan tanpa perlu pendaftaran. Terjemahkan teks sebanyak yang kamu butuhkan."
+      },
+      "accuracy": {
+        "question": "Seberapa akurat terjemahannya?",
+        "answer": "Penerjemah kami menggunakan Google Cloud Translation API, salah satu layanan terjemahan mesin paling akurat yang tersedia. Meski tidak ada terjemahan mesin yang sempurna, layanan ini memberikan terjemahan berkualitas tinggi untuk sebagian besar kebutuhan sehari-hari."
+      },
+      "romanization": {
+        "question": "Apa itu romanisasi (romaji)?",
+        "answer": "Romanisasi, atau romaji, adalah penyajian teks Jepang menggunakan alfabet Latin. Ini membantu penutur non-Jepang membaca dan melafalkan kata Jepang. Penerjemah kami secara otomatis menyediakan romanisasi untuk teks Jepang."
+      },
+      "historySaved": {
+        "question": "Apakah riwayat terjemahan saya tersimpan?",
+        "answer": "Ya, riwayat terjemahanmu tersimpan secara lokal di perambanmu. Artinya terjemahanmu bersifat pribadi dan hanya dapat diakses di perangkatmu. Kamu bisa menghapus riwayatmu kapan saja."
+      },
+      "maxLength": {
+        "question": "Berapa panjang teks maksimumnya?",
+        "answer": "Kamu dapat menerjemahkan hingga 5.000 karakter sekaligus. Untuk teks yang lebih panjang, kami sarankan membaginya menjadi bagian-bagian yang lebih kecil."
+      }
+    }
+  }
+}
