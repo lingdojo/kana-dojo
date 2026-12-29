@@ -8,6 +8,7 @@ import {
   generateBlogMetadata,
   generateArticleSchema,
   generateBreadcrumbSchema,
+  generateHeadingId,
   BlogPostComponent,
   mdxComponents,
 } from '@/features/Blog';
@@ -260,17 +261,5 @@ export default async function AcademyPostPage({
       </BlogPostComponent>
     </>
   );
-}
-
-/**
- * Helper function to generate heading IDs for anchor links
- */
-function generateHeadingId(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9\s-]/g, '')
-    .replace(/\s+/g, '-')
-    .replace(/-+/g, '-')
-    .trim();
 }
 
