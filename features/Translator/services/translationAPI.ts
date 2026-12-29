@@ -78,7 +78,8 @@ export function isOnline(): boolean {
   if (typeof navigator === 'undefined') {
     return true; // Assume online in SSR
   }
-  return navigator.onLine;
+  // Node.js 21+ defines a global navigator without onLine; assume online.
+  return typeof navigator.onLine === 'boolean' ? navigator.onLine : true;
 }
 
 /**
