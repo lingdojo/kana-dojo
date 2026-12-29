@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { NextRequest, NextResponse } from 'next/server';
@@ -66,18 +67,20 @@ function cleanupCache() {
   }
 }
 
-function resolveKuromojiDictPath(): string | undefined {
+function resolveKuromojiDictPath(): string {
   try {
     const _require = createRequire(import.meta.url);
     const kuromojiEntry = _require.resolve('kuromoji');
-    return kuromojiEntry.replace(/src(?!.*src).*/, 'dict/');
-  } catch {
-    try {
-      return join(process.cwd(), 'node_modules', 'kuromoji', 'dict');
-    } catch {
-      return undefined;
+    const dictPath = kuromojiEntry.replace(/src(?!.*src).*/, 'dict/');
+    // Turbopack can resolve to a virtual "[project]/..." path that isn't on disk
+    if (existsSync(dictPath)) {
+      return dictPath;
     }
+  } catch {
+    // Fall through to the project's node_modules
   }
+
+  return join(process.cwd(), 'node_modules', 'kuromoji', 'dict');
 }
 
 // Singleton kuromoji analyzer instance
@@ -100,7 +103,7 @@ async function getKuromojiAnalyzer(): Promise<KuromojiAnalyzer> {
     const { default: KuromojiAnalyzer } =
       await import('kuroshiro-analyzer-kuromoji');
     const dictPath = resolveKuromojiDictPath();
-    const analyzer = new KuromojiAnalyzer(dictPath ? { dictPath } : {});
+    const analyzer = new KuromojiAnalyzer({ dictPath });
     await analyzer.init();
     kuromojiAnalyzerInstance = analyzer;
     return analyzer;
