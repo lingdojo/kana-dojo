@@ -556,5 +556,11 @@
     "backgroundColor": "oklch(16.0% 0.028 265.0 / 1)",
     "mainColor": "oklch(65.0% 0.025 270.0 / 1)",
     "secondaryColor": "oklch(72.0% 0.165 25.0 / 1)"
+  },
+  {
+    "id": "ghost-parade",
+    "backgroundColor": "oklch(15.0% 0.045 310.0 / 1)",
+    "mainColor": "oklch(88.0% 0.065 285.0 / 1)",
+    "secondaryColor": "oklch(70.0% 0.145 340.0 / 1)"
   }
 ]
