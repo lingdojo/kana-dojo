@@ -19,6 +19,7 @@ const SpeedTyping = () => {
   const [mistakes, setMistakes] = useState(0);
   const [timeLeft, setTimeLeft] = useState(GAME_DURATION);
   const [wpm, setWpm] = useState(0);
+  const [revealed, setRevealed] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const { playClick } = useClick();
   const { playCorrect } = useCorrect();
@@ -44,6 +45,7 @@ const SpeedTyping = () => {
     setScore(0);
     setMistakes(0);
     setTimeLeft(GAME_DURATION);
+    setRevealed(false);
     setTimeout(() => inputRef.current?.focus(), 100);
   }, [generateQueue, playClick]);
 
@@ -84,6 +86,7 @@ const SpeedTyping = () => {
         playCorrect();
         setScore(s => s + 1);
         setInput('');
+        setRevealed(false);
         setQueue(prev => {
           const newQueue = [...prev.slice(1)];
           newQueue.push(allKana[Math.floor(Math.random() * allKana.length)]);
@@ -95,6 +98,7 @@ const SpeedTyping = () => {
         playError();
         setMistakes(m => m + 1);
         setInput('');
+        setRevealed(true);
       }
     },
     [queue, playCorrect, playError],
@@ -166,7 +170,7 @@ const SpeedTyping = () => {
                 </span>
                 {i === 0 && (
                   <span className='mt-1 text-xs text-(--secondary-color)'>
-                    {kana.romanji}
+                    {revealed ? kana.romanji : '\u00A0'}
                   </span>
                 )}
               </div>
