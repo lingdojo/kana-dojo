@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "title": "KanaDojo: Kana",
+    "description": "Dojo kana adalah tempat untuk mempelajari dan berlatih dua silabari inti bahasa Jepang - Hiragana dan Katakana."
+  },
+  "title": "Latihan Kana",
+  "description": "Kuasai Hiragana dan Katakana",
+  "selection": {
+    "title": "Pilih Kelompok Kana",
+    "hiragana": "Hiragana",
+    "katakana": "Katakana",
+    "selectAll": "Pilih Semua",
+    "deselectAll": "Batalkan Semua Pilihan",
+    "groups": {
+      "basic": "Dasar",
+      "dakuon": "Dakuon",
+      "combo": "Kombinasi",
+      "yoon": "Yōon"
+    }
+  },
+  "game": {
+    "title": "Permainan Kana",
+    "start": "Mulai Permainan",
+    "pause": "Jeda",
+    "resume": "Lanjutkan",
+    "finish": "Selesai",
+    "nextQuestion": "Pertanyaan Berikutnya",
+    "submit": "Kirim Jawaban",
+    "score": "Skor: {{points}}",
+    "timeLeft": "Sisa waktu: {{seconds}} dtk",
+    "streak": "Beruntun: {{count}}",
+    "correct": "Benar!",
+    "incorrect": "Salah",
+    "tryAgain": "Coba Lagi"
+  },
+  "modes": {
+    "pick": "Mode Pilih",
+    "reversePick": "Pilih Terbalik",
+    "input": "Mode Input",
+    "reverseInput": "Input Terbalik",
+    "description": {
+      "pick": "Lihat kana, pilih bacaan",
+      "reversePick": "Lihat bacaan, pilih kana",
+      "input": "Lihat kana, ketik bacaan",
+      "reverseInput": "Lihat bacaan, ketik kana"
+    }
+  },
+  "results": {
+    "title": "Hasil",
+    "congratulations": "Selamat!",
+    "correct": "Benar: {{count}}",
+    "incorrect": "Salah: {{count}}",
+    "accuracy": "Akurasi: {{percentage}}%",
+    "timeSpent": "Waktu yang dihabiskan: {{time}}",
+    "playAgain": "Main Lagi",
+    "backToMenu": "Kembali ke Menu"
+  },
+  "dictionary": {
+    "title": "Kamus Kana",
+    "search": "Cari kana...",
+    "character": "Karakter",
+    "romaji": "Romaji",
+    "type": "Jenis"
+  }
+}

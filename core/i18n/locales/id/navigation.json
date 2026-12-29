@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "home": "Beranda",
+    "kana": "Kana",
+    "kanji": "Kanji",
+    "vocabulary": "Kosakata",
+    "academy": "Akademi",
+    "achievements": "Pencapaian",
+    "statistics": "Statistik",
+    "progress": "Kemajuan",
+    "settings": "Pengaturan",
+    "preferences": "Preferensi",
+    "about": "Tentang",
+    "help": "Bantuan",
+    "logout": "Keluar"
+  },
+  "breadcrumbs": {
+    "home": "Beranda",
+    "back": "Kembali ke {{name}}"
+  },
+  "footer": {
+    "copyright": "© {{year}} KanaDojo. Hak cipta dilindungi.",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan",
+    "contact": "Hubungi Kami"
+  }
+}
