@@ -1,0 +1,40 @@
+{
+  "title": "Eksperimen",
+  "description": "Jelajahi fitur eksperimental dan metode belajar alternatif",
+  "zenMode": {
+    "title": "Mode Zen",
+    "description": "Mode fokus minimalis untuk latihan tanpa gangguan"
+  },
+  "breathing": {
+    "title": "Latihan Pernapasan",
+    "description": "Latihan pernapasan penuh kesadaran untuk meningkatkan fokus dan mengurangi stres"
+  },
+  "ambient": {
+    "title": "Mode Ambien",
+    "description": "Berlatih dengan latar belakang ambien dan suara yang menenangkan"
+  },
+  "constellation": {
+    "title": "Rasi Bintang Kana",
+    "description": "Hubungkan bintang-bintang untuk membentuk karakter kana"
+  },
+  "rain": {
+    "title": "Hujan Kana",
+    "description": "Tangkap karakter kana yang berjatuhan dalam permainan bergaya arkade ini"
+  },
+  "memory": {
+    "title": "Istana Memori",
+    "description": "Gunakan teknik memori untuk mengingat karakter"
+  },
+  "sound": {
+    "title": "Taman Suara",
+    "description": "Belajar melalui asosiasi audio-visual"
+  },
+  "typing": {
+    "title": "Mengetik Cepat",
+    "description": "Tingkatkan kecepatan mengetik Anda dengan karakter Jepang"
+  },
+  "haiku": {
+    "title": "Haiku Harian",
+    "description": "Belajar melalui puisi Jepang yang indah"
+  }
+}

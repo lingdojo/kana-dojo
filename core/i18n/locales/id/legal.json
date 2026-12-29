@@ -1,0 +1,33 @@
+{
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "subtitle": "Perlindungan Data Anda di KanaDojo",
+    "lastUpdated": "Terakhir diperbarui"
+  },
+  "terms": {
+    "title": "Ketentuan Layanan",
+    "subtitle": "Panduan Penggunaan KanaDojo",
+    "lastUpdated": "Terakhir diperbarui"
+  },
+  "security": {
+    "title": "Kebijakan Keamanan",
+    "subtitle": "Cara Kami Menjaga Keamanan KanaDojo",
+    "lastUpdated": "Terakhir diperbarui"
+  },
+  "credits": {
+    "title": "Kredit",
+    "subtitle": "Kontributor & Pendukung",
+    "contributors": {
+      "title": "Kontributor",
+      "description": "Terima kasih kepada semua kontributor kami yang luar biasa"
+    },
+    "sponsors": {
+      "title": "Sponsor",
+      "description": "Terima kasih khusus kepada para sponsor kami"
+    },
+    "openSource": {
+      "title": "Sumber Terbuka",
+      "description": "Dibangun dengan proyek sumber terbuka yang luar biasa ini"
+    }
+  }
+}

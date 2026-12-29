@@ -1,0 +1,33 @@
+{
+  "title": "Pencapaian",
+  "description": "Lacak kemajuan Anda dan raih pencapaian",
+  "unlocked": "Terbuka",
+  "locked": "Terkunci",
+  "progress": "Kemajuan: {{current}}/{{total}}",
+  "earnedOn": "Diperoleh pada {{date}}",
+  "categories": {
+    "all": "Semua",
+    "kana": "Kana",
+    "kanji": "Kanji",
+    "vocabulary": "Kosakata",
+    "general": "Umum",
+    "special": "Khusus"
+  },
+  "rarity": {
+    "common": "Umum",
+    "rare": "Langka",
+    "epic": "Epik",
+    "legendary": "Legendaris"
+  },
+  "notifications": {
+    "achievementUnlocked": "Pencapaian Terbuka!",
+    "congratulations": "Selamat!",
+    "youEarned": "Anda memperoleh"
+  },
+  "stats": {
+    "totalAchievements": "Total Pencapaian",
+    "unlockedAchievements": "Terbuka",
+    "completionRate": "Tingkat Penyelesaian",
+    "recentAchievements": "Pencapaian Terbaru"
+  }
+}
