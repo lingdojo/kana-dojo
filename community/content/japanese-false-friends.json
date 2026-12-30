@@ -492,9 +492,15 @@
     "example": "ノートにシールを貼った。"
   },
   {
-   "termA": "チャレンジ (charenji)",
-   "termB": "challenge (English)",
-   "explanation": "Often means trying something new. (Set 6)",
-   "example": "新しい料理にチャレンジしてみる。"
-}
+    "termA": "チャレンジ (charenji)",
+    "termB": "challenge (English)",
+    "explanation": "Often means trying something new. (Set 6)",
+    "example": "新しい料理にチャレンジしてみる。"
+  },
+  {
+    "termA": "コンセント (konsento)",
+    "termB": "consent (English)",
+    "explanation": "コンセント means electrical outlet. (Set 2)",
+    "example": "コンセントが足りないので延長コードを使います。"
+  }
 ]
