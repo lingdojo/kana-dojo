@@ -5,25 +5,32 @@ const mockCheckAnalyzeRateLimit = vi.fn();
 const mockGetRedisCachedJson = vi.fn();
 const mockSetRedisCachedJson = vi.fn();
 
+const mockExistsSync = vi.fn();
+const mockAnalyzerConstructor = vi.fn();
 const mockAnalyzerInit = vi.fn();
 const mockAnalyzerParse = vi.fn();
 
-vi.mock('node:module', () => ({
-  default: class MockModule {},
-  createRequire: () => ({
+vi.mock('node:fs', () => {
+  const existsSync = (path: string) => mockExistsSync(path);
+  return { default: { existsSync }, existsSync };
+});
+
+vi.mock('node:module', () => {
+  const createRequire = () => ({
     resolve: (pkg: string) => {
       if (pkg === 'kuromoji') {
         return '/fake/node_modules/kuromoji/src/kuromoji.js';
       }
       throw new Error(`Cannot resolve ${pkg}`);
     },
-  }),
-}));
+  });
+  return { default: { createRequire }, createRequire };
+});
 
-vi.mock('node:path', () => ({
-  default: {} as unknown as typeof import('node:path'),
-  join: (...args: string[]) => args.join('/'),
-}));
+vi.mock('node:path', () => {
+  const join = (...args: string[]) => args.join('/');
+  return { default: { join }, join };
+});
 
 vi.mock('@/shared/infra/server/rateLimit', () => ({
   checkAnalyzeRateLimit: (...args: unknown[]) =>
@@ -46,6 +53,10 @@ vi.mock('@/shared/infra/server/apiCache', () => ({
 }));
 
 class MockKuromojiAnalyzer {
+  constructor(options?: { dictPath?: string }) {
+    mockAnalyzerConstructor(options);
+  }
+
   init = mockAnalyzerInit;
   parse = mockAnalyzerParse;
 }
@@ -81,11 +92,14 @@ describe('POST /api/analyze-text', () => {
     mockCheckAnalyzeRateLimit.mockReset();
     mockGetRedisCachedJson.mockReset();
     mockSetRedisCachedJson.mockReset();
+    mockExistsSync.mockReset();
+    mockAnalyzerConstructor.mockReset();
     mockAnalyzerInit.mockReset();
     mockAnalyzerParse.mockReset();
 
     mockCheckAnalyzeRateLimit.mockResolvedValue(allowedRateLimitResult());
     mockGetRedisCachedJson.mockResolvedValue(null);
+    mockExistsSync.mockReturnValue(true);
     mockAnalyzerInit.mockResolvedValue(undefined);
   });
 
@@ -133,6 +147,29 @@ describe('POST /api/analyze-text', () => {
     expect(mockAnalyzerInit).toHaveBeenCalledTimes(1);
     expect(mockAnalyzerParse).toHaveBeenCalledWith('日本語');
     expect(mockSetRedisCachedJson).toHaveBeenCalledTimes(1);
+  });
+
+  it('uses the resolved kuromoji dictionary when it exists', async () => {
+    mockAnalyzerParse.mockResolvedValue([]);
+
+    const response = await callPost({ text: '食べる' });
+
+    expect(response.status).toBe(200);
+    expect(mockAnalyzerConstructor).toHaveBeenCalledWith({
+      dictPath: '/fake/node_modules/kuromoji/dict/',
+    });
+  });
+
+  it('falls back to node_modules when the resolved dictionary is missing', async () => {
+    mockExistsSync.mockReturnValue(false);
+    mockAnalyzerParse.mockResolvedValue([]);
+
+    const response = await callPost({ text: '食べる' });
+
+    expect(response.status).toBe(200);
+    expect(mockAnalyzerConstructor).toHaveBeenCalledWith({
+      dictPath: `${process.cwd()}/node_modules/kuromoji/dict`,
+    });
   });
 
   it('retries analyzer initialization after an init failure', async () => {
