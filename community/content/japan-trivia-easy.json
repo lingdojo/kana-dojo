@@ -396,27 +396,27 @@
     "correctIndex": 0
   },
   {
-  "question": "What is the Japanese custom of removing shoes before entering a home called?",
-  "difficulty": "medium",
-  "answers": [
-    "Genkan",
-    "Omotenashi",
-    "Karaoke",
-    "Matsuri"
-  ],
-  "correctIndex": 0
-},
+    "question": "What is the Japanese custom of removing shoes before entering a home called?",
+    "difficulty": "medium",
+    "answers": [
+      "Genkan",
+      "Omotenashi",
+      "Karaoke",
+      "Matsuri"
+    ],
+    "correctIndex": 0
+  },
   {
-  "question": "Which Japanese dish consists of rice balls often wrapped in seaweed?",
-  "difficulty": "easy",
-  "answers": [
-    "Onigiri",
-    "Tempura",
-    "Sukiyaki",
-    "Yakitori"
-  ],
-  "correctIndex": 0
-},
+    "question": "Which Japanese dish consists of rice balls often wrapped in seaweed?",
+    "difficulty": "easy",
+    "answers": [
+      "Onigiri",
+      "Tempura",
+      "Sukiyaki",
+      "Yakitori"
+    ],
+    "correctIndex": 0
+  },
   {
     "question": "What is the traditional Japanese garment worn on special occasions called?",
     "difficulty": "easy",
@@ -461,37 +461,48 @@
     ],
     "correctIndex": 0
   },
-{
-  "question": "Which city is known for its beef brand Kobe?",
-  "difficulty": "easy",
-  "answers": [
-    "Kobe",
-    "Nagoya",
-    "Kanazawa",
-    "Hiroshima"
-  ],
-  "correctIndex": 0
-},
-{
-  "question": "What is the Japanese term for a hot spring?",
-  "difficulty": "easy",
-  "answers": [
-    "Onsen",
-    "Sentou",
-    "Ryokan",
-    "Izakaya"
-  ],
-  "correctIndex": 0
-},
   {
-  "question": "Which city is known for its beef brand Kobe?",
-  "difficulty": "easy",
-  "answers": [
-    "Kobe",
-    "Nagoya",
-    "Kanazawa",
-    "Hiroshima"
-  ],
-  "correctIndex": 0
-}
+    "question": "Which city is known for its beef brand Kobe?",
+    "difficulty": "easy",
+    "answers": [
+      "Kobe",
+      "Nagoya",
+      "Kanazawa",
+      "Hiroshima"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the Japanese term for a hot spring?",
+    "difficulty": "easy",
+    "answers": [
+      "Onsen",
+      "Sentou",
+      "Ryokan",
+      "Izakaya"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which city is known for its beef brand Kobe?",
+    "difficulty": "easy",
+    "answers": [
+      "Kobe",
+      "Nagoya",
+      "Kanazawa",
+      "Hiroshima"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the traditional Japanese art of paper folding called? (Community variation 4)",
+    "difficulty": "easy",
+    "answers": [
+      "Origami",
+      "Ikebana",
+      "Kintsugi",
+      "Shodo"
+    ],
+    "correctIndex": 0
+  }
 ]
