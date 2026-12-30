@@ -248,7 +248,8 @@ const useTranslatorStore = create<TranslatorState>()((set, get) => ({
         : 'en';
 
     set({
-      sourceText: decodeURIComponent(text),
+      // URLSearchParams.get() has already decoded the shared text.
+      sourceText: text,
       sourceLanguage,
       targetLanguage,
       autoDetect: false,
