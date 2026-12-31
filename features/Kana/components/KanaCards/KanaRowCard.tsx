@@ -17,16 +17,33 @@ interface KanaRowCardProps {
   globalIndex: number;
 }
 
-const renderSeparatedText = (items: string[], separatorClassName: string) =>
-  items.map((item, index) => (
-    <span key={`${item}-${index}`}>
-      {item}
-      {index < items.length - 1 && (
-        <span aria-hidden='true' className={separatorClassName}>
-          ・
+const KANA_TEXT_CLASS =
+  'text-[2.1rem] font-normal tracking-wide text-(--main-color) sm:text-[2.5rem]';
+const ROMAJI_TEXT_CLASS =
+  'text-[1.6rem] font-normal tracking-wide text-(--secondary-color)';
+const SEPARATOR_CLASS = 'text-(--border-color)';
+
+// Each kana is stacked on top of its romaji in a shared column, so the two
+// always line up regardless of their different widths and font sizes.
+const renderKanaColumns = (kana: string[], romaji: string[]) =>
+  kana.map((char, index) => (
+    <div key={`${char}-${index}`} className='flex items-center'>
+      <div className='flex flex-col items-center gap-1'>
+        <span className={KANA_TEXT_CLASS} lang='ja'>
+          {char}
         </span>
+        <span className={ROMAJI_TEXT_CLASS}>{romaji[index] ?? ''}</span>
+      </div>
+      {index < kana.length - 1 && (
+        <div
+          aria-hidden='true'
+          className={clsx('flex flex-col items-center gap-1', SEPARATOR_CLASS)}
+        >
+          <span className={KANA_TEXT_CLASS}>・</span>
+          <span className={ROMAJI_TEXT_CLASS}>・</span>
+        </div>
       )}
-    </span>
+    </div>
   ));
 
 const KanaRowCard = ({ kanaGroup, globalIndex }: KanaRowCardProps) => {
@@ -94,17 +111,9 @@ const KanaRowCard = ({ kanaGroup, globalIndex }: KanaRowCardProps) => {
         {rowLabel}
       </button>
 
-      {/* Kana row (large) + Romaji row (smaller) */}
-      <div className='flex w-full flex-col items-start gap-1'>
-        <div
-          className='text-[2.1rem] font-normal tracking-wide text-(--main-color) sm:text-[2.5rem]'
-          lang='ja'
-        >
-          {renderSeparatedText(kanaGroup.kana, 'text-(--border-color)')}
-        </div>
-        <div className='text-[1.6rem] font-normal tracking-wide text-(--secondary-color)'>
-          {renderSeparatedText(kanaGroup.romanji, 'text-(--border-color)')}
-        </div>
+      {/* Each kana with its romaji reading directly underneath */}
+      <div className='flex w-full flex-wrap items-start'>
+        {renderKanaColumns(kanaGroup.kana, kanaGroup.romanji)}
       </div>
     </div>
   );
