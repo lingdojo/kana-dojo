@@ -440,9 +440,9 @@
     "explanation": "な-adjectives require な before nouns. (Pattern set 6)"
   },
   {
-  "wrong": "会議は三時からで始まります。",
-  "correct": "会議は三時から始まります。",
-  "explanation": "Remove unnecessary particle after から. (Pattern set 5)"
+    "wrong": "会議は三時からで始まります。",
+    "correct": "会議は三時から始まります。",
+    "explanation": "Remove unnecessary particle after から. (Pattern set 5)"
   },
   {
     "wrong": "図書館に本を借りました。",
@@ -450,8 +450,18 @@
     "explanation": "で marks location of action. (Pattern set 6)"
   },
   {
-  "wrong": "日本語が好きをです。",
-  "correct": "日本語が好きです。",
-  "explanation": "好き takes が, not を. (Pattern set 4)"
+    "wrong": "日本語が好きをです。",
+    "correct": "日本語が好きです。",
+    "explanation": "好き takes が, not を. (Pattern set 4)"
+  },
+  {
+    "wrong": "駅まで十分歩きますかかる。",
+    "correct": "駅まで歩いて十分かかる。",
+    "explanation": "Use natural collocation and order. (Pattern set 4)"
+  },
+  {
+    "wrong": "駅まで十分歩きますかかる。",
+    "correct": "駅まで歩いて十分かかる。",
+    "explanation": "Use natural collocation and order. (Pattern set 6)"
   }
 ]

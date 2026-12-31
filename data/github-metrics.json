@@ -6180,5 +6180,49 @@
       "forks": 3,
       "contributors": 3
     }
+  },
+  {
+    "collectedAt": "2026-12-30T00:01:20.793Z",
+    "stars": 4077,
+    "forks": 4249,
+    "contributors": 4050,
+    "diff": {
+      "stars": 5,
+      "forks": 6,
+      "contributors": 7
+    }
+  },
+  {
+    "collectedAt": "2026-12-30T12:01:03.109Z",
+    "stars": 4079,
+    "forks": 4252,
+    "contributors": 4052,
+    "diff": {
+      "stars": 2,
+      "forks": 3,
+      "contributors": 2
+    }
+  },
+  {
+    "collectedAt": "2026-12-31T00:00:52.380Z",
+    "stars": 4082,
+    "forks": 4254,
+    "contributors": 4054,
+    "diff": {
+      "stars": 3,
+      "forks": 2,
+      "contributors": 2
+    }
+  },
+  {
+    "collectedAt": "2026-12-31T12:00:48.234Z",
+    "stars": 4085,
+    "forks": 4258,
+    "contributors": 4055,
+    "diff": {
+      "stars": 3,
+      "forks": 4,
+      "contributors": 1
+    }
   }
 ]
