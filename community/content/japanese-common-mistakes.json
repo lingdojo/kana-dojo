@@ -463,5 +463,10 @@
     "wrong": "駅まで十分歩きますかかる。",
     "correct": "駅まで歩いて十分かかる。",
     "explanation": "Use natural collocation and order. (Pattern set 6)"
+  },
+  {
+    "wrong": "私は兄さんが二人います。",
+    "correct": "私は兄が二人います。",
+    "explanation": "Use 兄 for your own older brother. (Pattern set 2)"
   }
 ]
