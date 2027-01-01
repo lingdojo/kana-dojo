@@ -32,12 +32,35 @@ export function extractHeadings(content: string): Heading[] {
   const headings: Heading[] = [];
   const usedIds = new Map<string, number>();
 
-  // Match h2, h3, h4 headings in markdown format
   // Matches: ## Heading, ### Heading, #### Heading
-  const headingRegex = /^(#{2,4})\s+(.+)$/gm;
+  const headingRegex = /^(#{2,4})\s+(.+)$/;
+  // A fenced code block opens with three or more backticks or tildes
+  const fenceRegex = /^\s{0,3}(`{3,}|~{3,})/;
 
-  let match;
-  while ((match = headingRegex.exec(content)) !== null) {
+  // The fence that opened the code block we are inside, if any
+  let openFence: string | null = null;
+
+  for (const line of content.split(/\r?\n/)) {
+    const fence = fenceRegex.exec(line)?.[1];
+    if (fence) {
+      if (openFence === null) {
+        openFence = fence;
+      } else if (
+        fence[0] === openFence[0] &&
+        fence.length >= openFence.length
+      ) {
+        openFence = null;
+      }
+      continue;
+    }
+
+    // A "## ..." line inside a code block is code (a shell or Python
+    // comment, for example), not a heading of the post
+    if (openFence !== null) continue;
+
+    const match = headingRegex.exec(line);
+    if (!match) continue;
+
     const level = match[1].length as 2 | 3 | 4;
     const text = match[2].trim();
 
