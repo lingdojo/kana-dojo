@@ -463,5 +463,10 @@
     "wrong": "駅まで十分歩きますかかる。",
     "correct": "駅まで歩いて十分かかる。",
     "explanation": "Use natural collocation and order. (Pattern set 6)"
+  },
+  {
+    "wrong": "日本語が好きをです。",
+    "correct": "日本語が好きです。",
+    "explanation": "好き takes が, not を. (Pattern set 6)"
   }
 ]
