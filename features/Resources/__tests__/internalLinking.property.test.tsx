@@ -15,6 +15,7 @@ import {
   RelatedCategories,
   getRelatedCategories,
 } from '../components/RelatedCategories';
+import { formatResourceCount } from '../lib/formatResourceCount';
 import {
   CATEGORY_IDS,
   type Category,
@@ -239,7 +240,9 @@ describe('Property 14: Internal Linking Presence', () => {
 
             // Each related category should show its resource count
             for (const relatedCat of related) {
-              expect(html).toContain(`${relatedCat.resourceCount} resources`);
+              expect(html).toContain(
+                formatResourceCount(relatedCat.resourceCount),
+              );
             }
 
             cleanup();

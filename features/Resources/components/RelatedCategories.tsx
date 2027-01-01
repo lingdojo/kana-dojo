@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import type { Category, CategoryWithCount } from '../types';
 import { cn } from '@/shared/utils/utils';
+import { formatResourceCount } from '../lib/formatResourceCount';
 
 interface RelatedCategoriesProps {
   /** Current category to find related categories for */
@@ -97,14 +98,14 @@ export function RelatedCategories({
             <Link
               href={`${basePath}/${category.id}`}
               className='group flex cursor-pointer items-center justify-between rounded-lg border border-(--border-color) bg-(--background-color) p-3 transition-colors hover:border-(--main-color) hover:shadow-sm focus-visible:ring-2 focus-visible:ring-(--main-color) focus-visible:ring-offset-2 focus-visible:outline-none'
-              aria-label={`${category.name} - ${category.resourceCount} resources`}
+              aria-label={`${category.name} - ${formatResourceCount(category.resourceCount)}`}
             >
               <div className='flex-1'>
                 <span className='font-medium text-(--main-color) group-hover:text-(--main-color)'>
                   {category.name}
                 </span>
                 <p className='mt-0.5 text-xs text-(--secondary-color)'>
-                  {category.resourceCount} resources
+                  {formatResourceCount(category.resourceCount)}
                 </p>
               </div>
               <ArrowRight
@@ -129,4 +130,3 @@ export function RelatedCategories({
     </section>
   );
 }
-

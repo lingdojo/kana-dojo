@@ -2,6 +2,7 @@
 
 import React, { useRef, useCallback } from 'react';
 import { cn } from '@/shared/utils/utils';
+import { formatResourceCount } from '../lib/formatResourceCount';
 import type { Resource } from '../types';
 import { ResourceCard } from './ResourceCard';
 
@@ -171,7 +172,7 @@ export function ResourceGrid({
           className,
         )}
         role='list'
-        aria-label={`${resources.length} resources`}
+        aria-label={formatResourceCount(resources.length)}
       >
         {resources.map((resource, index) => (
           <div key={resource.id} role='listitem'>
@@ -188,4 +189,3 @@ export function ResourceGrid({
 }
 
 export default ResourceGrid;
-
