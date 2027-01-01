@@ -204,10 +204,16 @@
   "english": "It has been three months since I started studying Japanese.",
   "jlpt": "N5"
 },
-  {
-    "japanese": "この漢字の読み方を教えてください。",
-    "romaji": "Kono kanji no yomikata o oshiete kudasai.",
-    "english": "Please tell me how to read this kanji.",
-    "jlpt": "N5"
-  }
+{
+  "japanese": "この漢字の読み方を教えてください。",
+  "romaji": "Kono kanji no yomikata o oshiete kudasai.",
+  "english": "Please tell me how to read this kanji.",
+  "jlpt": "N5"
+},
+{
+  "japanese": "宿題を忘れないように、カレンダーに書いておきます。",
+  "romaji": "Shukudai o wasurenai you ni, karendaa ni kaite okimasu.",
+  "english": "I'll put it in my calendar so I won't forget homework.",
+  "jlpt": "N4"
+}
 ]
