@@ -1,5 +1,6 @@
 'use client';
-import { useAudioPreferences } from '@/features/Preferences';
+
+import AudioButton from './AudioButton';
 
 interface SSRAudioButtonProps {
   text: string;
@@ -13,15 +14,8 @@ interface SSRAudioButtonProps {
   autoPlayTrigger?: string | number;
 }
 
-const SSRAudioButton: React.FC<SSRAudioButtonProps> = _props => {
-  const { pronunciationEnabled } = useAudioPreferences();
-
-  if (!pronunciationEnabled) {
-    return null;
-  }
-
-  // TODO: Re-enable by rendering AudioButton once pronunciation UX is finalized.
-  return null;
+const SSRAudioButton: React.FC<SSRAudioButtonProps> = props => {
+  return <AudioButton {...props} />;
 };
 
 export default SSRAudioButton;
