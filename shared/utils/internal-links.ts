@@ -4,6 +4,8 @@
  * Good internal linking improves crawlability and page authority distribution
  */
 
+import { removeLocaleFromPath } from '@/shared/utils/pathUtils';
+
 const SITE_URL = 'https://kanadojo.com';
 
 export interface InternalLink {
@@ -366,7 +368,7 @@ export function generateBreadcrumbLinks(
   const breadcrumbs = [{ name: 'Home', url: `/${locale}` }];
 
   // Remove locale prefix and split path
-  const pathWithoutLocale = pathname.replace(/^\/(en|es)/, '');
+  const pathWithoutLocale = removeLocaleFromPath(pathname);
   const segments = pathWithoutLocale.split('/').filter(Boolean);
 
   let currentPath = `/${locale}`;
