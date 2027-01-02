@@ -22,6 +22,43 @@ describe('adaptiveSelection v2', () => {
     storage.clear();
   });
 
+  it('keeps answers and other characters while history is loading', async () => {
+    const key = 'kanadojo-adaptive-weights-slow-load';
+    storage.set(key, {
+      version: 2,
+      weights: { a: { correct: 3, wrong: 1 }, b: { correct: 2, wrong: 0 } },
+    });
+    const selector = createAdaptiveSelector('slow-load');
+    const loading = selector.ensureLoaded();
+    selector.markCharacterSeen('a');
+    selector.updateCharacterWeight('a', false);
+    await loading;
+
+    expect(selector.getCharacterWeight('a')).toMatchObject({
+      historicalCorrect: 3,
+      historicalWrong: 2,
+      sessionWrong: 1,
+      seenCountInSession: 1,
+      lastSeenSelectionIndex: 0,
+    });
+    expect(storage.get(key)).toEqual({
+      version: 2,
+      weights: { a: { correct: 3, wrong: 2 }, b: { correct: 2, wrong: 0 } },
+    });
+  });
+
+  it('does not restore cleared history when a pending load completes', async () => {
+    const key = 'kanadojo-adaptive-weights-reset';
+    storage.set(key, { version: 2, weights: { a: { correct: 1, wrong: 0 } } });
+    const selector = createAdaptiveSelector('reset');
+    const loading = selector.ensureLoaded();
+    await selector.reset();
+    await loading;
+
+    expect(selector.getStats().totalCharacters).toBe(0);
+    expect(storage.has(key)).toBe(false);
+  });
+
   it('persists historical stats without time fields', async () => {
     const selector = createAdaptiveSelector('test-persist');
     await selector.ensureLoaded();
