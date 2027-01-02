@@ -446,5 +446,12 @@
   "english": "What are you talking about?!",
   "region": "Kansai",
   "note": "Classic comedic retort (tsukkomi). (Set 2)"
+},
+{
+  "dialect": "〜ばい",
+  "standardJapanese": "〜だよ",
+  "english": "sentence ending",
+  "region": "Fukuoka",
+  "note": "Assertive friendly ending. (Set 3)"
 }
 ]
