@@ -200,6 +200,38 @@ describe('TSV Parser', () => {
       expect(result.noteTypes[0].flds[1].name).toBe('Back');
     });
 
+    it('keeps a multi-word example in the last named field', async () => {
+      const result = await parseTSV(
+        'Front\tBack\tExample\n猫\tcat\tA black cat',
+      );
+
+      expect(result.notes[0].fields).toEqual(['猫', 'cat', 'A black cat']);
+      expect(result.notes[0].tags).toEqual([]);
+      expect(result.noteTypes[0].flds[2].name).toBe('Example');
+    });
+
+    it('uses a named tags column even for a single tag before the last field', async () => {
+      const result = await parseTSV(
+        'Front\t TAGS \tBack\n猫\tanimals\tblack cat',
+      );
+
+      expect(result.notes[0].fields).toEqual(['猫', 'black cat']);
+      expect(result.notes[0].tags).toEqual(['animals']);
+      expect(result.noteTypes[0].flds.map(field => field.name)).toEqual([
+        'Front',
+        'Back',
+      ]);
+    });
+
+    it('lets an explicit tagsColumnIndex override the header', async () => {
+      const result = await parseTSV('Front\tBack\tTags\n猫\tcat\tblack cat', {
+        tagsColumnIndex: -1,
+      });
+
+      expect(result.notes[0].fields).toEqual(['猫', 'cat', 'black cat']);
+      expect(result.notes[0].tags).toEqual([]);
+    });
+
     it('should handle tags column', async () => {
       const content = 'front\tback\ttag1 tag2\nfront2\tback2\ttag3';
       const result = await parseTSV(content, {
