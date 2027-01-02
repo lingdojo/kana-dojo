@@ -7,6 +7,22 @@ import {
 describe('normalizeAnswerValue', () => {
   it('trims, lowercases, and applies NFC normalization', () => {
     expect(normalizeAnswerValue('  Ｈｅｌｌｏ  ')).toBe('ｈｅｌｌｏ');
+    expect(normalizeAnswerValue('たへ\u3099る')).toBe('たべる');
+  });
+
+  it('strips invisible format characters introduced by copy-paste', () => {
+    expect(normalizeAnswerValue('\uFEFFAmerica\u200B')).toBe('america');
+    expect(normalizeAnswerValue('to\u200C\u200D\u2060\u00AD speak')).toBe(
+      'to speak',
+    );
+  });
+
+  it('collapses repeated, non-breaking, and full-width spaces', () => {
+    expect(normalizeAnswerValue('United\u00A0\u00A0States')).toBe(
+      'united states',
+    );
+    expect(normalizeAnswerValue('well\u3000then')).toBe('well then');
+    expect(normalizeAnswerValue('  to   the\tpoint  ')).toBe('to the point');
   });
 });
 

@@ -7,11 +7,23 @@ export function removeVerbDuplicates(meanings: string[]): string[] {
 }
 
 /**
+ * Invisible format characters commonly introduced when copying text from web
+ * pages, PDFs, or dictionaries (soft hyphen, zero-width space/joiners, word
+ * joiner, BOM).
+ */
+const INVISIBLE_FORMAT_CHARS = /[\u00AD\u200B-\u200D\u2060\uFEFF]/g;
+
+/**
  * Case/whitespace-insensitive baseline used for reverse (Japanese) answers
  * and as the starting point for meaning answers.
  */
 export const normalizeAnswerValue = (value: string): string =>
-  value.trim().normalize('NFC').toLowerCase();
+  value
+    .replace(INVISIBLE_FORMAT_CHARS, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .normalize('NFC')
+    .toLowerCase();
 
 /**
  * A lone English infinitive marker or article is optional. Compound prefixes
