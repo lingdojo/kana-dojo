@@ -18,7 +18,7 @@ export function parseOklch(
   if (!match) return null;
 
   let L = parseFloat(match[1]);
-  if (L > 1) L = L / 100; // Normalize percentage to 0-1
+  if (match[0].includes('%') || L > 1) L /= 100;
 
   return {
     L,

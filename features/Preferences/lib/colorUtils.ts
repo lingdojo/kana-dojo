@@ -4,6 +4,8 @@
  * following WCAG 2.1 accessibility guidelines.
  */
 
+import { parseOklch } from '../data/themes/themeColors';
+
 interface RGB {
   r: number;
   g: number;
@@ -18,7 +20,7 @@ interface HSL {
 
 /**
  * Parse any CSS color format to RGB values (0-255)
- * Supports: hex (#fff, #ffffff), rgb(), rgba(), hsl(), hsla()
+ * Supports: hex (#fff, #ffffff), rgb(), rgba(), hsl(), hsla(), theme oklch()
  */
 export function parseColor(color: string): RGB {
   const trimmed = color.trim().toLowerCase();
@@ -38,7 +40,39 @@ export function parseColor(color: string): RGB {
     return parseHsl(trimmed);
   }
 
+  if (trimmed.startsWith('oklch(')) {
+    const parsed = parseOklch(trimmed);
+    if (parsed) return oklchToRgb(parsed.L, parsed.C, parsed.H);
+  }
+
   throw new Error(`Unsupported color format: ${color}`);
+}
+
+// Convert polar OKLCH to Oklab, then linear sRGB.
+// https://bottosson.github.io/posts/oklab/#converting-from-oklab-to-linear-srgb
+function oklchToRgb(lightness: number, chroma: number, hue: number): RGB {
+  const radians = (hue * Math.PI) / 180;
+  const a = chroma * Math.cos(radians);
+  const b = chroma * Math.sin(radians);
+  const l = (lightness + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+  const m = (lightness - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+  const s = (lightness - 0.0894841775 * a - 1.291485548 * b) ** 3;
+
+  // Clip out-of-gamut channels before encoding them as 8-bit sRGB.
+  function encode(value: number): number {
+    const channel = Math.max(0, Math.min(1, value));
+    const encoded =
+      channel <= 0.0031308
+        ? 12.92 * channel
+        : 1.055 * channel ** (1 / 2.4) - 0.055;
+    return Math.round(encoded * 255);
+  }
+
+  return {
+    r: encode(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s),
+    g: encode(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s),
+    b: encode(-0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s),
+  };
 }
 
 /**

@@ -14,9 +14,20 @@ import {
   getHueDifference,
 } from './colorUtils';
 import { validateTheme, validateAllThemes } from './themeValidator';
-import themeSets from '../data/themes';
+import themeSets from '../data/themes/themes';
 
 describe('Color Parsing', () => {
+  it.each([
+    ['oklch(1% 0 0)', '#000000'],
+    ['oklch(1 0 0)', '#ffffff'],
+    ['oklch(50% 0 0)', '#636363'],
+    ['oklch(62.7955% 0.257683 29.2339 / 1)', '#ff0000'],
+    ['oklch(0.86644 0.29483 142.495)', '#00ff00'],
+    ['oklch(45.2014% 0.31321 264.052)', '#0000ff'],
+  ])('converts %s to %s', (color, hex) => {
+    expect(parseColor(color)).toEqual(parseColor(hex));
+  });
+
   it('parses hex colors correctly', () => {
     expect(parseColor('#ffffff')).toEqual({ r: 255, g: 255, b: 255 });
     expect(parseColor('#000000')).toEqual({ r: 0, g: 0, b: 0 });
@@ -224,8 +235,9 @@ describe('Theme Audit - All Existing Themes', () => {
           );
         });
       }
-      // Don't fail the test - just report
-      expect(true).toBe(true);
+      // Contrast issues are reported above, but the audit must cover each theme.
+      expect(result.themeId).toBe(theme.id);
+      expect(result.isValid).toBe(result.issues.length === 0);
     });
   });
 });
