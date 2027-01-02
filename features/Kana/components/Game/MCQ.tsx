@@ -1,9 +1,13 @@
 'use client';
 import clsx from 'clsx';
 import { useState, useEffect, useRef, useMemo, useCallback, memo } from 'react';
-import { kana } from '@/features/Kana/data/kana';
 import useKanaStore from '@/features/Kana/store/useKanaStore';
-import { Random } from 'random-js';
+import type { KanaCharacter } from '@/features/Kana/lib/flattenKanaGroup';
+import {
+  buildKanaMcqOptions,
+  getUniqueKanaItems,
+  selectKanaMcqQuestion,
+} from '@/features/Kana/lib/kanaQuizOptions';
 import { useCorrect, useError } from '@/shared/hooks/generic/useAudio';
 // import GameIntel from '@/shared/ui-composite/Game/GameIntel';
 import { buttonBorderStyles } from '@/shared/utils/styles';
@@ -16,9 +20,6 @@ import { getGlobalAdaptiveSelector } from '@/shared/utils/adaptiveSelection';
 import { useSmartReverseMode } from '@/shared/hooks/game/useSmartReverseMode';
 import { useAdaptiveOptionCount } from '@/shared/hooks/game/useAdaptiveOptionCount';
 import useClassicSessionStore from '@/shared/store/useClassicSessionStore';
-import { getUniqueIncorrectOptions } from '@/features/Kana/lib/getUniqueIncorrectOptions';
-
-const random = new Random();
 
 // Get the global adaptive selector for weighted character selection
 const adaptiveSelector = getGlobalAdaptiveSelector();
@@ -133,157 +134,102 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
 
   const isProcessingRef = useRef(false);
 
-  const selectedKana = useMemo(
-    () => kanaGroupIndices.map(i => kana[i].kana).flat(),
-    [kanaGroupIndices],
-  );
-  const selectedRomaji = useMemo(
-    () => kanaGroupIndices.map(i => kana[i].romanji).flat(),
+  const selectedKanaItems = useMemo(
+    () => getUniqueKanaItems(kanaGroupIndices),
     [kanaGroupIndices],
   );
 
-  // For normal pick mode
-  const selectedPairs = useMemo<Record<string, string>>(
+  // Store the chosen KanaCharacter in state so reverse mode never re-rolls mid-question
+  const [currentQuestion, setCurrentQuestion] = useState<KanaCharacter | null>(
     () =>
-      Object.fromEntries(
-        selectedKana.map((key, i) => [key, selectedRomaji[i] ?? '']),
-      ),
-    [selectedKana, selectedRomaji],
+      selectKanaMcqQuestion({
+        items: selectedKanaItems,
+        isReverse,
+        selector: adaptiveSelector,
+      }),
   );
 
-  // For reverse pick mode
-  const selectedPairs1 = useMemo<Record<string, string>>(
-    () =>
-      Object.fromEntries(
-        selectedRomaji.map((key, i) => [key, selectedKana[i] ?? '']),
-      ),
-    [selectedRomaji, selectedKana],
-  );
-  const selectedPairs2 = useMemo<Record<string, string>>(
-    () =>
-      Object.fromEntries(
-        selectedRomaji
-          .map((key, i) => [key, selectedKana[i] ?? ''])
-          .reverse(),
-      ),
-    [selectedRomaji, selectedKana],
-  );
-  const reversedPairs1 = useMemo<Record<string, string>>(
-    () =>
-      Object.fromEntries(
-        Object.entries(selectedPairs1).map(([key, value]) => [value, key]),
-      ),
-    [selectedPairs1],
-  );
-  const reversedPairs2 = useMemo<Record<string, string>>(
-    () =>
-      Object.fromEntries(
-        Object.entries(selectedPairs2).map(([key, value]) => [value, key]),
-      ),
-    [selectedPairs2],
-  );
+  useEffect(() => {
+    if (selectedKanaItems.length === 0) return;
 
-  // State for normal pick mode - uses weighted selection for adaptive learning
-  const [correctKanaChar, setCorrectKanaChar] = useState(() => {
-    if (selectedKana.length === 0) return '';
-    const selected = adaptiveSelector.selectWeightedCharacter(selectedKana);
-    adaptiveSelector.markCharacterSeen(selected);
-    return selected;
-  });
-  const correctRomajiChar = selectedPairs[correctKanaChar];
-
-  // State for reverse pick mode - uses weighted selection for adaptive learning
-  const [correctRomajiCharReverse, setCorrectRomajiCharReverse] = useState(
-    () => {
-      if (selectedRomaji.length === 0) return '';
-      const selected = adaptiveSelector.selectWeightedCharacter(selectedRomaji);
-      adaptiveSelector.markCharacterSeen(selected);
-      return selected;
-    },
-  );
-  const correctKanaCharReverse = random.bool()
-    ? selectedPairs1[correctRomajiCharReverse]
-    : selectedPairs2[correctRomajiCharReverse];
-
-  // Get incorrect options based on mode and current option count
-  const getIncorrectOptions = useCallback(
-    (count: number) => {
-      const incorrectCount = count - 1; // One slot is for the correct answer
-      if (!isReverse) {
-        const { [correctKanaChar]: _, ...incorrectPairs } = selectedPairs;
-        void _;
-        return getUniqueIncorrectOptions(
-          correctRomajiChar,
-          Object.values(incorrectPairs).sort(
-            () => random.real(0, 1) - 0.5,
-          ),
-          incorrectCount,
-        );
-      } else {
-        const { [correctRomajiCharReverse]: _, ...incorrectPairs } =
-          random.bool() ? selectedPairs1 : selectedPairs2;
-        void _;
-        return getUniqueIncorrectOptions(
-          correctKanaCharReverse,
-          Object.values(incorrectPairs).sort(
-            () => random.real(0, 1) - 0.5,
-          ),
-          incorrectCount,
-        );
-      }
-    },
-    [
-      isReverse,
-      correctKanaChar,
-      correctKanaCharReverse,
-      correctRomajiChar,
-      correctRomajiCharReverse,
-      selectedPairs,
-      selectedPairs1,
-      selectedPairs2,
-    ],
-  );
-
-  const [shuffledVariants, setShuffledVariants] = useState(() => {
-    const incorrectOptions = getIncorrectOptions(optionCount);
-    return isReverse
-      ? [correctKanaCharReverse, ...incorrectOptions].sort(
-          () => random.real(0, 1) - 0.5,
+    // Sync active question when the selected kana pool populates or changes.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setCurrentQuestion(prev => {
+      if (
+        prev &&
+        selectedKanaItems.some(
+          item => item.kana === prev.kana && item.romaji === prev.romaji,
         )
-      : [correctRomajiChar, ...incorrectOptions].sort(
-          () => random.real(0, 1) - 0.5,
-        );
-  });
+      ) {
+        return prev;
+      }
+      return selectKanaMcqQuestion({
+        items: selectedKanaItems,
+        isReverse,
+        selector: adaptiveSelector,
+      });
+    });
+  }, [selectedKanaItems, isReverse]);
+
+  const correctKanaChar = currentQuestion?.kana ?? '';
+  const correctRomajiChar = currentQuestion?.romaji ?? '';
+  const correctRomajiCharReverse = correctRomajiChar;
+  const correctKanaCharReverse = correctKanaChar;
+
+  const [shuffledVariants, setShuffledVariants] = useState(() =>
+    buildKanaMcqOptions({
+      question: currentQuestion,
+      items: selectedKanaItems,
+      isReverse,
+      optionCount,
+    }),
+  );
 
   const [wrongSelectedAnswers, setWrongSelectedAnswers] = useState<string[]>(
     [],
   );
 
-  // Update shuffled variants when correct character or option count changes
+  const optionsKey = useMemo(
+    () =>
+      `${currentQuestion?.kana ?? ''}:${currentQuestion?.romaji ?? ''}:${isReverse ? 'r' : 'n'}:${optionCount}:${selectedKanaItems.map(item => item.kana).join(',')}`,
+    [currentQuestion, isReverse, optionCount, selectedKanaItems],
+  );
+  const lastOptionsKeyRef = useRef<string | null>(null);
+
+  // Update shuffled variants only when the question, script pool, mode, or option count changes
   useEffect(() => {
-    const incorrectOptions = getIncorrectOptions(optionCount);
+    if (
+      currentQuestion &&
+      !selectedKanaItems.some(
+        item =>
+          item.kana === currentQuestion.kana &&
+          item.romaji === currentQuestion.romaji,
+      )
+    ) {
+      return;
+    }
+
+    if (lastOptionsKeyRef.current === null) {
+      lastOptionsKeyRef.current = optionsKey;
+      return;
+    }
+    if (lastOptionsKeyRef.current === optionsKey) return;
+    lastOptionsKeyRef.current = optionsKey;
+
     setShuffledVariants(
-      isReverse
-        ? [correctKanaCharReverse, ...incorrectOptions].sort(
-            () => random.real(0, 1) - 0.5,
-          )
-        : [correctRomajiChar, ...incorrectOptions].sort(
-            () => random.real(0, 1) - 0.5,
-          ),
+      buildKanaMcqOptions({
+        question: currentQuestion,
+        items: selectedKanaItems,
+        isReverse,
+        optionCount,
+      }),
     );
-  }, [
-    isReverse,
-    correctRomajiCharReverse,
-    correctKanaChar,
-    correctRomajiChar,
-    correctKanaCharReverse,
-    optionCount,
-    getIncorrectOptions,
-  ]);
+    setWrongSelectedAnswers([]);
+  }, [optionsKey, currentQuestion, selectedKanaItems, isReverse, optionCount]);
 
   useEffect(() => {
     isProcessingRef.current = false;
-  }, [correctKanaChar, correctRomajiCharReverse, wrongSelectedAnswers]);
+  }, [optionsKey, wrongSelectedAnswers]);
 
   const buttonRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -428,58 +374,39 @@ const KanaMCQ = ({ isHidden }: KanaMCQProps) => {
 
   const handleOptionClick = useCallback(
     (selectedChar: string) => {
-      if (isProcessingRef.current) return;
+      if (isProcessingRef.current || !currentQuestion) return;
       isProcessingRef.current = true;
 
-      if (!isReverse) {
-        // Normal pick mode logic
-        if (selectedChar === correctRomajiChar) {
-          handleCorrectAnswer(correctKanaChar);
-          // Use weighted selection - prioritizes characters user struggles with
-          const newKana = adaptiveSelector.selectWeightedCharacter(
-            selectedKana,
-            correctKanaChar,
-          );
-          adaptiveSelector.markCharacterSeen(newKana);
-          setCorrectKanaChar(newKana);
-        } else {
-          handleWrongAnswer(selectedChar);
-        }
+      const expectedOption = isReverse ? correctKanaChar : correctRomajiChar;
+      const trackingKey = isReverse ? correctRomajiChar : correctKanaChar;
+
+      if (selectedChar === expectedOption) {
+        handleCorrectAnswer(trackingKey);
+        setCurrentQuestion(
+          selectKanaMcqQuestion({
+            items: selectedKanaItems,
+            isReverse,
+            previousPrompt: trackingKey,
+            selector: adaptiveSelector,
+          }),
+        );
       } else {
-        // Reverse pick mode logic
-        if (
-          reversedPairs1[selectedChar] === correctRomajiCharReverse ||
-          reversedPairs2[selectedChar] === correctRomajiCharReverse
-        ) {
-          handleCorrectAnswer(correctRomajiCharReverse);
-          // Use weighted selection - prioritizes characters user struggles with
-          const newRomaji = adaptiveSelector.selectWeightedCharacter(
-            selectedRomaji,
-            correctRomajiCharReverse,
-          );
-          adaptiveSelector.markCharacterSeen(newRomaji);
-          setCorrectRomajiCharReverse(newRomaji);
-        } else {
-          handleWrongAnswer(selectedChar);
-        }
+        handleWrongAnswer(selectedChar);
       }
     },
     [
+      currentQuestion,
       isReverse,
+      correctKanaChar,
       correctRomajiChar,
       handleCorrectAnswer,
-      correctKanaChar,
-      selectedKana,
+      selectedKanaItems,
       handleWrongAnswer,
-      reversedPairs1,
-      reversedPairs2,
-      correctRomajiCharReverse,
-      selectedRomaji,
     ],
   );
 
   const displayChar = isReverse ? correctRomajiCharReverse : correctKanaChar;
-  if (!selectedKana || selectedKana.length === 0) {
+  if (selectedKanaItems.length === 0 || !currentQuestion) {
     return null;
   }
 
