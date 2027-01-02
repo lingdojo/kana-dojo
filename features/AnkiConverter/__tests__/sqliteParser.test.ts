@@ -23,6 +23,7 @@ import {
   getCardCount,
   validateAnkiDatabase,
 } from '../parsers/sqliteParser';
+import { buildJson } from '../lib/jsonBuilder';
 import { ConversionError, ErrorCode } from '../types';
 
 // sql.js instance
@@ -448,6 +449,38 @@ describe('SQLite Parser', () => {
   });
 
   describe('parseSQLite', () => {
+    it('keeps fields in note type order when col.models is empty', async () => {
+      const db = await openDatabase(
+        createAnkiDatabase({
+          schemaVersion: 15,
+          models: {},
+          notes: [
+            { id: 1, guid: 'a', mid: 10, fields: ['猫', 'cat'], tags: [] },
+            { id: 2, guid: 'b', mid: 20, fields: ['犬', 'いぬ'], tags: [] },
+          ],
+          cards: [
+            { id: 101, nid: 1, did: 1 },
+            { id: 102, nid: 2, did: 1 },
+          ],
+        }),
+      );
+      db.run(`
+        CREATE TABLE notetypes (id INTEGER, name TEXT, mtime_secs INTEGER, usn INTEGER, config BLOB);
+        CREATE TABLE fields (ntid INTEGER, ord INTEGER, name TEXT, config BLOB);
+        INSERT INTO notetypes (id, name) VALUES (10, 'Basic'), (20, 'Vocabulary');
+        INSERT INTO fields (ntid, ord, name) VALUES
+          (10, 1, 'Back'), (20, 0, 'Word'), (10, 0, 'Front'), (20, 1, 'Reading');
+      `);
+      const buffer = db.export().buffer as ArrayBuffer;
+      db.close();
+
+      const { decks } = buildJson(await parseSQLite(buffer));
+      expect(decks[0].cards).toMatchObject([
+        { type: 'basic', front: '猫', back: 'cat' },
+        { type: 'custom', fields: { Word: '犬', Reading: 'いぬ' } },
+      ]);
+    });
+
     it('should parse a complete Anki database', async () => {
       const dbBuffer = createAnkiDatabase({
         notes: [

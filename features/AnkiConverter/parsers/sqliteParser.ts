@@ -422,6 +422,23 @@ function parseFields(fieldsData: unknown[]): Field[] {
   });
 }
 
+function readFieldsByNoteType(db: Database) {
+  const byType = new Map<number, Pick<Field, 'name' | 'ord'>[]>();
+  const table = db.exec(
+    "SELECT name FROM sqlite_master WHERE type='table' AND name='fields'",
+  );
+  if (!table.length) return byType;
+
+  const rows = db.exec('SELECT ntid, ord, name FROM fields ORDER BY ntid, ord');
+  for (const [ntid, ord, name] of rows[0]?.values ?? []) {
+    const id = ntid as number;
+    const fields = byType.get(id) ?? [];
+    fields.push({ ord: ord as number, name: name as string });
+    byType.set(id, fields);
+  }
+  return byType;
+}
+
 /**
  * Parse template definitions from JSON
  */
@@ -453,6 +470,7 @@ export function extractNoteTypes(
       );
       if (result.length > 0) {
         const noteTypes: NoteType[] = [];
+        const fieldsByType = readFieldsByNoteType(db);
         for (const row of result[0].values) {
           // Config is a blob in modern schema, need to parse it
           // For now, create basic note type info
@@ -460,7 +478,7 @@ export function extractNoteTypes(
             id: row[0] as number,
             name: row[1] as string,
             type: 0, // Default to standard
-            flds: [],
+            flds: parseFields(fieldsByType.get(row[0] as number) ?? []),
             tmpls: [],
           });
         }
@@ -481,9 +499,11 @@ export function extractNoteTypes(
                     | undefined;
                   if (modelData) {
                     noteType.type = (modelData.type as number) || 0;
-                    noteType.flds = parseFields(
-                      (modelData.flds as unknown[]) || [],
-                    );
+                    if (noteType.flds.length === 0) {
+                      noteType.flds = parseFields(
+                        (modelData.flds as unknown[]) || [],
+                      );
+                    }
                     noteType.tmpls = parseTemplates(
                       (modelData.tmpls as unknown[]) || [],
                     );
